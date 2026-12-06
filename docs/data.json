@@ -922,7 +922,7 @@
     "series": "",
     "venue": "MexicArte",
     "rating": 5,
-    "one_liner_summary": "Juan Sandoval Jr.'s vivid prints explore Chicano identity and borderland life.",
+    "one_liner_summary": "Juan Sandoval Jr.'s vibrant, surreal Chicano pop culture at MexicArte.",
     "description": "<p>Unable to evaluate exhibition Selections from the Collection: Juan Sandoval Jr. (LLM unable to find sources).</p>",
     "url": "https://mexic-artemuseum.org/exhibitions/",
     "screenings": [
@@ -954,7 +954,7 @@
     "series": "",
     "venue": "MexicArte",
     "rating": 5,
-    "one_liner_summary": "Ofrendas and memory objects honor ancestors in this Mexican folk art exhibition.",
+    "one_liner_summary": "D\u00eda de los Muertos art and altars collect vivid memories at MexicArte.",
     "description": "<p>Unable to evaluate exhibition D\u00eda de los Muertos: Coleccionando Memorias (LLM unable to find sources).</p>",
     "url": "https://mexic-artemuseum.org/exhibitions/",
     "screenings": [
@@ -1696,38 +1696,6 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "Sweetheart Grip",
-    "dates": [
-      "2026-11-14"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2026-12-19",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "MassGallery",
-    "rating": 5,
-    "one_liner_summary": "A gallery show exploring the tension between tenderness and control.",
-    "description": "<p>Unable to evaluate exhibition Sweetheart Grip (LLM unable to find sources).</p>",
-    "url": "https://massgallery.org/",
-    "screenings": [
-      {
-        "date": "2026-11-14",
-        "time": "12:00",
-        "url": "https://massgallery.org/",
-        "venue": "MassGallery"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "sweetheart-grip---2026-11-14-1200",
-    "venue_display_name": "MASS Gallery",
-    "venue_address": "507 Calles St, Suite 108, Austin, TX 78702"
-  },
-  {
     "title": "Vox Luminis | Vespers of 1910",
     "dates": [
       "2026-11-14"
@@ -1814,7 +1782,7 @@
     "series": "",
     "venue": "MexicArte",
     "rating": 5,
-    "one_liner_summary": "MexicArte maps Texas\u2019s overlooked 1776 through Indigenous and Spanish colonial artifacts.",
+    "one_liner_summary": "MexicArte connects Texas's Spanish colonial past to the American Revolution.",
     "description": "<p>Unable to evaluate exhibition Connecting Stories: Texas in 1776 (LLM unable to find sources).</p>",
     "url": "https://mexic-artemuseum.org/exhibitions/",
     "screenings": [
@@ -1908,13 +1876,13 @@
       "12:00"
     ],
     "end_date": "2026-12-19",
-    "artist": "Kate LeSueur",
+    "artist": "",
     "artists": "",
     "medium": "",
     "series": "",
     "venue": "MarthasContemporary",
     "rating": 5,
-    "one_liner_summary": "A dinner table installation where place settings become sculptures of domestic memory.",
+    "one_liner_summary": "A still life exhibition exploring domesticity through food, objects, and shared space.",
     "description": "<p>Unable to evaluate exhibition The Table is Set (LLM unable to find sources).</p>",
     "url": "https://marthas.gallery/exhibitions",
     "screenings": [
@@ -2026,6 +1994,38 @@
     "id": "wood-street-presented-by-vocal-tx",
     "venue_display_name": "Hyperreal",
     "venue_address": "301 Chicon St, Austin, TX 78702"
+  },
+  {
+    "title": "Last Light",
+    "dates": [
+      "2026-12-04"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2027-01-02",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": null,
+    "venue": "ICOSA",
+    "rating": 5,
+    "one_liner_summary": "ICOSA\u2019s \"Last Light\" explores fading day through shadow and pigment.",
+    "description": "<p>Unable to evaluate exhibition Last Light (LLM unable to find sources).</p>",
+    "url": "https://icosacollective.com/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-12-04",
+        "time": "12:00",
+        "url": "https://icosacollective.com/exhibitions/",
+        "venue": "ICOSA"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "last-light---2026-12-04-1200",
+    "venue_display_name": "ICOSA Collective",
+    "venue_address": "916 Springdale Rd, Building 2 #102, Austin, TX 78702"
   },
   {
     "title": "HUNDREDS OF BEAVERS",
@@ -2182,38 +2182,6 @@
     "venue_address": "613 W 29th St, Austin, TX 78705"
   },
   {
-    "title": "THE ANDROMEDA STRAIN",
-    "dates": [
-      "2026-12-05"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "director": "Robert Wise",
-    "runtime_minutes": 130,
-    "release_year": 1971,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "Sterile lab design becomes the film\u2019s true antagonist in Wise\u2019s taut thriller.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit. Robert Wise turns procedure into suspense. The Wildfire laboratory, arranged across descending levels of sterilization, gives the film its strongest formal idea, an antiseptic architecture that controls bodies, movement, and information. The repeated decontamination sequence is deliberately slow, but its exactness creates a credible world rather than a decorative science fiction set. Boris Leven\u2019s design, practical equipment, curved plastic surfaces, computer terminals, and split screen compositions give the film a disciplined visual identity. The weakness is dramatic. The scientists often function as instruments of inquiry, and the film\u2019s human relationships rarely match the precision of its environments.</p><p>\u2728 Originality. The film rejects the usual monster logic. Andromeda is dangerous because it is microscopic, adaptive, and initially unreadable, not because it attacks in visible form. The investigation proceeds through autopsies, laboratory tests, contamination protocols, and competing hypotheses. That methodical structure was innovative for mainstream cinema, though the long passages of sterilization and technical explanation sometimes become inert. The nuclear self destruct mechanism and Cold War conspiracy material are less original than the scientific investigation.</p><p>\ud83d\udcda Cultural Significance. The Andromeda Strain helped establish the modern scientific thriller as a genre grounded in institutional procedure, expert disagreement, and technological failure rather than fantasy spectacle. Its laboratory design and commitment to scientific realism influenced the visual language of later biomedical and containment films. Its central anxiety remains relevant, namely that civilization can be threatened by agents too small to perceive and systems too complex for any one person to control.</p><p>\ud83d\udca1 Intellectual Depth. The film\u2019s strongest idea is that knowledge arrives through disciplined limitation. Every sealed door, sterilization chamber, microscope, and computer readout narrows the field of possible explanations while exposing new risks. The scientists must trust instruments that may be miscalibrated, protocols that may be incomplete, and institutions that conceal information. The ending complicates the threat rather than simply defeating it, suggesting that the organism\u2019s behavior cannot be reduced to human categories of attack and survival. The film\u2019s philosophical reach is limited by its emotionally thin characters and blunt military paranoia, but its model of scientific reasoning under catastrophe remains unusually rigorous.</p>",
-    "url": "https://www.austinfilm.org/screening/the-andromeda-strain/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-05",
-        "time": "19:30",
-        "url": "https://www.austinfilm.org/screening/the-andromeda-strain/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-andromeda-strain",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
     "title": "THE NUTCRACKER",
     "dates": [
       "2026-12-05"
@@ -2241,78 +2209,6 @@
     "id": "the-nutcracker---2026-12-05-1930",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "THE DEVILS",
-    "dates": [
-      "2026-12-05",
-      "2026-12-08"
-    ],
-    "times": [
-      "20:15",
-      "20:30"
-    ],
-    "director": "Ken Russell",
-    "runtime_minutes": 114,
-    "release_year": 1971,
-    "country": "UK",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "Ken Russell's banned shocker: nuns, orgies, and state-sanctioned hysteria.",
-    "description": "<p>Unable to evaluate THE DEVILS (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/the-devils/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-05",
-        "time": "20:30",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-08",
-        "time": "20:15",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-devils",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "LIES",
-    "dates": [
-      "2026-12-05"
-    ],
-    "times": [
-      "21:00"
-    ],
-    "director": "Jang Sun-woo",
-    "runtime_minutes": 112,
-    "release_year": 1999,
-    "country": "South Korea",
-    "language": "Korean",
-    "rating": 6,
-    "one_liner_summary": "A self-conscious sex drama trapped inside its own formal experiment.",
-    "description": "<p>\u2605 Rating: 6/10</p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Jang Sun-woo gives <em>Lies</em> a deliberately unstable form. Its opening discussions between performers about staging sex expose the mechanics of the production, while the later affair between J, a married sculptor, and Y, an 18-year-old student, keeps shifting between acted behavior and apparent confession. The documentary style, cramped interiors, and repetitive encounters create a controlled sense of enclosure. Yet the film mistakes duration for escalation. Its sexual scenes recur without enough variation in character, rhythm, or visual argument, and the abrupt ending leaves its political and emotional threads underdeveloped. Contemporary criticism likewise noted that the film\u2019s provocative material outweighed its commentary and that its narrative ended suddenly.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest invention is structural. Rather than treating erotic realism as transparent, it makes the audience question whether the camera records intimacy or manufactures it. The performers\u2019 early self-consciousness continues to contaminate every later scene, turning the affair into a test of cinematic authenticity. That idea is genuinely fertile, and the documentary distance gives the film a distinct identity. But the shocks become predictable once the pattern of domination, submission, repetition, and reversal settles in. The film challenges convention more successfully than it develops a sustained alternative to convention.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Lies</em> mattered because it placed sexual representation, censorship, and artistic freedom at the center of Korean cinema\u2019s public debate. Its source novel had already provoked legal punishment, while the film faced repeated rating refusals and cuts before release. Its competition status at Venice and its international distribution gave the controversy a wider platform. Still, historical importance should not be confused with artistic achievement. The film\u2019s treatment of an adult man\u2019s relationship with an 18-year-old woman, along with its depictions of coercion and sexual violence, demands critical scrutiny rather than automatic celebration.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film has a serious central question, whether explicit representation can reveal truth or merely reproduce power. It also links private transgression to wider social discipline through street protests, family violence, gender inequality, and the threat of public judgment. The strongest passage is the film\u2019s opening negotiation over how sex can be performed, because it makes spectators complicit in the demand for authenticity. The weakness is that the characters remain more like testing devices than fully changing people. Their reversals suggest psychological complexity, but the repeated encounters rarely convert that suggestion into insight. <em>Lies</em> is a provocative formal experiment with real cultural force, but its ideas outrun its dramatic construction.</p>",
-    "url": "https://www.austinfilm.org/screening/lies/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-05",
-        "time": "21:00",
-        "url": "https://www.austinfilm.org/screening/lies/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "lies",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "THE LAST WALTZ",
@@ -2958,6 +2854,38 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
+    "title": "THE DEVILS",
+    "dates": [
+      "2026-12-08"
+    ],
+    "times": [
+      "20:15"
+    ],
+    "director": "Ken Russell",
+    "runtime_minutes": 114,
+    "release_year": 1971,
+    "country": "UK",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Ken Russell's banned shocker: nuns, orgies, and state-sanctioned hysteria.",
+    "description": "<p>Unable to evaluate THE DEVILS (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-devils/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-08",
+        "time": "20:15",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-devils",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - This Week's Story",
     "dates": [
       "2026-12-08"
@@ -3317,6 +3245,38 @@
     "id": "clay-open-call-show---2026-12-12-1200",
     "venue_display_name": "McLennon Pen Co. Gallery",
     "venue_address": "1114 W 5th St, Suite 202, Austin, TX 78703"
+  },
+  {
+    "title": "Proof of a Year: Flatbed Publications 2026",
+    "dates": [
+      "2026-12-12"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2027-01-16",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "FlatbedPress",
+    "rating": 5,
+    "one_liner_summary": "Flatbed's annual survey of letterpress and print work from the past year.",
+    "description": "<p>Unable to evaluate exhibition Proof of a Year: Flatbed Publications 2026 (LLM unable to find sources).</p>",
+    "url": "https://flatbedpress.com/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-12-12",
+        "time": "12:00",
+        "url": "https://flatbedpress.com/exhibitions/",
+        "venue": "FlatbedPress"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "proof-of-a-year-flatbed-publications-2026---2026-12-12-1200",
+    "venue_display_name": "Flatbed Press & Gallery",
+    "venue_address": "3701 Drossett Dr, Suite 190, Austin, TX 78744"
   },
   {
     "title": "THE NUTCRACKER",
@@ -4845,38 +4805,6 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 3",
-    "dates": [
-      "2026-12-22"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2026-12-22",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-3---2026-12-22-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
-  },
-  {
     "title": "THE NUTCRACKER",
     "dates": [
       "2026-12-23"
@@ -5290,38 +5218,6 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 4",
-    "dates": [
-      "2026-12-29"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2026-12-29",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-4---2026-12-29-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
-  },
-  {
     "title": "TRANS PANIC!",
     "dates": [
       "2026-12-30"
@@ -5532,38 +5428,6 @@
     "venue_address": "613 W 29th St, Austin, TX 78705"
   },
   {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 5",
-    "dates": [
-      "2027-01-05"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2027-01-05",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-5---2027-01-05-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
-  },
-  {
     "title": "Janeane Garofalo",
     "dates": [
       "2027-01-08",
@@ -5601,38 +5465,6 @@
     "id": "janeane-garofalo",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 6",
-    "dates": [
-      "2027-01-12"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2027-01-12",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-6---2027-01-12-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
   },
   {
     "title": "Anton Nel - Chopin & Friends",
@@ -5805,39 +5637,7 @@
     "venue_address": "613 W 29th St, Austin, TX 78705"
   },
   {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 7",
-    "dates": [
-      "2027-01-19"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2027-01-19",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-7---2027-01-19-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
-  },
-  {
-    "title": "ISHIDA | headlights gone black",
+    "title": "headlights gone black",
     "dates": [
       "2027-01-20"
     ],
@@ -5845,11 +5645,11 @@
       "19:30"
     ],
     "program": "",
-    "series": "",
+    "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: fractured bodies, dark roads, no escape.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
+    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -5861,36 +5661,7 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "ishida-|-headlights-gone-black---2027-01-20-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
-  },
-  {
-    "title": "ISHIDA | headlights gone black",
-    "dates": [
-      "2027-01-21"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": "",
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: fractured bodies, dark roads, no escape.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-21",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "ishida-|-headlights-gone-black---2027-01-21-1930",
+    "id": "headlights-gone-black---2027-01-20-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
@@ -5927,35 +5698,6 @@
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
-    "title": "ISHIDA | headlights gone black",
-    "dates": [
-      "2027-01-22"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": "",
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: fractured bodies, dark roads, no escape.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-22",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "ishida-|-headlights-gone-black---2027-01-22-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
-  },
-  {
     "title": "Sam Baker",
     "dates": [
       "2027-01-22"
@@ -5986,6 +5728,38 @@
     "id": "sam-baker",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "From New York with Love",
+    "dates": [
+      "2027-01-23"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2027-03-13",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "FlatbedPress",
+    "rating": 5,
+    "one_liner_summary": "New York printmakers send love letters to Austin through bold, intimate works.",
+    "description": "<p>Unable to evaluate exhibition From New York with Love (LLM unable to find sources).</p>",
+    "url": "https://flatbedpress.com/exhibitions/",
+    "screenings": [
+      {
+        "date": "2027-01-23",
+        "time": "12:00",
+        "url": "https://flatbedpress.com/exhibitions/",
+        "venue": "FlatbedPress"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "from-new-york-with-love---2027-01-23-1200",
+    "venue_display_name": "Flatbed Press & Gallery",
+    "venue_address": "3701 Drossett Dr, Suite 190, Austin, TX 78744"
   },
   {
     "title": "Joshua Fields Millburn",
@@ -6148,7 +5922,7 @@
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
-    "title": "ISHIDA | headlights gone black",
+    "title": "headlights gone black",
     "dates": [
       "2027-01-26"
     ],
@@ -6156,11 +5930,11 @@
       "19:30"
     ],
     "program": "",
-    "series": "",
+    "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: fractured bodies, dark roads, no escape.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
+    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -6172,97 +5946,7 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "ishida-|-headlights-gone-black---2027-01-26-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
-  },
-  {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 8",
-    "dates": [
-      "2027-01-26"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2027-01-26",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-8---2027-01-26-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
-  },
-  {
-    "title": "ISHIDA | headlights gone black",
-    "dates": [
-      "2027-01-27"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": "",
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: fractured bodies, dark roads, no escape.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-27",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "ishida-|-headlights-gone-black---2027-01-27-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
-  },
-  {
-    "title": "ISHIDA | headlights gone black",
-    "dates": [
-      "2027-01-28"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": "",
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: fractured bodies, dark roads, no escape.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-28",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "ishida-|-headlights-gone-black---2027-01-28-1930",
+    "id": "headlights-gone-black---2027-01-26-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
