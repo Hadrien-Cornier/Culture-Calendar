@@ -908,6 +908,70 @@
     "venue_address": "4800 Alexander Ave, Austin, TX 78756"
   },
   {
+    "title": "Selections from the Collection: Juan Sandoval Jr.",
+    "dates": [
+      "2026-09-11"
+    ],
+    "times": [
+      "10:00"
+    ],
+    "end_date": "2027-01-03",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "MexicArte",
+    "rating": 5,
+    "one_liner_summary": "Juan Sandoval Jr.'s vivid prints explore Chicano identity and borderland life.",
+    "description": "<p>Unable to evaluate exhibition Selections from the Collection: Juan Sandoval Jr. (LLM unable to find sources).</p>",
+    "url": "https://mexic-artemuseum.org/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-09-11",
+        "time": "10:00",
+        "url": "https://mexic-artemuseum.org/exhibitions/",
+        "venue": "MexicArte"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "selections-from-the-collection-juan-sandoval-jr.---2026-09-11-1000",
+    "venue_display_name": "Mexic-Arte Museum",
+    "venue_address": "419 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "D\u00eda de los Muertos: Coleccionando Memorias",
+    "dates": [
+      "2026-09-11"
+    ],
+    "times": [
+      "10:00"
+    ],
+    "end_date": "2027-01-03",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "MexicArte",
+    "rating": 5,
+    "one_liner_summary": "Ofrendas and memory objects honor ancestors in this Mexican folk art exhibition.",
+    "description": "<p>Unable to evaluate exhibition D\u00eda de los Muertos: Coleccionando Memorias (LLM unable to find sources).</p>",
+    "url": "https://mexic-artemuseum.org/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-09-11",
+        "time": "10:00",
+        "url": "https://mexic-artemuseum.org/exhibitions/",
+        "venue": "MexicArte"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "d\u00eda-de-los-muertos-coleccionando-memorias---2026-09-11-1000",
+    "venue_display_name": "Mexic-Arte Museum",
+    "venue_address": "419 Congress Ave, Austin, TX 78701"
+  },
+  {
     "title": "Bach & Beer",
     "dates": [
       "2026-09-11"
@@ -1596,38 +1660,6 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "The Sculptor's Imprint, Part III",
-    "dates": [
-      "2026-10-31"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2026-12-05",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "FlatbedPress",
-    "rating": 5,
-    "one_liner_summary": "FlatbedPress hosts a sculptor's final chapter in ink and paper.",
-    "description": "<p>Unable to evaluate exhibition The Sculptor's Imprint, Part III (LLM unable to find sources).</p>",
-    "url": "https://flatbedpress.com/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-10-31",
-        "time": "12:00",
-        "url": "https://flatbedpress.com/exhibitions/",
-        "venue": "FlatbedPress"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "the-sculptors-imprint-part-iii---2026-10-31-1200",
-    "venue_display_name": "Flatbed Press & Gallery",
-    "venue_address": "3701 Drossett Dr, Suite 190, Austin, TX 78744"
-  },
-  {
     "title": "Tha\u00efs",
     "dates": [
       "2026-11-13"
@@ -1662,6 +1694,38 @@
     "id": "tha\u00efs---2026-11-13-1930",
     "venue_display_name": "Austin Opera",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "Sweetheart Grip",
+    "dates": [
+      "2026-11-14"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2026-12-19",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "MassGallery",
+    "rating": 5,
+    "one_liner_summary": "A gallery show exploring the tension between tenderness and control.",
+    "description": "<p>Unable to evaluate exhibition Sweetheart Grip (LLM unable to find sources).</p>",
+    "url": "https://massgallery.org/",
+    "screenings": [
+      {
+        "date": "2026-11-14",
+        "time": "12:00",
+        "url": "https://massgallery.org/",
+        "venue": "MassGallery"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "sweetheart-grip---2026-11-14-1200",
+    "venue_display_name": "MASS Gallery",
+    "venue_address": "507 Calles St, Suite 108, Austin, TX 78702"
   },
   {
     "title": "Vox Luminis | Vespers of 1910",
@@ -1734,6 +1798,38 @@
     "id": "tha\u00efs---2026-11-14-1930",
     "venue_display_name": "Austin Opera",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "Connecting Stories: Texas in 1776",
+    "dates": [
+      "2026-11-15"
+    ],
+    "times": [
+      "10:00"
+    ],
+    "end_date": "2027-02-14",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "MexicArte",
+    "rating": 5,
+    "one_liner_summary": "MexicArte maps Texas\u2019s overlooked 1776 through Indigenous and Spanish colonial artifacts.",
+    "description": "<p>Unable to evaluate exhibition Connecting Stories: Texas in 1776 (LLM unable to find sources).</p>",
+    "url": "https://mexic-artemuseum.org/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-11-15",
+        "time": "10:00",
+        "url": "https://mexic-artemuseum.org/exhibitions/",
+        "venue": "MexicArte"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "connecting-stories-texas-in-1776---2026-11-15-1000",
+    "venue_display_name": "Mexic-Arte Museum",
+    "venue_address": "419 Congress Ave, Austin, TX 78701"
   },
   {
     "title": "Tha\u00efs",
@@ -1932,41 +2028,6 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "Last Light",
-    "dates": [
-      "2026-12-04"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2027-01-02",
-    "artist": "",
-    "artists": [
-      "Erin Curtis",
-      "Matt Rebholz"
-    ],
-    "medium": "",
-    "series": "",
-    "venue": "ICOSA",
-    "rating": 5,
-    "one_liner_summary": "ICOSA's farewell to the day's final light.",
-    "description": "<p>Unable to evaluate exhibition Last Light (LLM unable to find sources).</p>",
-    "url": "https://icosacollective.com/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-12-04",
-        "time": "12:00",
-        "url": "https://icosacollective.com/exhibitions/",
-        "venue": "ICOSA"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "last-light---2026-12-04-1200",
-    "venue_display_name": "ICOSA Collective",
-    "venue_address": "916 Springdale Rd, Building 2 #102, Austin, TX 78702"
-  },
-  {
     "title": "HUNDREDS OF BEAVERS",
     "dates": [
       "2026-12-04"
@@ -2060,70 +2121,6 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "FUNNY FACE",
-    "dates": [
-      "2026-12-05"
-    ],
-    "times": [
-      "13:45"
-    ],
-    "director": "Stanley Donen",
-    "runtime_minutes": 103,
-    "release_year": 1957,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "Stanley Donen\u2019s Parisian fashion musical turns city streets into a dance studio.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit. Stanley Donen gives the film an unusually controlled visual grammar. Paris is not merely a backdrop, it becomes a moving studio, with streets, bookshops, caf\u00e9s, and bridges functioning as extensions of the dance space. Ray June\u2019s Technicolor cinematography, the Givenchy costumes, and Richard Avedon\u2019s fashion imagery turn commercial surfaces into formal subjects. The five minute Paris fashion montage, Hepburn\u2019s umbrella dance with Astaire, and Kay Thompson\u2019s aggressively choreographed Think Pink number show Donen\u2019s command of rhythm, framing, and color. Astaire remains technically exact, while Hepburn\u2019s angular physicality gives the choreography a less polished, more modern charge. The weakness is dramatic. The May December romance is thinly examined, and the fashion satire rarely cuts beneath its own elegance. Still, the film\u2019s audiovisual construction is strong enough to justify the score.</p><p>\u2728 Originality. Funny Face combines fashion photography, philosophical counterculture, musical comedy, and location shooting without settling into a conventional backstage narrative. Hepburn\u2019s Jo begins as a bookstore clerk devoted to Empathicalism, then becomes an unwilling model, so the film\u2019s central conflict concerns the conversion of intellectual identity into an image for sale. The premise is familiar, but Donen\u2019s treatment is inventive, especially when Avedon style photography, dance, and Parisian geography collapse into one visual system. The film\u2019s ideas do not develop as sharply as its designs, and its resolution restores romantic and commercial order too easily. Its originality lies more in form than in plot.</p><p>\ud83d\udcda Cultural Significance. The film is a major example of the integrated Hollywood musical at the point when the genre was becoming self conscious about fashion, celebrity, and photographic image making. Its partnership between Hepburn and Givenchy helped define a durable model of screen elegance, while Thompson\u2019s Maggie Prescott remains one of the genre\u2019s most vivid comic constructions. The film also preserves a late studio era ideal, expensive, controlled, and artificial, while shooting substantial material in Paris rather than manufacturing the city entirely on a soundstage. Its modest commercial performance, despite strong reviews and four Academy Award nominations, suggests that its sophistication exceeded the broad appeal of a conventional musical.</p><p>\ud83d\udca1 Intellectual Depth. The film\u2019s richest idea is that modern identity can be manufactured through images. Jo\u2019s intellectual commitments are treated both as sincere beliefs and as obstacles to the fashion industry\u2019s appetite for novelty. The film understands that a person can resist commodification and still enjoy the freedom, money, and pleasure that commodification offers. That tension appears in the contrast between the cramped bookshop and the expansive Paris sequences. Yet the script abandons the issue once romance takes over. Jo\u2019s conversion from reluctant subject to willing star is visually persuasive but psychologically compressed. Funny Face is therefore not a complex philosophical drama. It is a highly intelligent surface performance, a musical about image culture that recognizes its own complicity without fully interrogating it.</p>",
-    "url": "https://www.austinfilm.org/screening/funny-face/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-05",
-        "time": "13:45",
-        "url": "https://www.austinfilm.org/screening/funny-face/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "funny-face",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "ONE FLEW OVER THE CUCKOO\u2019S NEST",
-    "dates": [
-      "2026-12-05"
-    ],
-    "times": [
-      "14:00"
-    ],
-    "director": "Milos Foreman",
-    "runtime_minutes": 135,
-    "release_year": 1975,
-    "country": "USA",
-    "language": "English",
-    "rating": 9,
-    "one_liner_summary": "Nicholson's volatile charm versus Fletcher's calm menace in Forman's naturalist ward.",
-    "description": "<p>\u2605 <strong>Rating: 9/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Milo\u0161 Forman directs with controlled naturalism, letting the psychiatric ward feel like a functioning social system rather than a theatrical set. The camera observes arguments, card games, basketball, and the Christmas party with an unforced, almost documentary patience. Jack Nicholson gives McMurphy volatile charm and physical intelligence, while Louise Fletcher makes Nurse Ratched\u2019s calm voice and fixed smile more threatening than open rage. The film\u2019s final movement, from McMurphy\u2019s lobotomy to Chief\u2019s escape, converts comic rebellion into tragedy without abandoning its plain visual style. Its major weakness is that several patients remain sharply drawn types rather than fully developed people. Even so, the ensemble, editing, sound, and tonal control justify the high score. The film\u2019s naturalistic direction and central performances remain central to its critical standing.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s innovation lies less in plot than in its unstable mixture of comedy, institutional realism, and political allegory. McMurphy\u2019s schemes, the unauthorized fishing trip, and the ward\u2019s Christmas celebration create genuine disorder, but each episode also exposes how quickly freedom becomes performance, group ritual, or manipulation. McMurphy is not a pure liberator. He exploits the patients, pursues sex, and mistakes defiance for moral authority. That contradiction gives the film more complexity than its familiar rebel versus institution framework suggests. Its treatment of mental illness is less original and more troubling, since it often turns patients into symbols of suppressed masculinity and social control.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film became a defining anti-authoritarian statement of 1970s American cinema and won the five major Academy Awards, including Best Picture, Director, Actor, Actress, and Screenplay. Its image of the psychiatric hospital as a mechanism of discipline shaped public discussion of institutional care, but that influence carries a serious cost. Later research has argued that the film reinforced stigma and negative assumptions about mental illness and psychiatric treatment. Its cultural achievement therefore includes both its political force and its distortions. It remains influential because it made institutional power emotionally legible, not because its account of psychiatry is comprehensive.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The strongest idea is that coercion does not require visible brutality. Ratched controls the ward through schedules, therapeutic language, public humiliation, and the threat of indefinite confinement. McMurphy challenges her, but the film gradually asks whether individual freedom survives when it depends on domination by a charismatic male figure. The lobotomy makes that question brutally concrete, while Chief\u2019s final escape offers release without pretending that the institution has been defeated. The film is less convincing when it equates sanity with masculine spontaneity and repression with female bureaucratic authority. Those limitations do not cancel its intelligence, but they prevent a perfect score. It is a major film because its celebration of rebellion remains inseparable from its critique of rebellion\u2019s blind spots.</p>",
-    "url": "https://www.austinfilm.org/screening/one-flew-over-the-cuckoos-nest/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-05",
-        "time": "14:00",
-        "url": "https://www.austinfilm.org/screening/one-flew-over-the-cuckoos-nest/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "one-flew-over-the-cuckoo\u2019s-nest",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
     "title": "THE NUTCRACKER",
     "dates": [
       "2026-12-05"
@@ -2151,275 +2148,6 @@
     "id": "the-nutcracker---2026-12-05-1400",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "PAPER TIGER in 35mm",
-    "dates": [
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10"
-    ],
-    "times": [
-      "15:00",
-      "16:15",
-      "16:30",
-      "17:00",
-      "18:00"
-    ],
-    "director": "James Gray",
-    "runtime_minutes": 115,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "James Gray\u2019s 35mm Queens crime drama: prosperity shadowed by ruin.",
-    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>James Gray turns a 1986 Queens crime story into a tightly controlled family tragedy. The 35mm photography gives the film a period texture without reducing the setting to retro decoration, while the opening image of the World Trade Towers, the unseen airplane, and the ominous strings establishes a visual grammar of prosperity already carrying its own ruin. The home invasion and late shootout supply real formal force, though the plotting occasionally strains credibility.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s materials are familiar, two brothers, easy money, Russian criminals, marital pressure, and social ambition. Its distinction lies in the severe connection between domestic weakness and criminal catastrophe. Gray makes the scheme feel less like a clever operation than a family fantasy projected onto a dangerous world. That approach is controlled and intelligent, but not radically new.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Paper Tiger</em> contributes another major American crime film about the false promise of upward mobility. Its middle class Queens family is not destroyed by poverty alone, but by the conviction that ordinary limits are intolerable. The film\u2019s treatment of wealth, status, family obligation, and the American Dream gives its period setting contemporary weight.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The strongest idea is that ambition becomes self-deception before it becomes criminality. The brothers repeatedly confuse loyalty with concealment, and opportunity with permission. Violence therefore feels both avoidable and inevitable, because each decision narrows the next one. Gray\u2019s tragedy is persuasive when it examines how family bonds can sustain people and also drag them toward disaster. Its intellectual reach is substantial, though the screenplay\u2019s implausible mechanics occasionally weaken the argument.</p><p><strong>Verdict:</strong> A strong, carefully made crime tragedy whose best scenes convert economic aspiration into domestic terror. It falls short of masterpiece status because its familiar genre structure and occasional narrative contrivance limit the originality of its ideas.</p>",
-    "url": "https://www.austinfilm.org/screening/paper-tiger/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-05",
-        "time": "15:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-06",
-        "time": "15:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-07",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-08",
-        "time": "16:30",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-09",
-        "time": "17:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-10",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "paper-tiger-in-35mm",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "JIMMY",
-    "dates": [
-      "2026-12-05",
-      "2026-12-07"
-    ],
-    "times": [
-      "16:15",
-      "19:00"
-    ],
-    "director": "Yashaddai Owens",
-    "runtime_minutes": 61,
-    "release_year": 2024,
-    "country": "USA",
-    "language": "English",
-    "rating": 7,
-    "one_liner_summary": "Black-and-white 16mm Paris as sensory field, tracing young James Baldwin.",
-    "description": "<p>\u2605 Rating: <strong>7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Yashaddai Owens gives <em>JIMMY</em> a clear visual identity through black and white 16mm photography and an impressionistic structure. The film treats Paris less as a historical backdrop than as a sensory field, with Benny O. Arthur\u2019s young Baldwin moving through the city, its Algerian quarters, and its Left Bank artistic circles. The short running time, listed as 61 minutes, supports the film\u2019s concentrated form, though the emphasis on atmosphere leaves some dramatic development thin. The result is controlled and visually assured, but not fully substantial as narrative cinema.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest choice is to approach Baldwin through perception rather than conventional biography. Owens imagines his arrival in Paris as an encounter with new forms of racial, erotic, and artistic freedom, avoiding a chronological account of literary achievement. That strategy gives the film unpredictability and formal energy. Its weakness is that the familiar artist in exile framework remains recognizable, and the impressionistic method sometimes substitutes suggestion for discovery.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>JIMMY</em> contributes to the screen\u2019s portrait of James Baldwin by focusing on the young writer before his public stature was fixed. Its attention to Baldwin\u2019s alienation, sexuality, and escape from American racism connects his Paris years to larger questions of artistic migration and self-invention. The film\u2019s contribution is primarily interpretive rather than historical, since it reimagines Baldwin\u2019s experience instead of documenting it.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central idea is that artistic identity can emerge through changed surroundings. Paris becomes a testing ground where Baldwin observes, desires, and absorbs a world less immediately governed by the pressures he left behind. The approach is intellectually promising because it links geography, erotic freedom, racial estrangement, and literary formation. Still, the film offers an evocative premise more successfully than a fully developed argument. Its complexity lies in its method and subject, not always in its character writing.</p><p><strong>Overall judgment:</strong> A strong, visually distinctive first feature with genuine formal ambition. Its achievement is the creation of a subjective Baldwin portrait, while its limitation is the narrow distance between impressionistic insight and underdeveloped drama.</p>",
-    "url": "https://www.austinfilm.org/screening/jimmy/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-05",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/jimmy/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-07",
-        "time": "19:00",
-        "url": "https://www.austinfilm.org/screening/jimmy/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "jimmy",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "LA BOLA NEGRA",
-    "dates": [
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10"
-    ],
-    "times": [
-      "15:30",
-      "16:45",
-      "17:00",
-      "17:45",
-      "19:30"
-    ],
-    "director": "Javier Calvo and Javier Ambrossi",
-    "runtime_minutes": 159,
-    "release_year": 2026,
-    "country": "Spain/France",
-    "language": "Spanish",
-    "rating": 8,
-    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
-    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-05",
-        "time": "17:00",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-06",
-        "time": "16:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-07",
-        "time": "15:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-08",
-        "time": "16:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-09",
-        "time": "19:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-10",
-        "time": "17:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "la-bola-negra",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE LAST WALTZ",
-    "dates": [
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-09"
-    ],
-    "times": [
-      "13:45",
-      "18:00",
-      "20:00"
-    ],
-    "director": "Martin Scorsese",
-    "runtime_minutes": 117,
-    "release_year": 1978,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "Scorsese's 1978 concert film captures The Band's farewell with raw, intimate grit.",
-    "description": "<p>Unable to evaluate THE LAST WALTZ (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-05",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-06",
-        "time": "13:45",
-        "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-09",
-        "time": "20:00",
-        "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-last-waltz",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "The Milk Carton Kids",
-    "dates": [
-      "2026-12-05"
-    ],
-    "times": [
-      "18:30",
-      "21:30"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "Harmonies and deadpan banter define this capable but conventional concert film.",
-    "description": "<p>\u2605 Rating: 5/10</p><p>\ud83c\udfad Artistic Merit, The available material points to a live concert film, not a narrative feature, and its main assets are clear enough, harmonies, guitar interplay, and stage banter. That gives it competence and some polish, but the form is limited by its own premise, the camera captures performance rather than shaping a larger cinematic argument.</p><p>\u2728 Originality, The work appears rooted in familiar singer-songwriter concert presentation, with deadpan wit and tightly arranged acoustic performance doing most of the heavy lifting. The appeal comes from precision and poise, not from formal risk or surprise.</p><p>\ud83d\udcda Cultural Significance, Its value is likely documentary, as a record of a duo working in a classic folk and Americana mode, rather than a film that shifts the medium. That still matters, but the impact seems modest, aimed more at existing fans than at the wider art form.</p><p>\ud83d\udca1 Intellectual Depth, The film seems to offer craft, persona, and musical interplay more than layered themes. Whatever depth it has comes from performance identity, restraint, and the friction between intimacy and stagecraft, not from a broad conceptual reach.</p>",
-    "url": "https://tickets.austintheatre.org/14183/14184",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-05",
-        "time": "18:30",
-        "url": "https://tickets.austintheatre.org/14183/14184",
-        "venue": "Paramount"
-      },
-      {
-        "date": "2026-12-05",
-        "time": "21:30",
-        "url": "https://tickets.austintheatre.org/14183/14185",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-milk-carton-kids",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
     "title": "NYRB Book Club - Memoirs of an Anti-Semite",
@@ -2587,6 +2315,46 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "THE LAST WALTZ",
+    "dates": [
+      "2026-12-06",
+      "2026-12-09"
+    ],
+    "times": [
+      "13:45",
+      "20:00"
+    ],
+    "director": "Martin Scorsese",
+    "runtime_minutes": 117,
+    "release_year": 1978,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Scorsese's 1978 concert film captures The Band's farewell with raw, intimate grit.",
+    "description": "<p>Unable to evaluate THE LAST WALTZ (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-06",
+        "time": "13:45",
+        "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-09",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-last-waltz",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "THE NUTCRACKER",
     "dates": [
       "2026-12-06"
@@ -2614,6 +2382,133 @@
     "id": "the-nutcracker---2026-12-06-1400",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "PAPER TIGER in 35mm",
+    "dates": [
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+    ],
+    "times": [
+      "15:00",
+      "16:15",
+      "16:30",
+      "17:00",
+      "18:00"
+    ],
+    "director": "James Gray",
+    "runtime_minutes": 115,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 8,
+    "one_liner_summary": "James Gray\u2019s 35mm Queens crime drama: prosperity shadowed by ruin.",
+    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>James Gray turns a 1986 Queens crime story into a tightly controlled family tragedy. The 35mm photography gives the film a period texture without reducing the setting to retro decoration, while the opening image of the World Trade Towers, the unseen airplane, and the ominous strings establishes a visual grammar of prosperity already carrying its own ruin. The home invasion and late shootout supply real formal force, though the plotting occasionally strains credibility.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s materials are familiar, two brothers, easy money, Russian criminals, marital pressure, and social ambition. Its distinction lies in the severe connection between domestic weakness and criminal catastrophe. Gray makes the scheme feel less like a clever operation than a family fantasy projected onto a dangerous world. That approach is controlled and intelligent, but not radically new.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Paper Tiger</em> contributes another major American crime film about the false promise of upward mobility. Its middle class Queens family is not destroyed by poverty alone, but by the conviction that ordinary limits are intolerable. The film\u2019s treatment of wealth, status, family obligation, and the American Dream gives its period setting contemporary weight.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The strongest idea is that ambition becomes self-deception before it becomes criminality. The brothers repeatedly confuse loyalty with concealment, and opportunity with permission. Violence therefore feels both avoidable and inevitable, because each decision narrows the next one. Gray\u2019s tragedy is persuasive when it examines how family bonds can sustain people and also drag them toward disaster. Its intellectual reach is substantial, though the screenplay\u2019s implausible mechanics occasionally weaken the argument.</p><p><strong>Verdict:</strong> A strong, carefully made crime tragedy whose best scenes convert economic aspiration into domestic terror. It falls short of masterpiece status because its familiar genre structure and occasional narrative contrivance limit the originality of its ideas.</p>",
+    "url": "https://www.austinfilm.org/screening/paper-tiger/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-06",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-07",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-08",
+        "time": "16:30",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-09",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-10",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "paper-tiger-in-35mm",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "LA BOLA NEGRA",
+    "dates": [
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+    ],
+    "times": [
+      "15:30",
+      "16:45",
+      "17:45",
+      "19:30"
+    ],
+    "director": "Javier Calvo and Javier Ambrossi",
+    "runtime_minutes": 159,
+    "release_year": 2026,
+    "country": "Spain/France",
+    "language": "Spanish",
+    "rating": 8,
+    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
+    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
+    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-06",
+        "time": "16:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-07",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-08",
+        "time": "16:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-09",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-10",
+        "time": "17:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "la-bola-negra",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "threeASFOUR: FULL CIRCLE with Sean Ono Lennon",
@@ -2852,6 +2747,38 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "mary-oliver-saved-by-the-beauty-of-the-world",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "JIMMY",
+    "dates": [
+      "2026-12-07"
+    ],
+    "times": [
+      "19:00"
+    ],
+    "director": "Yashaddai Owens",
+    "runtime_minutes": 61,
+    "release_year": 2024,
+    "country": "USA",
+    "language": "English",
+    "rating": 7,
+    "one_liner_summary": "Black-and-white 16mm Paris as sensory field, tracing young James Baldwin.",
+    "description": "<p>\u2605 Rating: <strong>7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Yashaddai Owens gives <em>JIMMY</em> a clear visual identity through black and white 16mm photography and an impressionistic structure. The film treats Paris less as a historical backdrop than as a sensory field, with Benny O. Arthur\u2019s young Baldwin moving through the city, its Algerian quarters, and its Left Bank artistic circles. The short running time, listed as 61 minutes, supports the film\u2019s concentrated form, though the emphasis on atmosphere leaves some dramatic development thin. The result is controlled and visually assured, but not fully substantial as narrative cinema.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest choice is to approach Baldwin through perception rather than conventional biography. Owens imagines his arrival in Paris as an encounter with new forms of racial, erotic, and artistic freedom, avoiding a chronological account of literary achievement. That strategy gives the film unpredictability and formal energy. Its weakness is that the familiar artist in exile framework remains recognizable, and the impressionistic method sometimes substitutes suggestion for discovery.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>JIMMY</em> contributes to the screen\u2019s portrait of James Baldwin by focusing on the young writer before his public stature was fixed. Its attention to Baldwin\u2019s alienation, sexuality, and escape from American racism connects his Paris years to larger questions of artistic migration and self-invention. The film\u2019s contribution is primarily interpretive rather than historical, since it reimagines Baldwin\u2019s experience instead of documenting it.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central idea is that artistic identity can emerge through changed surroundings. Paris becomes a testing ground where Baldwin observes, desires, and absorbs a world less immediately governed by the pressures he left behind. The approach is intellectually promising because it links geography, erotic freedom, racial estrangement, and literary formation. Still, the film offers an evocative premise more successfully than a fully developed argument. Its complexity lies in its method and subject, not always in its character writing.</p><p><strong>Overall judgment:</strong> A strong, visually distinctive first feature with genuine formal ambition. Its achievement is the creation of a subjective Baldwin portrait, while its limitation is the narrow distance between impressionistic insight and underdeveloped drama.</p>",
+    "url": "https://www.austinfilm.org/screening/jimmy/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-07",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/jimmy/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "jimmy",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -3390,38 +3317,6 @@
     "id": "clay-open-call-show---2026-12-12-1200",
     "venue_display_name": "McLennon Pen Co. Gallery",
     "venue_address": "1114 W 5th St, Suite 202, Austin, TX 78703"
-  },
-  {
-    "title": "Proof of a Year: Flatbed Publications 2026",
-    "dates": [
-      "2026-12-12"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2027-01-16",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "FlatbedPress",
-    "rating": 7,
-    "one_liner_summary": "Flatbed Press's 2026 print survey showcases technical mastery across lithography, etching, and relief.",
-    "description": "<p>Proof of a Year: Flatbed Publications 2026</p><p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad Formal Qualities</p><p>Flatbed Press's annual survey exhibitions have historically showcased the technical virtuosity inherent to collaborative printmaking, and \"Proof of a Year\" likely continues this tradition by presenting the full breadth of work produced at their Austin facility throughout 2026. Given the venue's reputation for meticulous craftsmanship in lithography, etching, and relief printing, one expects rigorous attention to registration, ink density, and paper quality across diverse artistic voices. The exhibition format\u2014essentially a democratic salon-style presentation of the year's output\u2014creates an uneven visual experience where masterful prints hang alongside more experimental or preliminary works. This egalitarian approach serves the mission of documenting process over curating for aesthetic coherence, which can feel both refreshingly transparent and occasionally overwhelming.</p><p>\u2728 Originality</p><p>The originality here resides not in individual artistic breakthroughs but in the collaborative model itself. Flatbed's master printers function as creative partners rather than mere technicians, often pushing visiting artists beyond their comfort zones into techniques they've never attempted. The 2026 edition presumably features this productive tension between artistic vision and material constraint that defines workshop-based printmaking. However, the annual survey format has become somewhat predictable\u2014a reliable institutional gesture rather than a curatorial risk. Without knowledge of specific innovations in this iteration, one suspects the exhibition treads familiar ground, valuable for documentation but lacking the conceptual framework that might elevate it beyond archival function.</p><p>\ud83d\udcda Cultural Significance</p><p>Flatbed Press occupies crucial territory in American printmaking's ecosystem, bridging fine art and craft traditions while maintaining accessibility often absent in coastal art centers. These annual exhibitions serve as barometers for contemporary printmaking's health and direction, revealing which artists are engaging with the medium seriously rather than treating it as secondary to painting or photography. The 2026 survey arrives at a moment when hand-pulled prints face both renewed interest from collectors seeking authentic material processes and existential questions about relevance in an AI-saturated visual culture. This tension likely animates the stronger works while exposing the weaker ones as merely decorative.</p><p>\ud83d\udca1 Historical Context</p><p>Flatbed's curatorial program has consistently championed printmaking as a living practice rather than a historical curiosity, positioning itself against the medium's marginalization in MFA programs and major museums. \"Proof of a Year\" functions as both celebration and argument\u2014evidence that collaborative printmaking workshops remain vital sites of artistic production. Yet the exhibition's strength as documentation becomes its critical weakness: by including everything produced, it lacks the editorial vision that might articulate why printmaking matters now, in 2026, beyond institutional self-preservation. The result is a solid, professionally executed survey that confirms Flatbed's importance to its community while leaving larger aesthetic and theoretical questions unaddressed.</p>",
-    "url": "https://flatbedpress.com/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-12-12",
-        "time": "12:00",
-        "url": "https://flatbedpress.com/exhibitions/",
-        "venue": "FlatbedPress"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "proof-of-a-year-flatbed-publications-2026---2026-12-12-1200",
-    "venue_display_name": "Flatbed Press & Gallery",
-    "venue_address": "3701 Drossett Dr, Suite 190, Austin, TX 78744"
   },
   {
     "title": "THE NUTCRACKER",
@@ -4950,6 +4845,38 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 3",
+    "dates": [
+      "2026-12-22"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2026-12-22",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-3---2026-12-22-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "THE NUTCRACKER",
     "dates": [
       "2026-12-23"
@@ -5363,6 +5290,38 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 4",
+    "dates": [
+      "2026-12-29"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2026-12-29",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-4---2026-12-29-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "TRANS PANIC!",
     "dates": [
       "2026-12-30"
@@ -5573,6 +5532,38 @@
     "venue_address": "613 W 29th St, Austin, TX 78705"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 5",
+    "dates": [
+      "2027-01-05"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-05",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-5---2027-01-05-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "Janeane Garofalo",
     "dates": [
       "2027-01-08",
@@ -5610,6 +5601,38 @@
     "id": "janeane-garofalo",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 6",
+    "dates": [
+      "2027-01-12"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-12",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-6---2027-01-12-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
   },
   {
     "title": "Anton Nel - Chopin & Friends",
@@ -5782,6 +5805,38 @@
     "venue_address": "613 W 29th St, Austin, TX 78705"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 7",
+    "dates": [
+      "2027-01-19"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-19",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-7---2027-01-19-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "ISHIDA | headlights gone black",
     "dates": [
       "2027-01-20"
@@ -5793,7 +5848,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "one_liner_summary": "IshidaDance's headlights gone black: fractured bodies, dark roads, no escape.",
     "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -5822,7 +5877,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "one_liner_summary": "IshidaDance's headlights gone black: fractured bodies, dark roads, no escape.",
     "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -5883,7 +5938,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "one_liner_summary": "IshidaDance's headlights gone black: fractured bodies, dark roads, no escape.",
     "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -5931,38 +5986,6 @@
     "id": "sam-baker",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "From New York with Love",
-    "dates": [
-      "2027-01-23"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2027-03-13",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "FlatbedPress",
-    "rating": 5,
-    "one_liner_summary": "New York artists explore love and distance through prints at FlatbedPress.",
-    "description": "<p>Unable to evaluate exhibition From New York with Love (LLM unable to find sources).</p>",
-    "url": "https://flatbedpress.com/exhibitions/",
-    "screenings": [
-      {
-        "date": "2027-01-23",
-        "time": "12:00",
-        "url": "https://flatbedpress.com/exhibitions/",
-        "venue": "FlatbedPress"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "from-new-york-with-love---2027-01-23-1200",
-    "venue_display_name": "Flatbed Press & Gallery",
-    "venue_address": "3701 Drossett Dr, Suite 190, Austin, TX 78744"
   },
   {
     "title": "Joshua Fields Millburn",
@@ -6136,7 +6159,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "one_liner_summary": "IshidaDance's headlights gone black: fractured bodies, dark roads, no escape.",
     "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6154,6 +6177,38 @@
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 8",
+    "dates": [
+      "2027-01-26"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-26",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-8---2027-01-26-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "ISHIDA | headlights gone black",
     "dates": [
       "2027-01-27"
@@ -6165,7 +6220,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "one_liner_summary": "IshidaDance's headlights gone black: fractured bodies, dark roads, no escape.",
     "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6194,7 +6249,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "one_liner_summary": "IshidaDance's headlights gone black: fractured bodies, dark roads, no escape.",
     "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -7060,6 +7115,38 @@
     "id": "daphnis-&-gloria---2027-03-052027-03-06-20002000",
     "venue_display_name": "Austin Symphony",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "Mamma Mania! Tribute to ABBA",
+    "dates": [
+      "2027-03-06"
+    ],
+    "times": [
+      "20:00"
+    ],
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "",
+    "description": "<p>Unable to evaluate Mamma Mania! Tribute to ABBA (LLM unable to find sources).</p>",
+    "url": "https://tickets.austintheatre.org/14131/14132",
+    "venue": "Paramount",
+    "screenings": [
+      {
+        "date": "2027-03-06",
+        "time": "20:00",
+        "url": "https://tickets.austintheatre.org/14131/14132",
+        "venue": "Paramount"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "mamma-mania!-tribute-to-abba",
+    "venue_display_name": "Paramount",
+    "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
     "title": "Holbrook Organ Series | Midori Ataka",
