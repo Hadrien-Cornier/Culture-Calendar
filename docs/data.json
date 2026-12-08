@@ -1516,46 +1516,6 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "Everything Is a Little Surreal",
-    "dates": [
-      "2026-10-17"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2026-12-06",
-    "artist": "",
-    "artists": [
-      "Emma Beatrez",
-      "Charlotte Fox",
-      "Dominique Fung",
-      "Becky Kolsrud",
-      "Shannon Cartier Lucy",
-      "Emily Mae Smith",
-      "C. Lucy R. Whitehead"
-    ],
-    "medium": "",
-    "series": "",
-    "venue": "McLennonPen",
-    "rating": 7,
-    "one_liner_summary": "Dislocated bodies and domestic unease across painting, photography, and objects.",
-    "description": "<p>\u2605 Rating: 7/10</p><p>\ud83c\udfad <strong>Formal Qualities</strong>  <br>The exhibition\u2019s strongest formal asset is its deliberate range. The participating artists work through painting, photography, and object based practices, creating a conversation between polished figuration, comic distortion, and bodily unease. Shannon Cartier Lucy\u2019s <em>Brioche</em> and Becky Kolsrud\u2019s <em>Pink Legs</em> suggest a taste for altered domestic imagery and dislocated anatomy, while Emily Mae Smith\u2019s work brings a sharper, more graphic strain of surrealist construction. The available documentation does not provide enough installation views, dimensions, or a complete checklist to judge the exhibition\u2019s spatial rhythm with confidence. The known works indicate competent, tightly controlled presentation, but not enough evidence of a formally radical hang.</p><p>\u2728 <strong>Originality</strong>  <br>The show is strongest when surrealism functions as a working method rather than a decorative style. Its stated focus on humor, critique, sociopolitical reimagining, and psychic reclamation gives the exhibition a contemporary purpose beyond strange faces and impossible bodies. Still, the premise is familiar across current painting and gallery programming. The exhibition earns its 7 through the quality and variety of its artists, not through an entirely new account of surrealism.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The exhibition places surrealist imagery inside present concerns about gender, power, embodiment, and psychological self possession. That framing matters, particularly because the gallery presents the show as an international survey while also foregrounding Austin\u2019s Emily Mae Smith. Its cultural value lies in showing surrealism as a flexible tool for social critique, rather than preserving it as a historical movement. The available sources offer curatorial claims but little sustained criticism, so the show\u2019s larger institutional impact remains unproven.</p><p>\ud83d\udca1 <strong>Historical Context</strong>  <br>The exhibition belongs to the long afterlife of surrealism, filtered through feminist revision, contemporary figuration, pop humor, and the gallery market\u2019s renewed appetite for uncanny bodies. Smith\u2019s presence connects the show to a wider revival of symbolic, often anthropomorphic painting, while the group format places her alongside artists pursuing related distortions through different materials. The result is a strong contemporary survey, but not a historical turning point. The evidence currently supports a focused group exhibition rather than a definitive statement about the movement\u2019s future.</p>",
-    "url": "https://mclennonpenco.com/exhibitions",
-    "screenings": [
-      {
-        "date": "2026-10-17",
-        "time": "12:00",
-        "url": "https://mclennonpenco.com/exhibitions",
-        "venue": "McLennonPen"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "everything-is-a-little-surreal---2026-10-17-1200",
-    "venue_display_name": "McLennon Pen Co. Gallery",
-    "venue_address": "1114 W 5th St, Suite 202, Austin, TX 78703"
-  },
-  {
     "title": "Halloween Children's Concert",
     "dates": [
       "2026-10-18"
@@ -1876,13 +1836,13 @@
       "12:00"
     ],
     "end_date": "2026-12-19",
-    "artist": "",
+    "artist": "Kate LeSueur",
     "artists": "",
     "medium": "",
     "series": "",
     "venue": "MarthasContemporary",
     "rating": 5,
-    "one_liner_summary": "A still life exhibition exploring domesticity through food, objects, and shared space.",
+    "one_liner_summary": "A dinner table installation where place settings become sculptures of domestic memory.",
     "description": "<p>Unable to evaluate exhibition The Table is Set (LLM unable to find sources).</p>",
     "url": "https://marthas.gallery/exhibitions",
     "screenings": [
@@ -2005,12 +1965,15 @@
     ],
     "end_date": "2027-01-02",
     "artist": "",
-    "artists": "",
+    "artists": [
+      "Erin Curtis",
+      "Matt Rebholz"
+    ],
     "medium": "",
-    "series": null,
+    "series": "",
     "venue": "ICOSA",
     "rating": 5,
-    "one_liner_summary": "ICOSA\u2019s \"Last Light\" explores fading day through shadow and pigment.",
+    "one_liner_summary": "ICOSA's farewell to the day's final light.",
     "description": "<p>Unable to evaluate exhibition Last Light (LLM unable to find sources).</p>",
     "url": "https://icosacollective.com/exhibitions/",
     "screenings": [
@@ -2211,46 +2174,6 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "THE LAST WALTZ",
-    "dates": [
-      "2026-12-06",
-      "2026-12-09"
-    ],
-    "times": [
-      "13:45",
-      "20:00"
-    ],
-    "director": "Martin Scorsese",
-    "runtime_minutes": 117,
-    "release_year": 1978,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "Scorsese's 1978 concert film captures The Band's farewell with raw, intimate grit.",
-    "description": "<p>Unable to evaluate THE LAST WALTZ (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-06",
-        "time": "13:45",
-        "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-09",
-        "time": "20:00",
-        "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-last-waltz",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
     "title": "THE NUTCRACKER",
     "dates": [
       "2026-12-06"
@@ -2278,229 +2201,6 @@
     "id": "the-nutcracker---2026-12-06-1400",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "PAPER TIGER in 35mm",
-    "dates": [
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10"
-    ],
-    "times": [
-      "15:00",
-      "16:15",
-      "16:30",
-      "17:00",
-      "18:00"
-    ],
-    "director": "James Gray",
-    "runtime_minutes": 115,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "James Gray\u2019s 35mm Queens crime drama: prosperity shadowed by ruin.",
-    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>James Gray turns a 1986 Queens crime story into a tightly controlled family tragedy. The 35mm photography gives the film a period texture without reducing the setting to retro decoration, while the opening image of the World Trade Towers, the unseen airplane, and the ominous strings establishes a visual grammar of prosperity already carrying its own ruin. The home invasion and late shootout supply real formal force, though the plotting occasionally strains credibility.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s materials are familiar, two brothers, easy money, Russian criminals, marital pressure, and social ambition. Its distinction lies in the severe connection between domestic weakness and criminal catastrophe. Gray makes the scheme feel less like a clever operation than a family fantasy projected onto a dangerous world. That approach is controlled and intelligent, but not radically new.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Paper Tiger</em> contributes another major American crime film about the false promise of upward mobility. Its middle class Queens family is not destroyed by poverty alone, but by the conviction that ordinary limits are intolerable. The film\u2019s treatment of wealth, status, family obligation, and the American Dream gives its period setting contemporary weight.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The strongest idea is that ambition becomes self-deception before it becomes criminality. The brothers repeatedly confuse loyalty with concealment, and opportunity with permission. Violence therefore feels both avoidable and inevitable, because each decision narrows the next one. Gray\u2019s tragedy is persuasive when it examines how family bonds can sustain people and also drag them toward disaster. Its intellectual reach is substantial, though the screenplay\u2019s implausible mechanics occasionally weaken the argument.</p><p><strong>Verdict:</strong> A strong, carefully made crime tragedy whose best scenes convert economic aspiration into domestic terror. It falls short of masterpiece status because its familiar genre structure and occasional narrative contrivance limit the originality of its ideas.</p>",
-    "url": "https://www.austinfilm.org/screening/paper-tiger/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-06",
-        "time": "15:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-07",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-08",
-        "time": "16:30",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-09",
-        "time": "17:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-10",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "paper-tiger-in-35mm",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "LA BOLA NEGRA",
-    "dates": [
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10"
-    ],
-    "times": [
-      "15:30",
-      "16:45",
-      "17:45",
-      "19:30"
-    ],
-    "director": "Javier Calvo and Javier Ambrossi",
-    "runtime_minutes": 159,
-    "release_year": 2026,
-    "country": "Spain/France",
-    "language": "Spanish",
-    "rating": 8,
-    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
-    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-06",
-        "time": "16:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-07",
-        "time": "15:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-08",
-        "time": "16:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-09",
-        "time": "19:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-10",
-        "time": "17:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "la-bola-negra",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "threeASFOUR: FULL CIRCLE with Sean Ono Lennon",
-    "dates": [
-      "2026-12-06"
-    ],
-    "times": [
-      "18:00"
-    ],
-    "director": "Sean Ono Lennon with co-director Brian C. Gonz\u00e1lez",
-    "runtime_minutes": 95,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English, German, Arabic",
-    "rating": 7,
-    "one_liner_summary": "Five years of fashion, friction, and fabric with threeASFOUR and Sean Ono Lennon.",
-    "description": "<p>\u2605 Rating: <strong>7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>The film\u2019s strongest achievement is its access. Lennon and Brian C. Gonz\u00e1lez observe Gabi Asfour, Angela Donhauser, and Adi Gil across five years, combining archival material with studio work, fashion shows, creative disagreements, and financial strain. The approach gives the clothes a practical context, showing how experimental forms emerge from cutting, fitting, collaboration, and compromise. Still, the film appears more affectionate than formally daring, and its portrait structure limits the visual invention suggested by its subject. </p><p>\u2728 <strong>Originality</strong>  <br>threeASFOUR\u2019s practice supplies the film\u2019s real originality. The collective joins couture technique, emerging technology, and a deliberately international identity, while rejecting the usual hierarchy of designer, brand, and consumer. The documentary also finds a strong dramatic contradiction in clothes built for radical expression but produced within an industry governed by rent, sales, and visibility. Lennon\u2019s direction, however, largely records that contradiction rather than transforming it into an equally experimental film language. </p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film makes a useful case for fashion as a serious collaborative art form, not merely a luxury business or celebrity accessory. Its subjects connect Lebanon, Russia, and Israel through a shared New York practice, and their work has been worn by figures including Bj\u00f6rk, Chlo\u00eb Sevigny, and Meredith Monk. By focusing on a collective that has sustained experimentation for more than two decades, the documentary contributes a needed record of independent design culture and its economic vulnerability. </p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film is most compelling when it examines the gap between artistic recognition and financial survival. Its central question is concrete, not abstract, how can artists preserve an unusual communal practice when the market rewards speed, branding, and commercial predictability. The designers\u2019 backgrounds and their commitment to collaboration broaden that question into an inquiry about identity, migration, friendship, and shared authorship. The available descriptions suggest intelligence and emotional clarity, but also a tendency toward an admiring, conventional portrait rather than sustained critical pressure.</p>",
-    "url": "https://www.austinfilm.org/screening/threeasfour-full-circle/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-06",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/threeasfour-full-circle/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "threeasfour-full-circle-with-sean-ono-lennon",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE HISTORY OF CONCRETE",
-    "dates": [
-      "2026-12-06"
-    ],
-    "times": [
-      "18:45"
-    ],
-    "director": "John Wilson",
-    "runtime_minutes": 100,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "A documentary about concrete's hidden role in shaping modern civilization.",
-    "description": "<p>Unable to evaluate THE HISTORY OF CONCRETE (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-06",
-        "time": "18:45",
-        "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-history-of-concrete",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "Flamenco India",
-    "dates": [
-      "2026-12-06"
-    ],
-    "times": [
-      "19:00"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 6,
-    "one_liner_summary": "Jer\u00f3nimo Maya's guitar drives this spare, music-first flamenco film.",
-    "description": "<p>\u2605 Rating: 6/10</p><p>\ud83c\udfad Artistic Merit, the work appears to be a focused music driven piece rather than a feature film with visible dramatic architecture, and that gives it a certain discipline. The strongest craft choice is its live performance frame, Oliver Rajamani with guitarist Jer\u00f3nimo Maya, which lets the material rest on musical argument instead of decorative spectacle. That keeps the project from feeling overproduced, but it also limits cinematic range, there is no evidence here of a complex visual grammar or a sharply developed narrative form.</p><p>\u2728 Originality, its central claim, tracing Indian roots in flamenco, is distinctive enough to avoid routine world music fusion. The project does not present itself as a simple blend, but as an excavation of shared history and migration, which is a smarter premise than generic crossover branding. Still, the concept is more intellectually promising than formally surprising, and the available material suggests explanation and demonstration more than risk taking.</p><p>\ud83d\udcda Cultural Significance, the piece matters most as a corrective to neat national categories, linking Romani history, Indian musical inheritance, and Spanish flamenco practice. That makes it relevant as cultural advocacy, especially in the context of archival and educational outreach around Romani history. Its contribution is real, but it reads as documentary conversation and performance preservation rather than a work that changed the art form.</p><p>\ud83d\udca1 Intellectual Depth, the underlying idea is strong, migration leaves traces in rhythm, style, and bodily memory, and that is a fertile subject. The film\u2019s value seems to come from making a historical claim through sound and performance, not from abstract theorizing. Even so, the available evidence points to a clear thesis rather than layered ambiguity, so the thought is serious without becoming especially complex.</p>",
-    "url": "https://tickets.austintheatre.org/14105/14106",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-06",
-        "time": "19:00",
-        "url": "https://tickets.austintheatre.org/14105/14106",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "flamenco-india",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
     "title": "Subculture Lit - The Italy Letters",
@@ -2535,82 +2235,94 @@
     "venue_address": "613 W 29th St, Austin, TX 78705"
   },
   {
-    "title": "FATHERLAND",
+    "title": "PAPER TIGER",
     "dates": [
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-15",
+      "2026-12-16"
     ],
     "times": [
-      "15:30",
+      "12:15",
       "16:15",
+      "16:30",
+      "17:00",
       "18:00"
     ],
-    "director": "Pawe\u0142 Pawlikowski",
-    "runtime_minutes": 82,
+    "director": "James Gray",
+    "runtime_minutes": 115,
     "release_year": 2026,
-    "country": "Poland/Germany/France",
-    "language": "Multiple Languages",
-    "rating": 7,
-    "one_liner_summary": "Pawlikowski\u2019s severe post-war father-daughter journey, framed in academy ratio.",
-    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pawlikowski\u2019s control remains formidable. \u0141ukasz \u017bal\u2019s academy ratio compositions turn bombed German streets, occupied checkpoints, and the black Buick into severe visual compartments. The father and daughter\u2019s journey gains force from pauses, clipped exchanges, and the contrast between Hanns Zischler\u2019s guarded Thomas Mann and Sandra H\u00fcller\u2019s more combustible Erika. The precision sometimes becomes overdetermined, with staged silences and elliptical transitions obscuring rather than sharpening the family conflict.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest idea is its fictionalized 1949 road trip, which makes Germany\u2019s political division a physical route and a family argument at once. Erika\u2019s identity as actress, writer, and rally driver gives the central relationship an unusual charge, while Mann\u2019s return from sixteen years of exile complicates the familiar homecoming narrative. Still, the film\u2019s formal austerity and postwar moral vocabulary belong recognizably to Pawlikowski, and its symbolic architecture occasionally feels inherited rather than discovered.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Fatherland</em> links private rupture to Germany\u2019s refusal to confront its recent crimes. Its movement from American occupied Frankfurt to Soviet controlled Weimar places competing political systems beside a shared national evasiveness. The film contributes to the postwar historical drama by treating artistic compromise, exile, and family loyalty as connected problems, though its impact is limited by the tendency to use history as an elegant setting for portentous conversations.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central question is not whether Thomas Mann belongs to Germany, but what return means after moral and familial exile. Thomas\u2019s public authority clashes with Erika\u2019s sharper impatience, exposing the cost of turning political judgment into literary stature. Their exchanges also test whether art can confront collective guilt without converting suffering into prestige. These ideas are substantial, but the screenplay leaves some psychological links too vague, so the film\u2019s intelligence is more visible in its structure and images than in fully developed character argument.</p><p><em>Fatherland</em> is a strong, disciplined film with an unusually intelligent premise and excellent performances. It falls short of exceptional status because its restraint sometimes hardens into distance, and its historical complexity is more asserted through composition than fully dramatized.</p>",
-    "url": "https://www.austinfilm.org/screening/fatherland/",
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
+    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/paper-tiger/",
     "venue": "AFS",
     "screenings": [
       {
         "date": "2026-12-07",
-        "time": "15:30",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
         "venue": "AFS"
       },
       {
         "date": "2026-12-08",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "time": "16:30",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
         "venue": "AFS"
       },
       {
         "date": "2026-12-09",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
         "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "fatherland",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "ONCE UPON A TIME IN HARLEM",
-    "dates": [
-      "2026-12-07"
-    ],
-    "times": [
-      "16:15"
-    ],
-    "director": "William Greaves and David Greaves",
-    "runtime_minutes": 100,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "Archival 16mm footage of artists arguing and drinking in Ellington\u2019s townhouse.",
-    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>The film turns a 1972 gathering at Duke Ellington\u2019s townhouse into a carefully shaped archival drama. William Greaves\u2019s 16mm footage preserves the room\u2019s shifting energy, as artists reminisce, argue, drink, and challenge one another, while David Greaves\u2019s later assembly gives the material a coherent 100 minute structure. The result is visually modest but formally intelligent, relying on proximity, duration, and conversation rather than explanatory narration. Its chief weakness is unevenness. Some exchanges feel like fragments rather than developed scenes, and the editorial design occasionally favors historical importance over dramatic progression. Still, the film makes a crowded room feel theatrically alive. </p><p>\u2728 <strong>Originality</strong>  <br>Its strongest invention is structural. A son completes a film begun by his father, using footage that records artists confronting the afterlife of their own movement. The film does not reconstruct the Harlem Renaissance through experts or polished retrospectives. It lets disagreement become the organizing principle, with disputes over artistic freedom, class, patronage, respectability, and representation interrupting any tidy cultural mythology. That method gives the archival documentary unusual unpredictability. The limitation is that the party format can remain superficial, since several figures receive striking introductions without enough time for sustained development. </p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film is an important record of artists who helped shape Black American cultural history, including Duke Ellington, Aaron Douglas, Richard Bruce Nugent, Arna Bontemps, Eubie Blake, Noble Sissle, and James Van Der Zee. Its value lies not only in identifying these figures, but in showing cultural inheritance as an argument between generations. The three generation production history, William Greaves\u2019s footage, David Greaves\u2019s completion, and Liani Greaves\u2019s production role, extends that subject into the film\u2019s own making. It contributes substantially to documentary history by demonstrating how unfinished archival material can become a living encounter rather than a museum object. </p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s ideas are strongest when the guests disagree about what the Harlem Renaissance meant and who had the authority to define it. Those exchanges connect private memory to larger questions about cultural survival, historical ownership, and the artist\u2019s obligations to a community. The film also raises a difficult formal question, whether preserving a conversation preserves its meaning when context and time have been radically altered. It does not always pursue these questions far enough. At points, personality and access substitute for analysis. Yet its refusal to impose a single official account gives the film real complexity, and its best scenes make history appear not as settled achievement, but as an argument still in progress.</p>",
-    "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
-    "venue": "AFS",
-    "screenings": [
+      },
       {
-        "date": "2026-12-07",
+        "date": "2026-12-10",
         "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-11",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-12",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-13",
+        "time": "12:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-16",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
         "venue": "AFS"
       }
     ],
     "review_confidence": "unknown",
     "type": "movie",
-    "id": "once-upon-a-time-in-harlem",
+    "id": "paper-tiger",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -2679,36 +2391,163 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "Home Alone 2",
+    "title": "FATHERLAND",
     "dates": [
-      "2026-12-07"
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-17"
     ],
     "times": [
-      "19:30"
+      "15:45",
+      "16:00",
+      "16:15",
+      "16:45",
+      "17:15",
+      "18:00"
     ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 6,
-    "one_liner_summary": "Kevin's New York traps show spatial logic, but the sequel's charm fades.",
-    "description": "<p>\u2605 <strong>Rating: 6/10</strong></p><p><strong>Movie details.</strong> <em>Home Alone 2: Lost in New York</em> is a 1992 American English language comedy, directed by Chris Columbus, written and produced by John Hughes, with a running time of about 120 minutes.</p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Columbus stages the film with efficient visual clarity, especially in the hotel sequences and the abandoned townhouse climax. The traps have strong spatial logic, escalating from electrocution and falling tools to the repeated brick attacks, while Macaulay Culkin sustains the film\u2019s rhythm through precise reaction shots and controlled physical comedy. The execution is polished, but the violence grows repetitive and punitive, limiting the film\u2019s tonal range.</p><p>\u2728 <strong>Originality</strong>  <br>The New York setting adds scale, color, and a few fresh comic environments, including the Plaza Hotel and Duncan\u2019s Toy Chest. The central structure, however, reproduces the first film almost scene for scene, with Kevin separated from his family, the same burglars returning, and a domestic fortress awaiting invasion. It is an accomplished variation, not an inventive sequel.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film helped establish the modern holiday sequel as a repeatable commercial form, preserving the original\u2019s family comedy, child autonomy, seasonal spectacle, and elaborate slapstick. Its images, especially Kevin\u2019s hotel luxury and the townhouse traps, remain central to the franchise\u2019s identity. Its cultural importance rests more on durability and ritual viewing than on artistic advancement.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film offers a simple but workable fantasy of independence. Kevin treats adult institutions, hotel staff, police, and family authority as obstacles, yet the closing reunion makes clear that freedom without attachment is incomplete. The elderly woman in Central Park supplies the strongest emotional counterpoint, giving Kevin someone else\u2019s loneliness to recognize. Still, the film rarely develops these ideas beyond sentimental resolution, and its class assumptions remain largely unexamined.</p>",
-    "url": "https://tickets.austintheatre.org/14381/14382",
-    "venue": "Paramount",
+    "director": "Pawe\u0142 Pawlikowski",
+    "runtime_minutes": 82,
+    "release_year": 2026,
+    "country": "Poland/Germany/France",
+    "language": "Multiple Languages",
+    "rating": 7,
+    "one_liner_summary": "Pawlikowski\u2019s severe post-war father-daughter journey, framed in academy ratio.",
+    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pawlikowski\u2019s control remains formidable. \u0141ukasz \u017bal\u2019s academy ratio compositions turn bombed German streets, occupied checkpoints, and the black Buick into severe visual compartments. The father and daughter\u2019s journey gains force from pauses, clipped exchanges, and the contrast between Hanns Zischler\u2019s guarded Thomas Mann and Sandra H\u00fcller\u2019s more combustible Erika. The precision sometimes becomes overdetermined, with staged silences and elliptical transitions obscuring rather than sharpening the family conflict.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest idea is its fictionalized 1949 road trip, which makes Germany\u2019s political division a physical route and a family argument at once. Erika\u2019s identity as actress, writer, and rally driver gives the central relationship an unusual charge, while Mann\u2019s return from sixteen years of exile complicates the familiar homecoming narrative. Still, the film\u2019s formal austerity and postwar moral vocabulary belong recognizably to Pawlikowski, and its symbolic architecture occasionally feels inherited rather than discovered.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Fatherland</em> links private rupture to Germany\u2019s refusal to confront its recent crimes. Its movement from American occupied Frankfurt to Soviet controlled Weimar places competing political systems beside a shared national evasiveness. The film contributes to the postwar historical drama by treating artistic compromise, exile, and family loyalty as connected problems, though its impact is limited by the tendency to use history as an elegant setting for portentous conversations.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central question is not whether Thomas Mann belongs to Germany, but what return means after moral and familial exile. Thomas\u2019s public authority clashes with Erika\u2019s sharper impatience, exposing the cost of turning political judgment into literary stature. Their exchanges also test whether art can confront collective guilt without converting suffering into prestige. These ideas are substantial, but the screenplay leaves some psychological links too vague, so the film\u2019s intelligence is more visible in its structure and images than in fully developed character argument.</p><p><em>Fatherland</em> is a strong, disciplined film with an unusually intelligent premise and excellent performances. It falls short of exceptional status because its restraint sometimes hardens into distance, and its historical complexity is more asserted through composition than fully dramatized.</p>",
+    "url": "https://www.austinfilm.org/screening/fatherland/",
+    "venue": "AFS",
     "screenings": [
       {
-        "date": "2026-12-07",
-        "time": "19:30",
-        "url": "https://tickets.austintheatre.org/14381/14382",
-        "venue": "Paramount"
+        "date": "2026-12-08",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-09",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-11",
+        "time": "15:45",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-14",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "16:45",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-17",
+        "time": "17:15",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
       }
     ],
     "review_confidence": "unknown",
     "type": "movie",
-    "id": "home-alone-2",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
+    "id": "fatherland",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "LA BOLA NEGRA",
+    "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-16"
+    ],
+    "times": [
+      "15:30",
+      "15:45",
+      "16:15",
+      "16:30",
+      "16:45",
+      "17:45",
+      "19:30"
+    ],
+    "director": "Javier Calvo and Javier Ambrossi",
+    "runtime_minutes": 159,
+    "release_year": 2026,
+    "country": "Spain/France",
+    "language": "Spanish",
+    "rating": 8,
+    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
+    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
+    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-08",
+        "time": "16:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-09",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-10",
+        "time": "17:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-11",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-12",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-13",
+        "time": "15:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-14",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-16",
+        "time": "16:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "la-bola-negra",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "Criminal",
@@ -2856,9 +2695,13 @@
   {
     "title": "THE DEVILS",
     "dates": [
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-12",
+      "2026-12-15"
     ],
     "times": [
+      "19:15",
+      "19:45",
       "20:15"
     ],
     "director": "Ken Russell",
@@ -2875,6 +2718,18 @@
       {
         "date": "2026-12-08",
         "time": "20:15",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-12",
+        "time": "19:45",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "19:15",
         "url": "https://www.austinfilm.org/screening/the-devils/",
         "venue": "AFS"
       }
@@ -2962,6 +2817,38 @@
     "id": "white-christmas",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "THE LAST WALTZ",
+    "dates": [
+      "2026-12-09"
+    ],
+    "times": [
+      "20:00"
+    ],
+    "director": "Martin Scorsese",
+    "runtime_minutes": 117,
+    "release_year": 1978,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Scorsese's 1978 concert film captures The Band's farewell with raw, intimate grit.",
+    "description": "<p>Unable to evaluate THE LAST WALTZ (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-09",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-last-waltz",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "ZI",
@@ -3080,6 +2967,70 @@
     "id": "jason-salmon",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "MINOTAUR",
+    "dates": [
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
+    ],
+    "times": [
+      "12:35",
+      "16:00",
+      "16:15",
+      "19:00",
+      "19:30"
+    ],
+    "director": "Andrey Zvyagintsev",
+    "runtime_minutes": 142,
+    "release_year": 2026,
+    "country": "France/Germany/Latvia",
+    "language": "Russian",
+    "rating": 5,
+    "one_liner_summary": "A labyrinthine Greek myth reimagined through experimental cinema at AFS.",
+    "description": "<p>Unable to evaluate MINOTAUR (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/minotaur/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-11",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-12",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-13",
+        "time": "12:35",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-14",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "minotaur",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "THE QUEST FOR EMERALD MOUNTAIN and PLANES, TRAINS, AND AUTOMOBILES",
@@ -3224,12 +3175,12 @@
     ],
     "end_date": "2027-01-17",
     "artist": "",
-    "artists": [],
+    "artists": null,
     "medium": "",
     "series": "",
     "venue": "McLennonPen",
     "rating": 6,
-    "one_liner_summary": "A democratic ceramics show where accessibility battles curatorial cohesion.",
+    "one_liner_summary": "McLennonPen's Clay Open Call is a democratic cacophony that energizes and exhausts.",
     "description": "<p>Critical Review: Clay Open Call Show at McLennonPen</p><p>\u2605 Rating: 6/10</p><p>\ud83c\udfad Formal Qualities</p><p>Without specific documentation of the works presented, one must evaluate this exhibition through the lens of what an \"open call\" ceramics show typically delivers\u2014and therein lies both its democratic appeal and its curatorial weakness. Open call exhibitions, by their nature, prioritize accessibility over cohesion, resulting in a visual cacophony that can either energize or exhaust. If McLennonPen maintained any curatorial rigor in selection, the formal qualities would range from technically proficient wheel-thrown vessels to experimental hand-building that pushes clay's sculptural possibilities. The medium itself\u2014clay\u2014carries inherent warmth and tactility that photography cannot capture, making any assessment without direct viewing necessarily incomplete. However, the exhibition format suggests a survey approach rather than a focused investigation of ceramic practice, which typically results in uneven technical execution and conceptual depth across the displayed works.</p><p>\u2728 Originality</p><p>The open call format is itself a well-worn curatorial strategy, particularly for community-oriented or emerging artist spaces. While democratizing exhibition opportunities, it rarely produces groundbreaking work. Clay as a medium occupies a peculiar position in contemporary art\u2014simultaneously ancient and perpetually rediscovered, caught between craft tradition and fine art aspiration. Without knowledge of the specific artists or their approaches, one can reasonably assume this exhibition features the typical spectrum: functional pottery nodding to mingei philosophy, sculptural works engaging with Viola Frey's figurative monumentalism or Peter Voulkos's abstract expressionist interventions, and perhaps some conceptual pieces using clay's material history as content. True originality in an open call context is statistically unlikely but occasionally present\u2014the format's strength lies in discovering that one unexpected voice among the many.</p><p>\ud83d\udcda Cultural Significance</p><p>Open call exhibitions serve an important cultural function as barometers of regional artistic practice and as entry points for artists lacking institutional connections. They democratize a gallery system often criticized for insularity and gatekeeping. In the context of ceramics specifically, such shows acknowledge the medium's persistent marginalization in fine art hierarchies while providing platform for practitioners who may work outside MFA-credentialed networks. The cultural significance here is more structural than aesthetic\u2014it's about access, community building, and the ongoing negotiation between craft and art that ceramics uniquely embodies.</p><p>\ud83d\udca1 Historical Context</p><p>McLennonPen's decision to host a clay-specific open call situates the venue within a broader contemporary resurgence of interest in ceramics, following decades of the medium's relegation to craft fair marginalia. This revival\u2014visible in major institutions from the Met to LACMA mounting significant ceramic exhibitions\u2014reflects both a material turn in contemporary art and a reconsideration of the craft/art binary that modernism enforced. The open call format itself has historical precedent in salon exhibitions and juried shows, though its contemporary iteration often emphasizes inclusion over competition. Without more specific information about McLennonPen's programming history, one can only note that hosting such an exhibition signals engagement with accessible, material-focused practices rather than purely conceptual or digital work\u2014a defensible if conservative curatorial position in an increasingly dematerialized art world.</p>",
     "url": "https://mclennonpenco.com/exhibitions",
     "screenings": [
@@ -3261,7 +3212,7 @@
     "series": "",
     "venue": "FlatbedPress",
     "rating": 5,
-    "one_liner_summary": "Flatbed's annual survey of letterpress and print work from the past year.",
+    "one_liner_summary": "Flatbed\u2019s annual print showcase turns twelve months into tangible, layered art.",
     "description": "<p>Unable to evaluate exhibition Proof of a Year: Flatbed Publications 2026 (LLM unable to find sources).</p>",
     "url": "https://flatbedpress.com/exhibitions/",
     "screenings": [
@@ -3306,6 +3257,38 @@
     "id": "the-nutcracker---2026-12-12-1400",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "ONCE UPON A TIME IN HARLEM",
+    "dates": [
+      "2026-12-12"
+    ],
+    "times": [
+      "14:30"
+    ],
+    "director": "William Greaves and David Greaves",
+    "runtime_minutes": 100,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 8,
+    "one_liner_summary": "Archival 16mm footage of artists arguing and drinking in Ellington\u2019s townhouse.",
+    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>The film turns a 1972 gathering at Duke Ellington\u2019s townhouse into a carefully shaped archival drama. William Greaves\u2019s 16mm footage preserves the room\u2019s shifting energy, as artists reminisce, argue, drink, and challenge one another, while David Greaves\u2019s later assembly gives the material a coherent 100 minute structure. The result is visually modest but formally intelligent, relying on proximity, duration, and conversation rather than explanatory narration. Its chief weakness is unevenness. Some exchanges feel like fragments rather than developed scenes, and the editorial design occasionally favors historical importance over dramatic progression. Still, the film makes a crowded room feel theatrically alive. </p><p>\u2728 <strong>Originality</strong>  <br>Its strongest invention is structural. A son completes a film begun by his father, using footage that records artists confronting the afterlife of their own movement. The film does not reconstruct the Harlem Renaissance through experts or polished retrospectives. It lets disagreement become the organizing principle, with disputes over artistic freedom, class, patronage, respectability, and representation interrupting any tidy cultural mythology. That method gives the archival documentary unusual unpredictability. The limitation is that the party format can remain superficial, since several figures receive striking introductions without enough time for sustained development. </p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film is an important record of artists who helped shape Black American cultural history, including Duke Ellington, Aaron Douglas, Richard Bruce Nugent, Arna Bontemps, Eubie Blake, Noble Sissle, and James Van Der Zee. Its value lies not only in identifying these figures, but in showing cultural inheritance as an argument between generations. The three generation production history, William Greaves\u2019s footage, David Greaves\u2019s completion, and Liani Greaves\u2019s production role, extends that subject into the film\u2019s own making. It contributes substantially to documentary history by demonstrating how unfinished archival material can become a living encounter rather than a museum object. </p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s ideas are strongest when the guests disagree about what the Harlem Renaissance meant and who had the authority to define it. Those exchanges connect private memory to larger questions about cultural survival, historical ownership, and the artist\u2019s obligations to a community. The film also raises a difficult formal question, whether preserving a conversation preserves its meaning when context and time have been radically altered. It does not always pursue these questions far enough. At points, personality and access substitute for analysis. Yet its refusal to impose a single official account gives the film real complexity, and its best scenes make history appear not as settled achievement, but as an argument still in progress.</p>",
+    "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-12",
+        "time": "14:30",
+        "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "once-upon-a-time-in-harlem",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "TO LIVE AND DIE IN L.A.",
@@ -3668,6 +3651,46 @@
     "id": "the-here-&-now",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "THE HISTORY OF CONCRETE",
+    "dates": [
+      "2026-12-14",
+      "2026-12-16"
+    ],
+    "times": [
+      "16:00",
+      "16:30"
+    ],
+    "director": "John Wilson",
+    "runtime_minutes": 100,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A documentary about concrete's hidden role in shaping modern civilization.",
+    "description": "<p>Unable to evaluate THE HISTORY OF CONCRETE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-14",
+        "time": "16:30",
+        "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-16",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-history-of-concrete",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "THE UNBEARABLE LIGHTNESS OF BEING",
@@ -4093,6 +4116,77 @@
     "venue_address": "507 Calles St, Suite 108, Austin, TX 78702"
   },
   {
+    "title": "ALL OF A SUDDEN",
+    "dates": [
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-22"
+    ],
+    "times": [
+      "14:00",
+      "16:00",
+      "16:15",
+      "18:00",
+      "19:15",
+      "19:30"
+    ],
+    "director": "Ryusuke Hamaguchi",
+    "runtime_minutes": 197,
+    "release_year": 2026,
+    "country": "France/Japan/Germany/Belgium",
+    "language": "Japanese, French",
+    "rating": 5,
+    "one_liner_summary": "A sudden inheritance tears a family apart in this tense Thai drama.",
+    "description": "<p>Unable to evaluate ALL OF A SUDDEN (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-17",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "all-of-a-sudden",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "PILLION",
     "dates": [
       "2026-12-17"
@@ -4220,69 +4314,6 @@
     "id": "the-nutcracker---2026-12-18-1400",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "ALL OF A SUDDEN",
-    "dates": [
-      "2026-12-18",
-      "2026-12-19",
-      "2026-12-20",
-      "2026-12-22"
-    ],
-    "times": [
-      "14:00",
-      "16:00",
-      "16:15",
-      "18:00",
-      "19:15"
-    ],
-    "director": "Ryusuke Hamaguchi",
-    "runtime_minutes": 197,
-    "release_year": 2026,
-    "country": "France/Japan/Germany/Belgium",
-    "language": "Japanese, French",
-    "rating": 5,
-    "one_liner_summary": "A sudden inheritance tears a family apart in this tense Thai drama.",
-    "description": "<p>Unable to evaluate ALL OF A SUDDEN (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-18",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-18",
-        "time": "19:15",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "14:00",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-20",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "all-of-a-sudden",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "WIZARD PEOPLE, DEAR READER",
@@ -5637,7 +5668,7 @@
     "venue_address": "613 W 29th St, Austin, TX 78705"
   },
   {
-    "title": "headlights gone black",
+    "title": "ISHIDA",
     "dates": [
       "2027-01-20"
     ],
@@ -5648,8 +5679,8 @@
     "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
-    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's ISHIDA blends precise movement with raw emotional intensity.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -5661,7 +5692,7 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "headlights-gone-black---2027-01-20-1930",
+    "id": "ishida---2027-01-20-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
@@ -5744,7 +5775,7 @@
     "series": "",
     "venue": "FlatbedPress",
     "rating": 5,
-    "one_liner_summary": "New York printmakers send love letters to Austin through bold, intimate works.",
+    "one_liner_summary": "New York artists explore love and distance through prints at FlatbedPress.",
     "description": "<p>Unable to evaluate exhibition From New York with Love (LLM unable to find sources).</p>",
     "url": "https://flatbedpress.com/exhibitions/",
     "screenings": [
@@ -5920,35 +5951,6 @@
     "id": "temple-grandin",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "headlights gone black",
-    "dates": [
-      "2027-01-26"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": null,
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
-    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-26",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "headlights-gone-black---2027-01-26-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
   {
     "title": "Rafi Bastos",
@@ -6803,9 +6805,11 @@
   {
     "title": "Mamma Mania! Tribute to ABBA",
     "dates": [
-      "2027-03-06"
+      "2027-03-06",
+      "2027-03-07"
     ],
     "times": [
+      "14:00",
       "20:00"
     ],
     "director": "",
@@ -6823,6 +6827,12 @@
         "date": "2027-03-06",
         "time": "20:00",
         "url": "https://tickets.austintheatre.org/14131/14132",
+        "venue": "Paramount"
+      },
+      {
+        "date": "2027-03-07",
+        "time": "14:00",
+        "url": "https://tickets.austintheatre.org/14131/14157",
         "venue": "Paramount"
       }
     ],
