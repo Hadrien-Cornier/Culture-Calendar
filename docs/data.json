@@ -908,6 +908,70 @@
     "venue_address": "4800 Alexander Ave, Austin, TX 78756"
   },
   {
+    "title": "Selections from the Collection: Juan Sandoval Jr.",
+    "dates": [
+      "2026-09-11"
+    ],
+    "times": [
+      "10:00"
+    ],
+    "end_date": "2027-01-03",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "MexicArte",
+    "rating": 5,
+    "one_liner_summary": "Juan Sandoval Jr.'s vivid prints explore Chicano identity and borderland life.",
+    "description": "<p>Unable to evaluate exhibition Selections from the Collection: Juan Sandoval Jr. (LLM unable to find sources).</p>",
+    "url": "https://mexic-artemuseum.org/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-09-11",
+        "time": "10:00",
+        "url": "https://mexic-artemuseum.org/exhibitions/",
+        "venue": "MexicArte"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "selections-from-the-collection-juan-sandoval-jr.---2026-09-11-1000",
+    "venue_display_name": "Mexic-Arte Museum",
+    "venue_address": "419 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "D\u00eda de los Muertos: Coleccionando Memorias",
+    "dates": [
+      "2026-09-11"
+    ],
+    "times": [
+      "10:00"
+    ],
+    "end_date": "2027-01-03",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "MexicArte",
+    "rating": 5,
+    "one_liner_summary": "Ofrendas and memory objects honor ancestors in this Mexican folk art exhibition.",
+    "description": "<p>Unable to evaluate exhibition D\u00eda de los Muertos: Coleccionando Memorias (LLM unable to find sources).</p>",
+    "url": "https://mexic-artemuseum.org/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-09-11",
+        "time": "10:00",
+        "url": "https://mexic-artemuseum.org/exhibitions/",
+        "venue": "MexicArte"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "d\u00eda-de-los-muertos-coleccionando-memorias---2026-09-11-1000",
+    "venue_display_name": "Mexic-Arte Museum",
+    "venue_address": "419 Congress Ave, Austin, TX 78701"
+  },
+  {
     "title": "Bach & Beer",
     "dates": [
       "2026-09-11"
@@ -1076,6 +1140,70 @@
     "id": "a-midsummer-nights-dream---2026-09-26-1930",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "Haas Brothers: Uncanny Valley",
+    "dates": [
+      "2026-09-27"
+    ],
+    "times": [
+      "10:00"
+    ],
+    "end_date": "2027-01-17",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "Blanton",
+    "rating": 5,
+    "one_liner_summary": "Twisted ceramics and furry sculptures blur the line between human and machine.",
+    "description": "<p>Unable to evaluate exhibition Haas Brothers: Uncanny Valley (LLM unable to find sources).</p>",
+    "url": "https://blantonmuseum.org/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-09-27",
+        "time": "10:00",
+        "url": "https://blantonmuseum.org/exhibitions/",
+        "venue": "Blanton"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "haas-brothers-uncanny-valley---2026-09-27-1000",
+    "venue_display_name": "Blanton Museum of Art",
+    "venue_address": "200 E Martin Luther King Jr Blvd, Austin, TX 78712"
+  },
+  {
+    "title": "The European Avant-Garde: From Impressionism to Cubism",
+    "dates": [
+      "2026-09-27"
+    ],
+    "times": [
+      "10:00"
+    ],
+    "end_date": "2029-08-05",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "Blanton",
+    "rating": 5,
+    "one_liner_summary": "A bold leap from Impressionist light to Cubist fragmentation at Blanton.",
+    "description": "<p>Unable to evaluate exhibition The European Avant-Garde: From Impressionism to Cubism (LLM unable to find sources).</p>",
+    "url": "https://blantonmuseum.org/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-09-27",
+        "time": "10:00",
+        "url": "https://blantonmuseum.org/exhibitions/",
+        "venue": "Blanton"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "the-european-avant-garde-from-impressionism-to-cubism---2026-09-27-1000",
+    "venue_display_name": "Blanton Museum of Art",
+    "venue_address": "200 E Martin Luther King Jr Blvd, Austin, TX 78712"
   },
   {
     "title": "Eurotour: A Medieval Odyssey, c. 1100-1450",
@@ -1268,6 +1396,38 @@
     "id": "ofrenda---2026-10-04-1400",
     "venue_display_name": "Austin Opera",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "Shadows on Stone: Portraits of Colonial Mexican Architecture",
+    "dates": [
+      "2026-10-10"
+    ],
+    "times": [
+      "10:00"
+    ],
+    "end_date": "2027-01-31",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "Blanton",
+    "rating": 5,
+    "one_liner_summary": "Stone facades and shadowed arches reveal Mexico\u2019s colonial past in crisp photographs.",
+    "description": "<p>Unable to evaluate exhibition Shadows on Stone: Portraits of Colonial Mexican Architecture (LLM unable to find sources).</p>",
+    "url": "https://blantonmuseum.org/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-10-10",
+        "time": "10:00",
+        "url": "https://blantonmuseum.org/exhibitions/",
+        "venue": "Blanton"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "shadows-on-stone-portraits-of-colonial-mexican-architecture---2026-10-10-1000",
+    "venue_display_name": "Blanton Museum of Art",
+    "venue_address": "200 E Martin Luther King Jr Blvd, Austin, TX 78712"
   },
   {
     "title": "Pulcinella",
@@ -1568,6 +1728,38 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
+    "title": "Connecting Stories: Texas in 1776",
+    "dates": [
+      "2026-11-15"
+    ],
+    "times": [
+      "10:00"
+    ],
+    "end_date": "2027-02-14",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "MexicArte",
+    "rating": 5,
+    "one_liner_summary": "MexicArte maps Texas\u2019s overlooked 1776 through Indigenous and Spanish colonial artifacts.",
+    "description": "<p>Unable to evaluate exhibition Connecting Stories: Texas in 1776 (LLM unable to find sources).</p>",
+    "url": "https://mexic-artemuseum.org/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-11-15",
+        "time": "10:00",
+        "url": "https://mexic-artemuseum.org/exhibitions/",
+        "venue": "MexicArte"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "connecting-stories-texas-in-1776---2026-11-15-1000",
+    "venue_display_name": "Mexic-Arte Museum",
+    "venue_address": "419 Congress Ave, Austin, TX 78701"
+  },
+  {
     "title": "Tha\u00efs",
     "dates": [
       "2026-11-15"
@@ -1644,13 +1836,13 @@
       "12:00"
     ],
     "end_date": "2026-12-19",
-    "artist": "",
+    "artist": "Kate LeSueur",
     "artists": "",
     "medium": "",
     "series": "",
     "venue": "MarthasContemporary",
     "rating": 5,
-    "one_liner_summary": "A still life exhibition exploring domesticity through food, objects, and shared space.",
+    "one_liner_summary": "A dinner table installation where place settings become sculptures of domestic memory.",
     "description": "<p>Unable to evaluate exhibition The Table is Set (LLM unable to find sources).</p>",
     "url": "https://marthas.gallery/exhibitions",
     "screenings": [
@@ -1773,15 +1965,12 @@
     ],
     "end_date": "2027-01-02",
     "artist": "",
-    "artists": [
-      "Erin Curtis",
-      "Matt Rebholz"
-    ],
+    "artists": "Erin Curtis and Matt Rebholz",
     "medium": "",
     "series": "",
     "venue": "ICOSA",
     "rating": 5,
-    "one_liner_summary": "ICOSA's farewell to the day's final light.",
+    "one_liner_summary": "ICOSA artists capture the fleeting light of dusk.",
     "description": "<p>Unable to evaluate exhibition Last Light (LLM unable to find sources).</p>",
     "url": "https://icosacollective.com/exhibitions/",
     "screenings": [
@@ -1979,166 +2168,40 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "FATHERLAND",
+    "title": "THE MUPPET CHRISTMAS CAROL",
     "dates": [
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-11",
-      "2026-12-14",
-      "2026-12-15",
-      "2026-12-17"
+      "2026-12-08"
     ],
     "times": [
-      "15:45",
-      "16:00",
-      "16:15",
-      "16:45",
-      "17:15",
-      "18:00"
+      "19:30"
     ],
-    "director": "Pawe\u0142 Pawlikowski",
-    "runtime_minutes": 82,
-    "release_year": 2026,
-    "country": "Poland/Germany/France",
-    "language": "Multiple Languages",
-    "rating": 7,
-    "one_liner_summary": "Pawlikowski\u2019s severe post-war father-daughter journey, framed in academy ratio.",
-    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pawlikowski\u2019s control remains formidable. \u0141ukasz \u017bal\u2019s academy ratio compositions turn bombed German streets, occupied checkpoints, and the black Buick into severe visual compartments. The father and daughter\u2019s journey gains force from pauses, clipped exchanges, and the contrast between Hanns Zischler\u2019s guarded Thomas Mann and Sandra H\u00fcller\u2019s more combustible Erika. The precision sometimes becomes overdetermined, with staged silences and elliptical transitions obscuring rather than sharpening the family conflict.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest idea is its fictionalized 1949 road trip, which makes Germany\u2019s political division a physical route and a family argument at once. Erika\u2019s identity as actress, writer, and rally driver gives the central relationship an unusual charge, while Mann\u2019s return from sixteen years of exile complicates the familiar homecoming narrative. Still, the film\u2019s formal austerity and postwar moral vocabulary belong recognizably to Pawlikowski, and its symbolic architecture occasionally feels inherited rather than discovered.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Fatherland</em> links private rupture to Germany\u2019s refusal to confront its recent crimes. Its movement from American occupied Frankfurt to Soviet controlled Weimar places competing political systems beside a shared national evasiveness. The film contributes to the postwar historical drama by treating artistic compromise, exile, and family loyalty as connected problems, though its impact is limited by the tendency to use history as an elegant setting for portentous conversations.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central question is not whether Thomas Mann belongs to Germany, but what return means after moral and familial exile. Thomas\u2019s public authority clashes with Erika\u2019s sharper impatience, exposing the cost of turning political judgment into literary stature. Their exchanges also test whether art can confront collective guilt without converting suffering into prestige. These ideas are substantial, but the screenplay leaves some psychological links too vague, so the film\u2019s intelligence is more visible in its structure and images than in fully developed character argument.</p><p><em>Fatherland</em> is a strong, disciplined film with an unusually intelligent premise and excellent performances. It falls short of exceptional status because its restraint sometimes hardens into distance, and its historical complexity is more asserted through composition than fully dramatized.</p>",
-    "url": "https://www.austinfilm.org/screening/fatherland/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-08",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-09",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-11",
-        "time": "15:45",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-14",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "16:45",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-17",
-        "time": "17:15",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "fatherland",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "PAPER TIGER",
-    "dates": [
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-15",
-      "2026-12-16"
-    ],
-    "times": [
-      "12:15",
-      "16:15",
-      "16:30",
-      "17:00",
-      "18:00"
-    ],
-    "director": "James Gray",
-    "runtime_minutes": 115,
-    "release_year": 2026,
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
     "country": "USA",
     "language": "English",
     "rating": 5,
-    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
-    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/paper-tiger/",
-    "venue": "AFS",
+    "one_liner_summary": "Gonzo as Dickens, Kermit as Scrooge: Muppet mayhem meets holiday heart.",
+    "description": "<p>Unable to evaluate THE MUPPET CHRISTMAS CAROL (LLM unable to find sources).</p>",
+    "url": "https://hyperrealfilm.club/events/12-8/muppet-christmas-carol-movie-screening",
+    "venue": "Hyperreal",
     "screenings": [
       {
         "date": "2026-12-08",
-        "time": "16:30",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-09",
-        "time": "17:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-10",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-11",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-12",
-        "time": "17:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-13",
-        "time": "12:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-16",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
+        "time": "19:30",
+        "url": "https://hyperrealfilm.club/events/12-8/muppet-christmas-carol-movie-screening",
+        "venue": "Hyperreal"
       }
     ],
     "review_confidence": "unknown",
     "type": "movie",
-    "id": "paper-tiger",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+    "id": "the-muppet-christmas-carol",
+    "venue_display_name": "Hyperreal",
+    "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
     "title": "LA BOLA NEGRA",
     "dates": [
-      "2026-12-08",
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
@@ -2152,7 +2215,6 @@
       "15:45",
       "16:15",
       "16:30",
-      "16:45",
       "17:45",
       "19:30"
     ],
@@ -2167,12 +2229,6 @@
     "url": "https://www.austinfilm.org/screening/la-bola-negra/",
     "venue": "AFS",
     "screenings": [
-      {
-        "date": "2026-12-08",
-        "time": "16:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
       {
         "date": "2026-12-09",
         "time": "19:30",
@@ -2221,243 +2277,6 @@
     "id": "la-bola-negra",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "Criminal",
-    "dates": [
-      "2026-12-08",
-      "2026-12-09"
-    ],
-    "times": [
-      "19:00"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 4,
-    "one_liner_summary": "Convicted killer inherits dead agent's memories, but execution is blunt and shouty.",
-    "description": "<p>\u2605 Rating: 4/10</p><p>\ud83c\udfad Artistic Merit, the film has a glossy surface and a cast that knows how to fill the frame, but the execution is blunt. The memory transfer premise gives it a pulp hook, yet the direction treats that idea like a routine chase engine, with gunfire, torture, and shouted exposition doing the heavy lifting instead of visual invention or tonal control.</p><p>\u2728 Originality, the central conceit, a convicted killer carrying a dead CIA agent\u2019s memories, is a good one, but the movie quickly collapses into familiar espionage hardware. The reviews describe it as a Bourne-like procedural, and that fits, the plot keeps borrowing the shape of better genre work while offering only a crude science-fiction garnish.</p><p>\ud83d\udcda Cultural Significance, the film has little evident impact beyond being a star-studded curiosity. It sits in the long line of mid-budget action thrillers that bank on premise and casting, then fades once the novelty wears off.</p><p>\ud83d\udca1 Intellectual Depth, the movie gestures at identity, memory, and whether a violent man can be remade through another life\u2019s knowledge, but it does not push those questions very far. The material is most interesting in concept, less so in drama, because the script seems more eager to move pieces around than to examine what it means for Jerico Stewart to inherit Bill Pope\u2019s memories and then act on them.</p>",
-    "url": "https://tickets.austintheatre.org/14247/14248",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-08",
-        "time": "19:00",
-        "url": "https://tickets.austintheatre.org/14247/14248",
-        "venue": "Paramount"
-      },
-      {
-        "date": "2026-12-09",
-        "time": "19:00",
-        "url": "https://tickets.austintheatre.org/14247/14265",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "criminal",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "The Moth",
-    "dates": [
-      "2026-12-08"
-    ],
-    "times": [
-      "19:00"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 4,
-    "one_liner_summary": "A runaway heiress dodges Mardi Gras crowds in this brisk, uneven 64-minute curio.",
-    "description": "<p>\u2605 Rating: 4/10</p><p>\ud83c\udfad Artistic Merit, the film appears modest and likely uneven, with the available material pointing to a narrow premise rather than a fully realized dramatic design. If this is the 1934 Fred Newmeyer film, it runs just 64 minutes and centers on a runaway heiress in Mardi Gras New Orleans, a setup that sounds brisk but not especially demanding in form or scale.</p><p>\u2728 Originality, the premise has some flavor, a heiress, a pursuit, and a carnival setting, but the basic romance chase structure is familiar and does not suggest much formal risk. Nothing in the available description indicates unusual structure, visual invention, or a sharply singular point of view.</p><p>\ud83d\udcda Cultural Significance, this does not look like a major touchstone. The film seems more like a minor period entertainment than a work that altered style, industry practice, or critical conversation.</p><p>\ud83d\udca1 Intellectual Depth, limited. The story, as described, leans on class, disguise, and romantic pursuit, but there is no sign of layered argument, moral pressure, or psychological complexity beyond standard genre mechanics.</p><p>On the evidence available, this is a competent early drama with a few appealing ingredients, not a standout work. The short runtime and straightforward premise keep it from collapsing, but they also keep it from earning more than a middling score.</p>",
-    "url": "https://tickets.austintheatre.org/14098/14099",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-08",
-        "time": "19:00",
-        "url": "https://tickets.austintheatre.org/14098/14099",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-moth",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "MILLION DOLLAR MERMAID",
-    "dates": [
-      "2026-12-08",
-      "2026-12-12"
-    ],
-    "times": [
-      "15:00",
-      "19:30"
-    ],
-    "director": "Mervyn LeRoy",
-    "runtime_minutes": 115,
-    "release_year": 1952,
-    "country": "USA",
-    "language": "English",
-    "rating": 7,
-    "one_liner_summary": "Esther Williams swims through Busby Berkeley\u2019s Technicolor water ballets.",
-    "description": "<p>\u2605 Rating: <strong>7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Mervyn LeRoy\u2019s film is a polished MGM spectacle, built around Esther Williams\u2019s athletic control and George Folsey\u2019s Technicolor cinematography. Busby Berkeley\u2019s water choreography supplies the strongest passages, especially the Hippodrome sequence with towering fountains, colored smoke, and massed swimmers arranged as moving geometry. Williams carries the film physically, turning dives, underwater formations, and synchronized movement into character expression. The dramatic scenes are less assured. Victor Mature\u2019s broad romantic performance and the episodic screenplay reduce Annette Kellerman\u2019s ambition to a series of publicity crises and reconciliations.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s story is conventional, but its aquatic staging remains unusually inventive. Swimming, ballet, vaudeville, fashion controversy, and circus display are fused into one production language rather than treated as separate attractions. The one piece bathing suit functions as both plot device and visual manifesto, making public scandal part of the spectacle. Still, the film repeatedly retreats into familiar romance, comic relief, and biographical simplification. Its originality belongs to the form of the water numbers, not to its narrative design.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>Million Dollar Mermaid helped define Esther Williams\u2019s screen identity and stands as one of the clearest examples of the Hollywood aquatic musical. It also converts Kellerman\u2019s challenge to restrictive public standards into a commercially safe star vehicle. The film\u2019s historical value lies in that contradiction, it presents female physical independence while packaging it for consumption through glamour, romance, and spectacle. As biography, it is loose. As evidence of early 1950s studio cinema\u2019s ability to monumentalize the female body, it is substantial.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film has limited psychological complexity, but it contains a useful conflict between athletic achievement and entertainment value. Kellerman wants bodily freedom and artistic legitimacy, while promoters turn those goals into marketable sensation. The Boston bathing suit episode makes that tension explicit, her body becomes controversial precisely because it is functional rather than ornamental. The screenplay does not develop this idea consistently, and the romance repeatedly displaces it. The result is a strong visual argument weakened by a thin biographical structure.</p>",
-    "url": "https://www.austinfilm.org/screening/million-dollar-mermaid/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-08",
-        "time": "19:30",
-        "url": "https://www.austinfilm.org/screening/million-dollar-mermaid/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-12",
-        "time": "15:00",
-        "url": "https://www.austinfilm.org/screening/million-dollar-mermaid/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "million-dollar-mermaid",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE MUPPET CHRISTMAS CAROL",
-    "dates": [
-      "2026-12-08"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "Gonzo as Dickens, Kermit as Scrooge: Muppet mayhem meets holiday heart.",
-    "description": "<p>Unable to evaluate THE MUPPET CHRISTMAS CAROL (LLM unable to find sources).</p>",
-    "url": "https://hyperrealfilm.club/events/12-8/muppet-christmas-carol-movie-screening",
-    "venue": "Hyperreal",
-    "screenings": [
-      {
-        "date": "2026-12-08",
-        "time": "19:30",
-        "url": "https://hyperrealfilm.club/events/12-8/muppet-christmas-carol-movie-screening",
-        "venue": "Hyperreal"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-muppet-christmas-carol",
-    "venue_display_name": "Hyperreal",
-    "venue_address": "301 Chicon St, Austin, TX 78702"
-  },
-  {
-    "title": "THE DEVILS",
-    "dates": [
-      "2026-12-08",
-      "2026-12-12",
-      "2026-12-15"
-    ],
-    "times": [
-      "19:15",
-      "19:45",
-      "20:15"
-    ],
-    "director": "Ken Russell",
-    "runtime_minutes": 114,
-    "release_year": 1971,
-    "country": "UK",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "Ken Russell's banned shocker: nuns, orgies, and state-sanctioned hysteria.",
-    "description": "<p>Unable to evaluate THE DEVILS (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/the-devils/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-08",
-        "time": "20:15",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-12",
-        "time": "19:45",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "19:15",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-devils",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "WHITE CHRISTMAS",
-    "dates": [
-      "2026-12-09",
-      "2026-12-13",
-      "2026-12-17"
-    ],
-    "times": [
-      "19:00"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 7,
-    "one_liner_summary": "Bing Crosby and Danny Kaye sing through a polished, artificial Technicolor holiday.",
-    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p><strong>\ud83c\udfad Artistic Merit</strong>  <br>Michael Curtiz directs <em>White Christmas</em> with efficient studio polish, using Technicolor, VistaVision framing, and tightly staged musical numbers to give the film scale without sacrificing clarity. The strongest sequence is \u201cSisters,\u201d where synchronized movement and theatrical symmetry turn a deliberately artificial performance into a sharp comic device. Bing Crosby supplies relaxed vocal control, Danny Kaye brings elastic physical timing, and Rosemary Clooney provides the film\u2019s most grounded presence. The plot is mechanically assembled, but the production remains precise and entertaining.</p><p><strong>\u2728 Originality</strong>  <br>The film is not especially innovative. Its story, two entertainers, two sisters, romantic misunderstandings, and a threatened Vermont inn, follows established musical comedy formulas. Its best invention lies in the tension between backstage performance and private feeling. \u201cThe Best Things Happen While You\u2019re Dancing\u201d and \u201cCount Your Blessings Instead of Sheep\u201d use song not merely as decoration, but as a way to expose courtship, anxiety, and emotional restraint. The film\u2019s originality is therefore formal and performative, not narrative.</p><p><strong>\ud83d\udcda Cultural Significance</strong>  <br>Its cultural importance is substantial. Irving Berlin\u2019s \u201cWhite Christmas\u201d already ranked as an exceptionally successful American popular song before the film, and the movie made it the organizing emblem of a postwar entertainment fantasy. The picture was the highest grossing film of 1954 and the biggest commercial success of Curtiz\u2019s career. Its vision of veterans converting wartime loyalty into theatrical prosperity helped define the polished, commercially optimistic American musical of the period.</p><p><strong>\ud83d\udca1 Intellectual Depth</strong>  <br>The film\u2019s ideas are modest but more interesting than its confectionary surface suggests. Bob and Phil\u2019s military bond becomes a business partnership, while General Waverly\u2019s failing inn represents a displaced wartime hierarchy trying to survive in civilian life. The climactic Christmas show repairs both the inn and the characters\u2019 damaged sense of belonging. Yet the film avoids serious conflict once its misunderstandings are resolved, and its nostalgia smooths over the social tensions it briefly raises. Its complexity is emotional and structural, not philosophical.</p>",
-    "url": "https://tickets.austintheatre.org/14385/14386",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-09",
-        "time": "19:00",
-        "url": "https://tickets.austintheatre.org/14385/14386",
-        "venue": "Paramount"
-      },
-      {
-        "date": "2026-12-13",
-        "time": "19:00",
-        "url": "https://tickets.austintheatre.org/14385/14387",
-        "venue": "Paramount"
-      },
-      {
-        "date": "2026-12-17",
-        "time": "19:00",
-        "url": "https://tickets.austintheatre.org/14385/14388",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "white-christmas",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
     "title": "THE LAST WALTZ",
@@ -2520,6 +2339,76 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "zi",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "PAPER TIGER",
+    "dates": [
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "times": [
+      "12:15",
+      "16:15",
+      "17:00",
+      "18:00"
+    ],
+    "director": "James Gray",
+    "runtime_minutes": 115,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
+    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/paper-tiger/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-10",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-11",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-12",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-13",
+        "time": "12:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-16",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "paper-tiger",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -2608,6 +2497,62 @@
     "id": "jason-salmon",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "FATHERLAND",
+    "dates": [
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-17"
+    ],
+    "times": [
+      "15:45",
+      "16:00",
+      "16:45",
+      "17:15"
+    ],
+    "director": "Pawe\u0142 Pawlikowski",
+    "runtime_minutes": 82,
+    "release_year": 2026,
+    "country": "Poland/Germany/France",
+    "language": "Multiple Languages",
+    "rating": 7,
+    "one_liner_summary": "Pawlikowski\u2019s severe post-war father-daughter journey, framed in academy ratio.",
+    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pawlikowski\u2019s control remains formidable. \u0141ukasz \u017bal\u2019s academy ratio compositions turn bombed German streets, occupied checkpoints, and the black Buick into severe visual compartments. The father and daughter\u2019s journey gains force from pauses, clipped exchanges, and the contrast between Hanns Zischler\u2019s guarded Thomas Mann and Sandra H\u00fcller\u2019s more combustible Erika. The precision sometimes becomes overdetermined, with staged silences and elliptical transitions obscuring rather than sharpening the family conflict.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest idea is its fictionalized 1949 road trip, which makes Germany\u2019s political division a physical route and a family argument at once. Erika\u2019s identity as actress, writer, and rally driver gives the central relationship an unusual charge, while Mann\u2019s return from sixteen years of exile complicates the familiar homecoming narrative. Still, the film\u2019s formal austerity and postwar moral vocabulary belong recognizably to Pawlikowski, and its symbolic architecture occasionally feels inherited rather than discovered.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Fatherland</em> links private rupture to Germany\u2019s refusal to confront its recent crimes. Its movement from American occupied Frankfurt to Soviet controlled Weimar places competing political systems beside a shared national evasiveness. The film contributes to the postwar historical drama by treating artistic compromise, exile, and family loyalty as connected problems, though its impact is limited by the tendency to use history as an elegant setting for portentous conversations.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central question is not whether Thomas Mann belongs to Germany, but what return means after moral and familial exile. Thomas\u2019s public authority clashes with Erika\u2019s sharper impatience, exposing the cost of turning political judgment into literary stature. Their exchanges also test whether art can confront collective guilt without converting suffering into prestige. These ideas are substantial, but the screenplay leaves some psychological links too vague, so the film\u2019s intelligence is more visible in its structure and images than in fully developed character argument.</p><p><em>Fatherland</em> is a strong, disciplined film with an unusually intelligent premise and excellent performances. It falls short of exceptional status because its restraint sometimes hardens into distance, and its historical complexity is more asserted through composition than fully dramatized.</p>",
+    "url": "https://www.austinfilm.org/screening/fatherland/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-11",
+        "time": "15:45",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-14",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "16:45",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-17",
+        "time": "17:15",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "fatherland",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "MINOTAUR",
@@ -2816,12 +2761,12 @@
     ],
     "end_date": "2027-01-17",
     "artist": "",
-    "artists": [],
+    "artists": null,
     "medium": "",
     "series": "",
     "venue": "McLennonPen",
     "rating": 6,
-    "one_liner_summary": "A democratic ceramics show where accessibility battles curatorial cohesion.",
+    "one_liner_summary": "McLennonPen's Clay Open Call is a democratic cacophony that energizes and exhausts.",
     "description": "<p>Critical Review: Clay Open Call Show at McLennonPen</p><p>\u2605 Rating: 6/10</p><p>\ud83c\udfad Formal Qualities</p><p>Without specific documentation of the works presented, one must evaluate this exhibition through the lens of what an \"open call\" ceramics show typically delivers\u2014and therein lies both its democratic appeal and its curatorial weakness. Open call exhibitions, by their nature, prioritize accessibility over cohesion, resulting in a visual cacophony that can either energize or exhaust. If McLennonPen maintained any curatorial rigor in selection, the formal qualities would range from technically proficient wheel-thrown vessels to experimental hand-building that pushes clay's sculptural possibilities. The medium itself\u2014clay\u2014carries inherent warmth and tactility that photography cannot capture, making any assessment without direct viewing necessarily incomplete. However, the exhibition format suggests a survey approach rather than a focused investigation of ceramic practice, which typically results in uneven technical execution and conceptual depth across the displayed works.</p><p>\u2728 Originality</p><p>The open call format is itself a well-worn curatorial strategy, particularly for community-oriented or emerging artist spaces. While democratizing exhibition opportunities, it rarely produces groundbreaking work. Clay as a medium occupies a peculiar position in contemporary art\u2014simultaneously ancient and perpetually rediscovered, caught between craft tradition and fine art aspiration. Without knowledge of the specific artists or their approaches, one can reasonably assume this exhibition features the typical spectrum: functional pottery nodding to mingei philosophy, sculptural works engaging with Viola Frey's figurative monumentalism or Peter Voulkos's abstract expressionist interventions, and perhaps some conceptual pieces using clay's material history as content. True originality in an open call context is statistically unlikely but occasionally present\u2014the format's strength lies in discovering that one unexpected voice among the many.</p><p>\ud83d\udcda Cultural Significance</p><p>Open call exhibitions serve an important cultural function as barometers of regional artistic practice and as entry points for artists lacking institutional connections. They democratize a gallery system often criticized for insularity and gatekeeping. In the context of ceramics specifically, such shows acknowledge the medium's persistent marginalization in fine art hierarchies while providing platform for practitioners who may work outside MFA-credentialed networks. The cultural significance here is more structural than aesthetic\u2014it's about access, community building, and the ongoing negotiation between craft and art that ceramics uniquely embodies.</p><p>\ud83d\udca1 Historical Context</p><p>McLennonPen's decision to host a clay-specific open call situates the venue within a broader contemporary resurgence of interest in ceramics, following decades of the medium's relegation to craft fair marginalia. This revival\u2014visible in major institutions from the Met to LACMA mounting significant ceramic exhibitions\u2014reflects both a material turn in contemporary art and a reconsideration of the craft/art binary that modernism enforced. The open call format itself has historical precedent in salon exhibitions and juried shows, though its contemporary iteration often emphasizes inclusion over competition. Without more specific information about McLennonPen's programming history, one can only note that hosting such an exhibition signals engagement with accessible, material-focused practices rather than purely conceptual or digital work\u2014a defensible if conservative curatorial position in an increasingly dematerialized art world.</p>",
     "url": "https://mclennonpenco.com/exhibitions",
     "screenings": [
@@ -2837,6 +2782,38 @@
     "id": "clay-open-call-show---2026-12-12-1200",
     "venue_display_name": "McLennon Pen Co. Gallery",
     "venue_address": "1114 W 5th St, Suite 202, Austin, TX 78703"
+  },
+  {
+    "title": "Proof of a Year: Flatbed Publications 2026",
+    "dates": [
+      "2026-12-12"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2027-01-16",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "FlatbedPress",
+    "rating": 5,
+    "one_liner_summary": "Flatbed's annual survey of letterpress and print work from the past year.",
+    "description": "<p>Unable to evaluate exhibition Proof of a Year: Flatbed Publications 2026 (LLM unable to find sources).</p>",
+    "url": "https://flatbedpress.com/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-12-12",
+        "time": "12:00",
+        "url": "https://flatbedpress.com/exhibitions/",
+        "venue": "FlatbedPress"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "proof-of-a-year-flatbed-publications-2026---2026-12-12-1200",
+    "venue_display_name": "Flatbed Press & Gallery",
+    "venue_address": "3701 Drossett Dr, Suite 190, Austin, TX 78744"
   },
   {
     "title": "THE NUTCRACKER",
@@ -2896,6 +2873,38 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "once-upon-a-time-in-harlem",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "MILLION DOLLAR MERMAID",
+    "dates": [
+      "2026-12-12"
+    ],
+    "times": [
+      "15:00"
+    ],
+    "director": "Mervyn LeRoy",
+    "runtime_minutes": 115,
+    "release_year": 1952,
+    "country": "USA",
+    "language": "English",
+    "rating": 7,
+    "one_liner_summary": "Esther Williams swims through Busby Berkeley\u2019s Technicolor water ballets.",
+    "description": "<p>\u2605 Rating: <strong>7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Mervyn LeRoy\u2019s film is a polished MGM spectacle, built around Esther Williams\u2019s athletic control and George Folsey\u2019s Technicolor cinematography. Busby Berkeley\u2019s water choreography supplies the strongest passages, especially the Hippodrome sequence with towering fountains, colored smoke, and massed swimmers arranged as moving geometry. Williams carries the film physically, turning dives, underwater formations, and synchronized movement into character expression. The dramatic scenes are less assured. Victor Mature\u2019s broad romantic performance and the episodic screenplay reduce Annette Kellerman\u2019s ambition to a series of publicity crises and reconciliations.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s story is conventional, but its aquatic staging remains unusually inventive. Swimming, ballet, vaudeville, fashion controversy, and circus display are fused into one production language rather than treated as separate attractions. The one piece bathing suit functions as both plot device and visual manifesto, making public scandal part of the spectacle. Still, the film repeatedly retreats into familiar romance, comic relief, and biographical simplification. Its originality belongs to the form of the water numbers, not to its narrative design.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>Million Dollar Mermaid helped define Esther Williams\u2019s screen identity and stands as one of the clearest examples of the Hollywood aquatic musical. It also converts Kellerman\u2019s challenge to restrictive public standards into a commercially safe star vehicle. The film\u2019s historical value lies in that contradiction, it presents female physical independence while packaging it for consumption through glamour, romance, and spectacle. As biography, it is loose. As evidence of early 1950s studio cinema\u2019s ability to monumentalize the female body, it is substantial.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film has limited psychological complexity, but it contains a useful conflict between athletic achievement and entertainment value. Kellerman wants bodily freedom and artistic legitimacy, while promoters turn those goals into marketable sensation. The Boston bathing suit episode makes that tension explicit, her body becomes controversial precisely because it is functional rather than ornamental. The screenplay does not develop this idea consistently, and the romance repeatedly displaces it. The result is a strong visual argument weakened by a thin biographical structure.</p>",
+    "url": "https://www.austinfilm.org/screening/million-dollar-mermaid/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-12",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/million-dollar-mermaid/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "million-dollar-mermaid",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -2999,6 +3008,46 @@
     "id": "the-nutcracker---2026-12-12-1930",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "THE DEVILS",
+    "dates": [
+      "2026-12-12",
+      "2026-12-15"
+    ],
+    "times": [
+      "19:15",
+      "19:45"
+    ],
+    "director": "Ken Russell",
+    "runtime_minutes": 114,
+    "release_year": 1971,
+    "country": "UK",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Ken Russell's banned shocker: nuns, orgies, and state-sanctioned hysteria.",
+    "description": "<p>Unable to evaluate THE DEVILS (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-devils/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-12",
+        "time": "19:45",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-devils",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "Fat Bottom Cabaret",
@@ -3228,6 +3277,45 @@
     "id": "10th-annual-femme-frontera-showcase",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "WHITE CHRISTMAS",
+    "dates": [
+      "2026-12-13",
+      "2026-12-17"
+    ],
+    "times": [
+      "19:00"
+    ],
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
+    "country": "USA",
+    "language": "English",
+    "rating": 7,
+    "one_liner_summary": "Curtiz\u2019s Technicolor musical pairs wartime nostalgia with crisp, comic staging.",
+    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p><strong>\ud83c\udfad Artistic Merit</strong>  <br>Michael Curtiz directs <em>White Christmas</em> with efficient studio polish, using Technicolor, VistaVision framing, and tightly staged musical numbers to give the film scale without sacrificing clarity. The strongest sequence is \u201cSisters,\u201d where synchronized movement and theatrical symmetry turn a deliberately artificial performance into a sharp comic device. Bing Crosby supplies relaxed vocal control, Danny Kaye brings elastic physical timing, and Rosemary Clooney provides the film\u2019s most grounded presence. The plot is mechanically assembled, but the production remains precise and entertaining.</p><p><strong>\u2728 Originality</strong>  <br>The film is not especially innovative. Its story, two entertainers, two sisters, romantic misunderstandings, and a threatened Vermont inn, follows established musical comedy formulas. Its best invention lies in the tension between backstage performance and private feeling. \u201cThe Best Things Happen While You\u2019re Dancing\u201d and \u201cCount Your Blessings Instead of Sheep\u201d use song not merely as decoration, but as a way to expose courtship, anxiety, and emotional restraint. The film\u2019s originality is therefore formal and performative, not narrative.</p><p><strong>\ud83d\udcda Cultural Significance</strong>  <br>Its cultural importance is substantial. Irving Berlin\u2019s \u201cWhite Christmas\u201d already ranked as an exceptionally successful American popular song before the film, and the movie made it the organizing emblem of a postwar entertainment fantasy. The picture was the highest grossing film of 1954 and the biggest commercial success of Curtiz\u2019s career. Its vision of veterans converting wartime loyalty into theatrical prosperity helped define the polished, commercially optimistic American musical of the period.</p><p><strong>\ud83d\udca1 Intellectual Depth</strong>  <br>The film\u2019s ideas are modest but more interesting than its confectionary surface suggests. Bob and Phil\u2019s military bond becomes a business partnership, while General Waverly\u2019s failing inn represents a displaced wartime hierarchy trying to survive in civilian life. The climactic Christmas show repairs both the inn and the characters\u2019 damaged sense of belonging. Yet the film avoids serious conflict once its misunderstandings are resolved, and its nostalgia smooths over the social tensions it briefly raises. Its complexity is emotional and structural, not philosophical.</p>",
+    "url": "https://tickets.austintheatre.org/14385/14387",
+    "venue": "Paramount",
+    "screenings": [
+      {
+        "date": "2026-12-13",
+        "time": "19:00",
+        "url": "https://tickets.austintheatre.org/14385/14387",
+        "venue": "Paramount"
+      },
+      {
+        "date": "2026-12-17",
+        "time": "19:00",
+        "url": "https://tickets.austintheatre.org/14385/14388",
+        "venue": "Paramount"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "white-christmas",
+    "venue_display_name": "Paramount",
+    "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
     "title": "THE HERE & NOW",
@@ -3704,7 +3792,7 @@
     "artist": "",
     "artists": "",
     "medium": "",
-    "series": "",
+    "series": null,
     "venue": "MassGallery",
     "rating": 5,
     "one_liner_summary": "Female bodybuilders flex against gendered expectations in vintage muscle photography.",
@@ -4890,6 +4978,116 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
+    "title": "CAMERON WINTER AT CARNEGIE HALL",
+    "dates": [
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03"
+    ],
+    "times": [
+      "12:00",
+      "13:00",
+      "14:00",
+      "15:00",
+      "16:00",
+      "17:45",
+      "18:15",
+      "20:00",
+      "20:15"
+    ],
+    "director": "Paul Thomas Anderson",
+    "runtime_minutes": 72,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 8,
+    "one_liner_summary": "PTA\u2019s 72-minute 35mm portrait of Winter\u2019s piano, breath, and silence.",
+    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit. Paul Thomas Anderson turns a 72 minute solo concert into a concentrated film portrait. Shot on 35mm and 16mm, the movie stays close to Cameron Winter at the piano, treating Carnegie Hall less as spectacle than as a chamber space for shifts in posture, breath, silence, and attack. The camera\u2019s intimacy gives the performance unusual physical definition, while the restrained duration prevents the film from collapsing into a routine concert record. Its limitation is equally clear, the approach depends almost entirely on Winter\u2019s command of the room.</p><p>\u2728 Originality. The film\u2019s strongest choice is its refusal of conventional concert-film machinery. There is no apparent backstage mythology, elaborate narrative framing, or attempt to turn Winter into a rock celebrity. Instead, Anderson builds a slow moving song cycle from one performer, one hall, and the pressure between them. The result is spare but not inert, particularly when Winter\u2019s songs about mortality and mental disorder meet the formal grandeur of Carnegie Hall.</p><p>\ud83d\udcda Cultural Significance. The film documents a specific transition, Winter moving from Geese\u2019s band setting to a solitary performance at one of New York\u2019s most prestigious venues. That shift gives the work value beyond promotion. It records how a young songwriter\u2019s unstable, argumentative material changes when stripped of the band\u2019s protective force and placed under institutional scrutiny. Its contribution to concert cinema is modest but substantial, a carefully observed argument for musical performance as dramatic action.</p><p>\ud83d\udca1 Intellectual Depth. Winter\u2019s central subject is not confession but exposure. His songs place mortality, mental chaos, self-doubt, and theatrical control in direct conflict, while Anderson\u2019s camera refuses to explain or soften those tensions. The film becomes most compelling when the singer\u2019s verbal volatility collides with the disciplined architecture of the hall. It does not develop a large thesis about music or fame, but it offers a precise account of a performer testing whether private disorder can survive public form. That narrow focus, executed with formal discipline, earns the score above 5.</p>",
+    "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-30",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "12:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-01",
+        "time": "13:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-01",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-01",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "13:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "18:15",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "20:15",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "13:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "17:45",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "cameron-winter-at-carnegie-hall",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "TRANS PANIC!",
     "dates": [
       "2026-12-30"
@@ -4922,88 +5120,6 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "CAMERON WINTER AT CARNEGIE HALL",
-    "dates": [
-      "2026-12-31",
-      "2027-01-01",
-      "2027-01-02",
-      "2027-01-03"
-    ],
-    "times": [
-      "13:00",
-      "14:00",
-      "15:00",
-      "16:00",
-      "17:45",
-      "18:15"
-    ],
-    "director": "Paul Thomas Anderson",
-    "runtime_minutes": 72,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "PTA\u2019s 72-minute 35mm portrait of Winter\u2019s piano, breath, and silence.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit. Paul Thomas Anderson turns a 72 minute solo concert into a concentrated film portrait. Shot on 35mm and 16mm, the movie stays close to Cameron Winter at the piano, treating Carnegie Hall less as spectacle than as a chamber space for shifts in posture, breath, silence, and attack. The camera\u2019s intimacy gives the performance unusual physical definition, while the restrained duration prevents the film from collapsing into a routine concert record. Its limitation is equally clear, the approach depends almost entirely on Winter\u2019s command of the room.</p><p>\u2728 Originality. The film\u2019s strongest choice is its refusal of conventional concert-film machinery. There is no apparent backstage mythology, elaborate narrative framing, or attempt to turn Winter into a rock celebrity. Instead, Anderson builds a slow moving song cycle from one performer, one hall, and the pressure between them. The result is spare but not inert, particularly when Winter\u2019s songs about mortality and mental disorder meet the formal grandeur of Carnegie Hall.</p><p>\ud83d\udcda Cultural Significance. The film documents a specific transition, Winter moving from Geese\u2019s band setting to a solitary performance at one of New York\u2019s most prestigious venues. That shift gives the work value beyond promotion. It records how a young songwriter\u2019s unstable, argumentative material changes when stripped of the band\u2019s protective force and placed under institutional scrutiny. Its contribution to concert cinema is modest but substantial, a carefully observed argument for musical performance as dramatic action.</p><p>\ud83d\udca1 Intellectual Depth. Winter\u2019s central subject is not confession but exposure. His songs place mortality, mental chaos, self-doubt, and theatrical control in direct conflict, while Anderson\u2019s camera refuses to explain or soften those tensions. The film becomes most compelling when the singer\u2019s verbal volatility collides with the disciplined architecture of the hall. It does not develop a large thesis about music or fame, but it offers a precise account of a performer testing whether private disorder can survive public form. That narrow focus, executed with formal discipline, earns the score above 5.</p>",
-    "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-31",
-        "time": "14:00",
-        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-01",
-        "time": "13:00",
-        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-01",
-        "time": "15:00",
-        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "13:00",
-        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "18:15",
-        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "13:00",
-        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "17:45",
-        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "cameron-winter-at-carnegie-hall",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
     "title": "John Doe's Grown Folks NYE",
     "dates": [
       "2026-12-31"
@@ -5034,6 +5150,109 @@
     "id": "john-does-grown-folks-nye",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "VOLVER",
+    "dates": [
+      "2027-01-01",
+      "2027-01-03",
+      "2027-01-04"
+    ],
+    "times": [
+      "15:00",
+      "17:00",
+      "19:00"
+    ],
+    "director": "Pedro Almod\u00f3var",
+    "runtime_minutes": 121,
+    "release_year": 2006,
+    "country": "Spain",
+    "language": "Spanish",
+    "rating": 5,
+    "one_liner_summary": "A Spanish drama about three generations of women confronting secrets and death.",
+    "description": "<p>Unable to evaluate VOLVER (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/volver/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-01",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/volver/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/volver/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/volver/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "volver",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "STALKER",
+    "dates": [
+      "2027-01-02",
+      "2027-01-06",
+      "2027-01-09",
+      "2027-01-10"
+    ],
+    "times": [
+      "13:30",
+      "18:30",
+      "19:15"
+    ],
+    "director": "Andrei Tarkovsky",
+    "runtime_minutes": 161,
+    "release_year": 1979,
+    "country": "USSR",
+    "language": "Russian",
+    "rating": 5,
+    "one_liner_summary": "Tarkovsky's sci-fi masterpiece probes desire, faith, and the forbidden Zone.",
+    "description": "<p>Unable to evaluate STALKER (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/stalker/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-02",
+        "time": "13:30",
+        "url": "https://www.austinfilm.org/screening/stalker/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "18:30",
+        "url": "https://www.austinfilm.org/screening/stalker/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-09",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/stalker/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-10",
+        "time": "13:30",
+        "url": "https://www.austinfilm.org/screening/stalker/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "stalker",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "NYRB Book Club - Love in a Fallen City",
@@ -5140,6 +5359,53 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "NOTORIOUS",
+    "dates": [
+      "2027-01-07",
+      "2027-01-08",
+      "2027-01-09"
+    ],
+    "times": [
+      "16:45",
+      "19:00"
+    ],
+    "director": "Alfred Hitchcock",
+    "runtime_minutes": 101,
+    "release_year": 1946,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Hitchcock's spy thriller: love, betrayal, and a poisoned wine glass.",
+    "description": "<p>Unable to evaluate NOTORIOUS (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/notorious/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-07",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/notorious/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-08",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/notorious/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-09",
+        "time": "16:45",
+        "url": "https://www.austinfilm.org/screening/notorious/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "notorious",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "Janeane Garofalo",
     "dates": [
       "2027-01-08",
@@ -5179,6 +5445,134 @@
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
+    "title": "END OF THE WICKED",
+    "dates": [
+      "2027-01-08",
+      "2027-01-09"
+    ],
+    "times": [
+      "20:30",
+      "20:45"
+    ],
+    "director": "Teco Benson",
+    "runtime_minutes": 94,
+    "release_year": 1999,
+    "country": "Nigeria",
+    "language": null,
+    "rating": 5,
+    "one_liner_summary": "A mysterious, unclassifiable film screening at AFS with no available context.",
+    "description": "<p>Unable to evaluate END OF THE WICKED (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/end-of-the-wicked/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-08",
+        "time": "20:30",
+        "url": "https://www.austinfilm.org/screening/end-of-the-wicked/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-09",
+        "time": "20:45",
+        "url": "https://www.austinfilm.org/screening/end-of-the-wicked/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "end-of-the-wicked",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "MESSIDOR",
+    "dates": [
+      "2027-01-10",
+      "2027-01-13"
+    ],
+    "times": [
+      "17:00",
+      "19:00"
+    ],
+    "director": "Alain Tanner",
+    "runtime_minutes": 123,
+    "release_year": 1979,
+    "country": "Switzerland/France",
+    "language": "French",
+    "rating": 5,
+    "one_liner_summary": "Alain Tanner's Swiss road movie questions freedom through two women's desert journey.",
+    "description": "<p>Unable to evaluate MESSIDOR (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/messidor/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-10",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/messidor/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/messidor/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "messidor",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "REAR WINDOW",
+    "dates": [
+      "2027-01-11",
+      "2027-01-13",
+      "2027-01-17"
+    ],
+    "times": [
+      "17:00",
+      "19:00",
+      "20:00"
+    ],
+    "director": "Alfred Hitchcock",
+    "runtime_minutes": 110,
+    "release_year": 1954,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Spying from a wheelchair uncovers a neighbor's deadly secret.",
+    "description": "<p>Unable to evaluate REAR WINDOW (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/rear-window-2/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-11",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/rear-window-2/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/rear-window-2/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-17",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/rear-window-2/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "rear-window",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "AUTUMN MOON",
     "dates": [
       "2027-01-12",
@@ -5215,6 +5609,54 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "autumn-moon",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "THE AMERICAN FRIEND",
+    "dates": [
+      "2027-01-15",
+      "2027-01-16",
+      "2027-01-17"
+    ],
+    "times": [
+      "14:00",
+      "18:00",
+      "19:30"
+    ],
+    "director": "Wim Wenders",
+    "runtime_minutes": 125,
+    "release_year": 1977,
+    "country": "West Germany",
+    "language": "English, French, German",
+    "rating": 5,
+    "one_liner_summary": "A picture framer's moral decay sparked by a charming American stranger.",
+    "description": "<p>Unable to evaluate THE AMERICAN FRIEND (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-american-friend/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-15",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/the-american-friend/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-16",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/the-american-friend/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-17",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/the-american-friend/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-american-friend",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -5293,12 +5735,53 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
+    "title": "SAKOBI: THE SNAKE GIRL",
+    "dates": [
+      "2027-01-15",
+      "2027-01-16"
+    ],
+    "times": [
+      "20:30",
+      "21:00"
+    ],
+    "director": "Zeb Ejiro",
+    "runtime_minutes": 107,
+    "release_year": 1998,
+    "country": "Nigeria",
+    "language": null,
+    "rating": 5,
+    "one_liner_summary": "A girl becomes a snake in this eerie folklore-inspired film at AFS.",
+    "description": "<p>Unable to evaluate SAKOBI: THE SNAKE GIRL (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/sakobi-the-snake-girl/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-15",
+        "time": "20:30",
+        "url": "https://www.austinfilm.org/screening/sakobi-the-snake-girl/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-16",
+        "time": "21:00",
+        "url": "https://www.austinfilm.org/screening/sakobi-the-snake-girl/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "sakobi-the-snake-girl",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "Jiaoying Summers",
     "dates": [
       "2027-01-16"
     ],
     "times": [
-      "19:00"
+      "19:00",
+      "21:30"
     ],
     "director": "",
     "runtime_minutes": "",
@@ -5315,6 +5798,12 @@
         "date": "2027-01-16",
         "time": "19:00",
         "url": "https://tickets.austintheatre.org/14419/14420",
+        "venue": "Paramount"
+      },
+      {
+        "date": "2027-01-16",
+        "time": "21:30",
+        "url": "https://tickets.austintheatre.org/14419/14517",
         "venue": "Paramount"
       }
     ],
@@ -5357,6 +5846,46 @@
     "venue_address": "613 W 29th St, Austin, TX 78705"
   },
   {
+    "title": "PINK ULYSSES",
+    "dates": [
+      "2027-01-17",
+      "2027-01-20"
+    ],
+    "times": [
+      "18:00",
+      "20:00"
+    ],
+    "director": "Eric de Kuyper",
+    "runtime_minutes": 98,
+    "release_year": 1990,
+    "country": "France",
+    "language": "English, German",
+    "rating": 5,
+    "one_liner_summary": "A gender-bending rock odyssey reimagines Homer's epic with glitter and grit.",
+    "description": "<p>Unable to evaluate PINK ULYSSES (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/pink-ulysses/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-17",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/pink-ulysses/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-20",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/pink-ulysses/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "pink-ulysses",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "Voyage Out - Crooked Plow",
     "dates": [
       "2027-01-17"
@@ -5387,6 +5916,46 @@
     "id": "voyage-out---crooked-plow---2027-01-17-1900",
     "venue_display_name": "Alienated Majesty (Book Clubs)",
     "venue_address": "613 W 29th St, Austin, TX 78705"
+  },
+  {
+    "title": "END OF THE CENTURY: THE STORY OF THE RAMONES",
+    "dates": [
+      "2027-01-18",
+      "2027-01-23"
+    ],
+    "times": [
+      "17:15",
+      "19:00"
+    ],
+    "director": "Jim Fields and Michael Gramaglia",
+    "runtime_minutes": 110,
+    "release_year": 2003,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Punk's founding four brothers, captured in raw archival footage and bitter interviews.",
+    "description": "<p>Unable to evaluate END OF THE CENTURY: THE STORY OF THE RAMONES (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/end-of-the-century-the-story-of-the-ramones/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-18",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/end-of-the-century-the-story-of-the-ramones/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-23",
+        "time": "17:15",
+        "url": "https://www.austinfilm.org/screening/end-of-the-century-the-story-of-the-ramones/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "end-of-the-century-the-story-of-the-ramones",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "FLOATING LIFE",
@@ -5429,7 +5998,54 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "headlights gone black",
+    "title": "REBECCA",
+    "dates": [
+      "2027-01-20",
+      "2027-01-22",
+      "2027-01-24"
+    ],
+    "times": [
+      "17:00",
+      "19:00"
+    ],
+    "director": "Alfred Hitchcock",
+    "runtime_minutes": 130,
+    "release_year": 1940,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Hitchcock's psychological thriller about a new wife haunted by her predecessor.",
+    "description": "<p>Unable to evaluate REBECCA (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/rebecca/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-20",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/rebecca/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-22",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/rebecca/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-24",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/rebecca/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "rebecca",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "ISHIDA - Paris, TEXAS",
     "dates": [
       "2027-01-20"
     ],
@@ -5437,11 +6053,11 @@
       "19:30"
     ],
     "program": "",
-    "series": "",
+    "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
-    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -5453,7 +6069,36 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "headlights-gone-black---2027-01-20-1930",
+    "id": "ishida---paris-texas---2027-01-20-1930",
+    "venue_display_name": "ISHIDA Dance Company",
+    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
+  },
+  {
+    "title": "ISHIDA - Paris, TEXAS",
+    "dates": [
+      "2027-01-21"
+    ],
+    "times": [
+      "19:30"
+    ],
+    "program": "",
+    "series": null,
+    "venue": "IshidaDance",
+    "rating": 5,
+    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
+    "url": "https://www.ishidadance.org/",
+    "screenings": [
+      {
+        "date": "2027-01-21",
+        "time": "19:30",
+        "url": "https://www.ishidadance.org/",
+        "venue": "IshidaDance"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "ishida---paris-texas---2027-01-21-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
@@ -5490,6 +6135,35 @@
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
+    "title": "ISHIDA - Paris, TEXAS",
+    "dates": [
+      "2027-01-22"
+    ],
+    "times": [
+      "19:30"
+    ],
+    "program": "",
+    "series": null,
+    "venue": "IshidaDance",
+    "rating": 5,
+    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
+    "url": "https://www.ishidadance.org/",
+    "screenings": [
+      {
+        "date": "2027-01-22",
+        "time": "19:30",
+        "url": "https://www.ishidadance.org/",
+        "venue": "IshidaDance"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "ishida---paris-texas---2027-01-22-1930",
+    "venue_display_name": "ISHIDA Dance Company",
+    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
+  },
+  {
     "title": "Sam Baker",
     "dates": [
       "2027-01-22"
@@ -5522,6 +6196,77 @@
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
+    "title": "KARISHIKA",
+    "dates": [
+      "2027-01-22",
+      "2027-01-23"
+    ],
+    "times": [
+      "20:30"
+    ],
+    "director": "Dr. Christian Chika Onu",
+    "runtime_minutes": 111,
+    "release_year": 1996,
+    "country": "Nigeria",
+    "language": null,
+    "rating": 5,
+    "one_liner_summary": "A mysterious, unclassifiable film screening at AFS with no available critical context.",
+    "description": "<p>Unable to evaluate KARISHIKA (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/karishika/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-22",
+        "time": "20:30",
+        "url": "https://www.austinfilm.org/screening/karishika/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-23",
+        "time": "20:30",
+        "url": "https://www.austinfilm.org/screening/karishika/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "karishika",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "From New York with Love",
+    "dates": [
+      "2027-01-23"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2027-03-13",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "FlatbedPress",
+    "rating": 5,
+    "one_liner_summary": "New York printmakers send love letters to Austin through bold, intimate works.",
+    "description": "<p>Unable to evaluate exhibition From New York with Love (LLM unable to find sources).</p>",
+    "url": "https://flatbedpress.com/exhibitions/",
+    "screenings": [
+      {
+        "date": "2027-01-23",
+        "time": "12:00",
+        "url": "https://flatbedpress.com/exhibitions/",
+        "venue": "FlatbedPress"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "from-new-york-with-love---2027-01-23-1200",
+    "venue_display_name": "Flatbed Press & Gallery",
+    "venue_address": "3701 Drossett Dr, Suite 190, Austin, TX 78744"
+  },
+  {
     "title": "Joshua Fields Millburn",
     "dates": [
       "2027-01-23"
@@ -5552,6 +6297,93 @@
     "id": "joshua-fields-millburn",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "THE MAN WHO FELL TO EARTH",
+    "dates": [
+      "2027-01-23",
+      "2027-01-24",
+      "2027-01-27"
+    ],
+    "times": [
+      "17:45",
+      "19:45"
+    ],
+    "director": "Nicolas Roeg",
+    "runtime_minutes": 140,
+    "release_year": 1976,
+    "country": "UK",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Bowie's alien crash-lands into a surreal, melancholic American odyssey.",
+    "description": "<p>Unable to evaluate THE MAN WHO FELL TO EARTH (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-man-who-fell-to-earth/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-23",
+        "time": "19:45",
+        "url": "https://www.austinfilm.org/screening/the-man-who-fell-to-earth/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-24",
+        "time": "17:45",
+        "url": "https://www.austinfilm.org/screening/the-man-who-fell-to-earth/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-27",
+        "time": "19:45",
+        "url": "https://www.austinfilm.org/screening/the-man-who-fell-to-earth/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-man-who-fell-to-earth",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "DAMNATION",
+    "dates": [
+      "2027-01-24",
+      "2027-01-27"
+    ],
+    "times": [
+      "14:00",
+      "19:00"
+    ],
+    "director": "B\u00e9la Tarr",
+    "runtime_minutes": 116,
+    "release_year": 1988,
+    "country": "Hugary",
+    "language": "Hungarian",
+    "rating": 5,
+    "one_liner_summary": "A rain-drenched descent into damnation and despair at AFS.",
+    "description": "<p>Unable to evaluate DAMNATION (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/damnation/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-24",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/damnation/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-27",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/damnation/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "damnation",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "Apricot Trees Exist - 19 Ways of Looking at Wang Wei",
@@ -5682,7 +6514,47 @@
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
-    "title": "headlights gone black",
+    "title": "THE LEARNING TREE",
+    "dates": [
+      "2027-01-26",
+      "2027-01-31"
+    ],
+    "times": [
+      "14:45",
+      "19:30"
+    ],
+    "director": "Gordon Parks",
+    "runtime_minutes": 107,
+    "release_year": 1969,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Gordon Parks' Kansas boyhood: racial awakening under a spreading tree.",
+    "description": "<p>Unable to evaluate THE LEARNING TREE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-learning-tree/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-26",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/the-learning-tree/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-31",
+        "time": "14:45",
+        "url": "https://www.austinfilm.org/screening/the-learning-tree/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-learning-tree",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "ISHIDA - Paris, TEXAS",
     "dates": [
       "2027-01-26"
     ],
@@ -5690,11 +6562,11 @@
       "19:30"
     ],
     "program": "",
-    "series": "",
+    "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
-    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -5706,7 +6578,65 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "headlights-gone-black---2027-01-26-1930",
+    "id": "ishida---paris-texas---2027-01-26-1930",
+    "venue_display_name": "ISHIDA Dance Company",
+    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
+  },
+  {
+    "title": "ISHIDA - Paris, TEXAS",
+    "dates": [
+      "2027-01-27"
+    ],
+    "times": [
+      "19:30"
+    ],
+    "program": "",
+    "series": null,
+    "venue": "IshidaDance",
+    "rating": 5,
+    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
+    "url": "https://www.ishidadance.org/",
+    "screenings": [
+      {
+        "date": "2027-01-27",
+        "time": "19:30",
+        "url": "https://www.ishidadance.org/",
+        "venue": "IshidaDance"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "ishida---paris-texas---2027-01-27-1930",
+    "venue_display_name": "ISHIDA Dance Company",
+    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
+  },
+  {
+    "title": "ISHIDA - Paris, TEXAS",
+    "dates": [
+      "2027-01-28"
+    ],
+    "times": [
+      "19:30"
+    ],
+    "program": "",
+    "series": null,
+    "venue": "IshidaDance",
+    "rating": 5,
+    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
+    "url": "https://www.ishidadance.org/",
+    "screenings": [
+      {
+        "date": "2027-01-28",
+        "time": "19:30",
+        "url": "https://www.ishidadance.org/",
+        "venue": "IshidaDance"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "ishida---paris-texas---2027-01-28-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
@@ -5775,6 +6705,261 @@
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
+    "title": "MULHOLLAND DR.",
+    "dates": [
+      "2027-01-29",
+      "2027-01-30",
+      "2027-02-04"
+    ],
+    "times": [
+      "17:30",
+      "19:15",
+      "19:30"
+    ],
+    "director": "David Lynch",
+    "runtime_minutes": 146,
+    "release_year": 2001,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Lynch's cryptic Hollywood dream where identity and illusion blur.",
+    "description": "<p>Unable to evaluate MULHOLLAND DR. (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/mulholland-dr/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-29",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/mulholland-dr/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-30",
+        "time": "17:30",
+        "url": "https://www.austinfilm.org/screening/mulholland-dr/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-04",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/mulholland-dr/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "mulholland-dr.",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "THE FIN",
+    "dates": [
+      "2027-01-29",
+      "2027-01-30",
+      "2027-02-03"
+    ],
+    "times": [
+      "20:30",
+      "20:45"
+    ],
+    "director": "Park Syeyoung",
+    "runtime_minutes": 85,
+    "release_year": 2025,
+    "country": "South Korea",
+    "language": "Korean",
+    "rating": 5,
+    "one_liner_summary": "A film titled THE FIN hints at endings or sharks, at AFS.",
+    "description": "<p>Unable to evaluate THE FIN (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-fin/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-29",
+        "time": "20:30",
+        "url": "https://www.austinfilm.org/screening/the-fin/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-30",
+        "time": "20:45",
+        "url": "https://www.austinfilm.org/screening/the-fin/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-03",
+        "time": "20:30",
+        "url": "https://www.austinfilm.org/screening/the-fin/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-fin",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "THE MUPPETS TAKE MANHATTAN",
+    "dates": [
+      "2027-01-31",
+      "2027-02-03"
+    ],
+    "times": [
+      "14:00",
+      "18:45"
+    ],
+    "director": "Frank Oz",
+    "runtime_minutes": 84,
+    "release_year": 1994,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Kermit and crew navigate New York chaos with songs and wedding plans.",
+    "description": "<p>Unable to evaluate THE MUPPETS TAKE MANHATTAN (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-muppets-take-manhattan/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-31",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/the-muppets-take-manhattan/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-03",
+        "time": "18:45",
+        "url": "https://www.austinfilm.org/screening/the-muppets-take-manhattan/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-muppets-take-manhattan",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "DANGEROUS ENCOUNTERS OF THE FIRST KIND AKA DON\u2019T PLAY WITH FIRE",
+    "dates": [
+      "2027-01-31",
+      "2027-02-04"
+    ],
+    "times": [
+      "17:30",
+      "20:00"
+    ],
+    "director": "Tsui Hark",
+    "runtime_minutes": 100,
+    "release_year": 1980,
+    "country": "Hong Kong",
+    "language": "Cantonese",
+    "rating": 5,
+    "one_liner_summary": "A Hong Kong crime thriller where a teen\u2019s revenge spirals into bloody chaos.",
+    "description": "<p>Unable to evaluate DANGEROUS ENCOUNTERS OF THE FIRST KIND AKA DON\u2019T PLAY WITH FIRE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/dangerous-encounters-of-the-first-kind-aka-dont-play-with-fire/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-31",
+        "time": "17:30",
+        "url": "https://www.austinfilm.org/screening/dangerous-encounters-of-the-first-kind-aka-dont-play-with-fire/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-04",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/dangerous-encounters-of-the-first-kind-aka-dont-play-with-fire/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "dangerous-encounters-of-the-first-kind-aka-don\u2019t-play-with-fire",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "CITIZEN RUTH",
+    "dates": [
+      "2027-02-01",
+      "2027-02-03"
+    ],
+    "times": [
+      "18:00",
+      "19:00"
+    ],
+    "director": "Alexander Payne",
+    "runtime_minutes": 102,
+    "release_year": 1996,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Alexander Payne's abortion satire skewers both sides with savage, specific comic cruelty.",
+    "description": "<p>Unable to evaluate CITIZEN RUTH (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/citizen-ruth/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-01",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/citizen-ruth/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-03",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/citizen-ruth/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "citizen-ruth",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "SHAFT",
+    "dates": [
+      "2027-02-02",
+      "2027-02-06"
+    ],
+    "times": [
+      "13:30",
+      "19:30"
+    ],
+    "director": "Gordon Parks",
+    "runtime_minutes": 100,
+    "release_year": 1971,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Blaxploitation icon John Shaft returns in a sleek, gritty 1970s crime thriller.",
+    "description": "<p>Unable to evaluate SHAFT (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/shaft/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-02",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/shaft/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-06",
+        "time": "13:30",
+        "url": "https://www.austinfilm.org/screening/shaft/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "shaft",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "Brubeck Brothers Quartet",
     "dates": [
       "2027-02-02"
@@ -5805,6 +6990,101 @@
     "id": "brubeck-brothers-quartet",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "MINNIE AND MOSKOWITZ",
+    "dates": [
+      "2027-02-04",
+      "2027-02-07",
+      "2027-02-08"
+    ],
+    "times": [
+      "14:00",
+      "18:30"
+    ],
+    "director": "John Cassavetes",
+    "runtime_minutes": 115,
+    "release_year": 1971,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Cassavetes' raw romance between a museum curator and a parking lot attendant.",
+    "description": "<p>Unable to evaluate MINNIE AND MOSKOWITZ (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/minnie-and-moskowitz/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-04",
+        "time": "18:30",
+        "url": "https://www.austinfilm.org/screening/minnie-and-moskowitz/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-07",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/minnie-and-moskowitz/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-08",
+        "time": "18:30",
+        "url": "https://www.austinfilm.org/screening/minnie-and-moskowitz/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "minnie-and-moskowitz",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "DANGEROUS LIAISONS",
+    "dates": [
+      "2027-02-05",
+      "2027-02-06",
+      "2027-02-07"
+    ],
+    "times": [
+      "16:00",
+      "17:00",
+      "19:00"
+    ],
+    "director": "Stephen Frears",
+    "runtime_minutes": 119,
+    "release_year": 1988,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A venomous game of seduction and revenge among French aristocrats.",
+    "description": "<p>Unable to evaluate DANGEROUS LIAISONS (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/dangerous-liaisons/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-05",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/dangerous-liaisons/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-06",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/dangerous-liaisons/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-07",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/dangerous-liaisons/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "dangerous-liaisons",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "Josh Johnson",
@@ -5901,6 +7181,46 @@
     "venue_address": "4800 Alexander Ave, Austin, TX 78756"
   },
   {
+    "title": "MEAN STREETS",
+    "dates": [
+      "2027-02-06",
+      "2027-02-11"
+    ],
+    "times": [
+      "19:00",
+      "20:00"
+    ],
+    "director": "Martin Scorsese",
+    "runtime_minutes": 110,
+    "release_year": 1973,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Scorsese's raw, jukebox-fueled portrait of Catholic guilt in Little Italy.",
+    "description": "<p>Unable to evaluate MEAN STREETS (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/mean-streets/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-06",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/mean-streets/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-11",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/mean-streets/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "mean-streets",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "Nurse Georgie Carroll",
     "dates": [
       "2027-02-06"
@@ -5946,7 +7266,7 @@
     "series": "NYRB Book Club",
     "host": "",
     "rating": 5,
-    "one_liner_summary": "Grossman captures war's chaos through ordinary lives at Stalingrad.",
+    "one_liner_summary": "Grossman\u2019s Stalingrad captures war\u2019s chaos through soldiers\u2019 daily grit.",
     "description": "<p>Unable to evaluate Stalingrad (LLM unable to find sources).</p>",
     "url": "https://www.alienatedmajestybooks.com/book-clubs",
     "venue": "AlienatedMajesty",
@@ -6050,7 +7370,7 @@
     "series": "Subculture Lit",
     "host": "",
     "rating": 5,
-    "one_liner_summary": "Lim dissects identity and memory through a search optimizer's life.",
+    "one_liner_summary": "A fragmented novel of grief, friendship, and searching for meaning online.",
     "description": "<p>Unable to evaluate Search History (LLM unable to find sources).</p>",
     "url": "https://www.alienatedmajestybooks.com/book-clubs",
     "venue": "AlienatedMajesty",
@@ -6067,6 +7387,46 @@
     "id": "subculture-lit---search-history---2027-02-07-1900",
     "venue_display_name": "Alienated Majesty (Book Clubs)",
     "venue_address": "613 W 29th St, Austin, TX 78705"
+  },
+  {
+    "title": "LEADBELLY",
+    "dates": [
+      "2027-02-09",
+      "2027-02-13"
+    ],
+    "times": [
+      "13:00",
+      "19:30"
+    ],
+    "director": "Gordon Parks",
+    "runtime_minutes": 126,
+    "release_year": 1976,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "The life and music of folk-blues legend Lead Belly on screen.",
+    "description": "<p>Unable to evaluate LEADBELLY (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/leadbelly/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-09",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/leadbelly/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-13",
+        "time": "13:00",
+        "url": "https://www.austinfilm.org/screening/leadbelly/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "leadbelly",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "Los Lonely Boys: An Acoustic Evening with Los Lonely Boys and Guests",
@@ -6101,6 +7461,53 @@
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
+    "title": "THE WAY WE WERE",
+    "dates": [
+      "2027-02-12",
+      "2027-02-14",
+      "2027-02-17"
+    ],
+    "times": [
+      "18:00",
+      "18:15"
+    ],
+    "director": "Sydney Pollack",
+    "runtime_minutes": 118,
+    "release_year": 1973,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A star-crossed 1970s romance about politics, memory, and irreconcilable differences.",
+    "description": "<p>Unable to evaluate THE WAY WE WERE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-way-we-were/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-12",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/the-way-we-were/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-14",
+        "time": "18:15",
+        "url": "https://www.austinfilm.org/screening/the-way-we-were/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-17",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/the-way-we-were/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-way-we-were",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "DIRECTOR'S CHOICE / RHYTHM OF THE HEART",
     "dates": [
       "2027-02-12"
@@ -6128,6 +7535,94 @@
     "id": "directors-choice-/-rhythm-of-the-heart---2027-02-12-1930",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "LA FEMME PUBLIQUE",
+    "dates": [
+      "2027-02-12",
+      "2027-02-13"
+    ],
+    "times": [
+      "20:30",
+      "20:45"
+    ],
+    "director": "Andrzej \u017bu\u0142awski",
+    "runtime_minutes": 113,
+    "release_year": 1984,
+    "country": "France",
+    "language": "French",
+    "rating": 5,
+    "one_liner_summary": "A young actress blurs reality and performance in this erotic French thriller.",
+    "description": "<p>Unable to evaluate LA FEMME PUBLIQUE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/la-femme-publique/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-12",
+        "time": "20:45",
+        "url": "https://www.austinfilm.org/screening/la-femme-publique/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-13",
+        "time": "20:30",
+        "url": "https://www.austinfilm.org/screening/la-femme-publique/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "la-femme-publique",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "CHARADE",
+    "dates": [
+      "2027-02-13",
+      "2027-02-14",
+      "2027-02-18"
+    ],
+    "times": [
+      "15:30",
+      "15:45",
+      "18:00"
+    ],
+    "director": "Stanley Donen",
+    "runtime_minutes": 113,
+    "release_year": 1963,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Romantic suspense and comedic twists in a classic Parisian mystery.",
+    "description": "<p>Unable to evaluate CHARADE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/charade/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-13",
+        "time": "15:45",
+        "url": "https://www.austinfilm.org/screening/charade/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-14",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/charade/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-18",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/charade/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "charade",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "DIRECTOR'S CHOICE / RHYTHM OF THE HEART",
@@ -6159,6 +7654,46 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
+    "title": "HAPPY TOGETHER",
+    "dates": [
+      "2027-02-14",
+      "2027-02-15"
+    ],
+    "times": [
+      "13:00",
+      "19:00"
+    ],
+    "director": "Wong Kar-wai",
+    "runtime_minutes": 96,
+    "release_year": 1997,
+    "country": "Hong Kong",
+    "language": "Cantonese, Mandarin Spanish, English",
+    "rating": 5,
+    "one_liner_summary": "Wong Kar-wai\u2019s lovers drift apart in a neon-lit Buenos Aires.",
+    "description": "<p>Unable to evaluate HAPPY TOGETHER (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/happy-together/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-14",
+        "time": "13:00",
+        "url": "https://www.austinfilm.org/screening/happy-together/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-15",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/happy-together/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "happy-together",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "DIRECTOR'S CHOICE / RHYTHM OF THE HEART",
     "dates": [
       "2027-02-14"
@@ -6186,6 +7721,46 @@
     "id": "directors-choice-/-rhythm-of-the-heart---2027-02-14-1500",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "THOMASINE & BUSHROD",
+    "dates": [
+      "2027-02-16",
+      "2027-02-20"
+    ],
+    "times": [
+      "16:45",
+      "19:30"
+    ],
+    "director": "Gordon Parks Jr.",
+    "runtime_minutes": 95,
+    "release_year": 1974,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A lost 1974 Black cowboy romance, rediscovered for its gentle outlaw spirit.",
+    "description": "<p>Unable to evaluate THOMASINE & BUSHROD (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/thomasine-bushrod/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-16",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/thomasine-bushrod/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-20",
+        "time": "16:45",
+        "url": "https://www.austinfilm.org/screening/thomasine-bushrod/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "thomasine-&-bushrod",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "John Craigie",
@@ -6218,6 +7793,54 @@
     "id": "john-craigie",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "ABBA: THE MOVIE",
+    "dates": [
+      "2027-02-19",
+      "2027-02-20",
+      "2027-02-21"
+    ],
+    "times": [
+      "17:15",
+      "19:00",
+      "19:15"
+    ],
+    "director": "Lasse Hallstr\u00f6m",
+    "runtime_minutes": 96,
+    "release_year": 1977,
+    "country": "Sweden",
+    "language": "Swedish, English",
+    "rating": 5,
+    "one_liner_summary": "A concert film capturing ABBA's 1977 Australian tour mania.",
+    "description": "<p>Unable to evaluate ABBA: THE MOVIE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/abba-the-movie/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-19",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/abba-the-movie/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-20",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/abba-the-movie/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-21",
+        "time": "17:15",
+        "url": "https://www.austinfilm.org/screening/abba-the-movie/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "abba-the-movie",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "Terri Hendrix & Lloyd Maines",
@@ -6355,6 +7978,38 @@
     "venue_address": "4800 Alexander Ave, Austin, TX 78756"
   },
   {
+    "title": "BLACK AUTEUR FILM FESTIVAL Presents BLACK IS\u2026 BLACK AIN\u2019T",
+    "dates": [
+      "2027-02-21"
+    ],
+    "times": [
+      "14:00"
+    ],
+    "director": "Marlon Riggs",
+    "runtime_minutes": 87,
+    "release_year": 1995,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "",
+    "description": "<p>Unable to evaluate BLACK AUTEUR FILM FESTIVAL Presents BLACK IS\u2026 BLACK AIN\u2019T (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/black-auteur-film-festival-presents-black-is-black-aint/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-21",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/black-auteur-film-festival-presents-black-is-black-aint/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "black-auteur-film-festival-presents-black-is\u2026-black-ain\u2019t",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "Marooned! A Space Comedy",
     "dates": [
       "2027-02-21"
@@ -6394,6 +8049,110 @@
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
+    "title": "MUSCLE",
+    "dates": [
+      "2027-02-21"
+    ],
+    "times": [
+      "15:15"
+    ],
+    "director": "Hisayasu Sat\u00f4",
+    "runtime_minutes": 60,
+    "release_year": 1989,
+    "country": "Japan",
+    "language": "Japanese",
+    "rating": 5,
+    "one_liner_summary": "A bodybuilder's dark secrets surface in this tense, muscular Austin thriller.",
+    "description": "<p>Unable to evaluate MUSCLE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/muscle/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-21",
+        "time": "15:15",
+        "url": "https://www.austinfilm.org/screening/muscle/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "muscle",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "SUGAR CANE ALLEY",
+    "dates": [
+      "2027-02-22"
+    ],
+    "times": [
+      "19:00"
+    ],
+    "director": "Euzhan Palcy",
+    "runtime_minutes": 103,
+    "release_year": 1983,
+    "country": "France",
+    "language": "French, Martinican Creole",
+    "rating": 5,
+    "one_liner_summary": "Sugar Cane Alley screens at AFS, but its plot remains unknown.",
+    "description": "<p>Unable to evaluate SUGAR CANE ALLEY (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/sugar-cane-alley/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-22",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/sugar-cane-alley/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "sugar-cane-alley",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "AARON LOVES ANGELA",
+    "dates": [
+      "2027-02-23",
+      "2027-02-27"
+    ],
+    "times": [
+      "14:00",
+      "19:30"
+    ],
+    "director": "Gordon Parks Jr.",
+    "runtime_minutes": 100,
+    "release_year": 1975,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A love story from the Bronx, scored by hip-hop and broken promises.",
+    "description": "<p>Unable to evaluate AARON LOVES ANGELA (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/aaron-loves-angela/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-23",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/aaron-loves-angela/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-27",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/aaron-loves-angela/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "aaron-loves-angela",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "Dina Martina",
     "dates": [
       "2027-02-24"
@@ -6424,6 +8183,100 @@
     "id": "dina-martina",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "LIFEFORCE",
+    "dates": [
+      "2027-02-24",
+      "2027-02-27"
+    ],
+    "times": [
+      "16:45",
+      "20:15"
+    ],
+    "director": "Tobe Hooper",
+    "runtime_minutes": 101,
+    "release_year": 1985,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Cannon's cosmic vampire horror: Tobe Hooper's gory, erotic space-vampire chaos.",
+    "description": "<p>Unable to evaluate LIFEFORCE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/lifeforce/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-24",
+        "time": "20:15",
+        "url": "https://www.austinfilm.org/screening/lifeforce/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-27",
+        "time": "16:45",
+        "url": "https://www.austinfilm.org/screening/lifeforce/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "lifeforce",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "MONSOON WEDDING",
+    "dates": [
+      "2027-02-26",
+      "2027-02-27",
+      "2027-02-28",
+      "2027-03-02"
+    ],
+    "times": [
+      "19:00",
+      "19:15"
+    ],
+    "director": "Mira Nair",
+    "runtime_minutes": 114,
+    "release_year": 2001,
+    "country": "India",
+    "language": "Hindi, Punjabi, English",
+    "rating": 5,
+    "one_liner_summary": "Secrets and passion erupt at a Delhi wedding under monsoon skies.",
+    "description": "<p>Unable to evaluate MONSOON WEDDING (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/monsoon-wedding/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-26",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/monsoon-wedding/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-27",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/monsoon-wedding/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-28",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/monsoon-wedding/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-03-02",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/monsoon-wedding/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "monsoon-wedding",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "Delfeayo Marsalis",
@@ -6522,6 +8375,38 @@
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
+    "title": "RATATOUILLE",
+    "dates": [
+      "2027-02-28"
+    ],
+    "times": [
+      "14:30"
+    ],
+    "director": "Brad Bird",
+    "runtime_minutes": 111,
+    "release_year": 2007,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A rat's culinary passion challenges Parisian kitchens and prejudices.",
+    "description": "<p>Unable to evaluate RATATOUILLE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/ratatouille/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-28",
+        "time": "14:30",
+        "url": "https://www.austinfilm.org/screening/ratatouille/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "ratatouille",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "Eurotour: Renaissance Masters, c. 1450-1600",
     "dates": [
       "2027-02-28"
@@ -6554,6 +8439,46 @@
     "venue_address": "3201 Windsor Rd, Austin, TX 78703"
   },
   {
+    "title": "THE LIVING END",
+    "dates": [
+      "2027-02-28",
+      "2027-03-03"
+    ],
+    "times": [
+      "17:15",
+      "18:00"
+    ],
+    "director": "Gregg Araki",
+    "runtime_minutes": 92,
+    "release_year": 1992,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A road movie about two HIV-positive men raging against a homophobic world.",
+    "description": "<p>Unable to evaluate THE LIVING END (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-living-end/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-28",
+        "time": "17:15",
+        "url": "https://www.austinfilm.org/screening/the-living-end/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-03-03",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/the-living-end/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-living-end",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "Laboratorio: The Mambo Edition",
     "dates": [
       "2027-02-28"
@@ -6567,7 +8492,7 @@
     "country": "USA",
     "language": "English",
     "rating": 5,
-    "one_liner_summary": "Mambo heat fuels an experimental film laboratory at the Paramount.",
+    "one_liner_summary": "Avant-garde cinema meets classic Mambo in this rhythmic laboratory.",
     "description": "<p>Unable to evaluate Laboratorio: The Mambo Edition (LLM unable to find sources).</p>",
     "url": "https://tickets.austintheatre.org/14486/14487",
     "venue": "Paramount",
@@ -6693,6 +8618,38 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "mamma-mania!-tribute-to-abba",
+    "venue_display_name": "Paramount",
+    "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "Henry Rollins",
+    "dates": [
+      "2027-03-08"
+    ],
+    "times": [
+      "19:00"
+    ],
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Punk icon Henry Rollins delivers fierce spoken word on screen.",
+    "description": "<p>Unable to evaluate Henry Rollins (LLM unable to find sources).</p>",
+    "url": "https://tickets.austintheatre.org/14500/14501",
+    "venue": "Paramount",
+    "screenings": [
+      {
+        "date": "2027-03-08",
+        "time": "19:00",
+        "url": "https://tickets.austintheatre.org/14500/14501",
+        "venue": "Paramount"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "henry-rollins",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
