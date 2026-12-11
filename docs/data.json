@@ -922,7 +922,7 @@
     "series": "",
     "venue": "MexicArte",
     "rating": 5,
-    "one_liner_summary": "Juan Sandoval Jr.'s vivid prints explore Chicano identity and borderland life.",
+    "one_liner_summary": "Juan Sandoval Jr.'s vibrant, surreal Chicano pop culture at MexicArte.",
     "description": "<p>Unable to evaluate exhibition Selections from the Collection: Juan Sandoval Jr. (LLM unable to find sources).</p>",
     "url": "https://mexic-artemuseum.org/exhibitions/",
     "screenings": [
@@ -954,7 +954,7 @@
     "series": "",
     "venue": "MexicArte",
     "rating": 5,
-    "one_liner_summary": "Ofrendas and memory objects honor ancestors in this Mexican folk art exhibition.",
+    "one_liner_summary": "D\u00eda de los Muertos art and altars collect vivid memories at MexicArte.",
     "description": "<p>Unable to evaluate exhibition D\u00eda de los Muertos: Coleccionando Memorias (LLM unable to find sources).</p>",
     "url": "https://mexic-artemuseum.org/exhibitions/",
     "screenings": [
@@ -1156,7 +1156,7 @@
     "series": "",
     "venue": "Blanton",
     "rating": 5,
-    "one_liner_summary": "Twisted ceramics and furry sculptures blur the line between human and machine.",
+    "one_liner_summary": "Playful sculptures blur animal, human, and machine in a surreal menagerie.",
     "description": "<p>Unable to evaluate exhibition Haas Brothers: Uncanny Valley (LLM unable to find sources).</p>",
     "url": "https://blantonmuseum.org/exhibitions/",
     "screenings": [
@@ -1188,7 +1188,7 @@
     "series": "",
     "venue": "Blanton",
     "rating": 5,
-    "one_liner_summary": "A bold leap from Impressionist light to Cubist fragmentation at Blanton.",
+    "one_liner_summary": "A brisk march through modernism's birth, from Monet's light to Picasso's fractured planes.",
     "description": "<p>Unable to evaluate exhibition The European Avant-Garde: From Impressionism to Cubism (LLM unable to find sources).</p>",
     "url": "https://blantonmuseum.org/exhibitions/",
     "screenings": [
@@ -1412,7 +1412,7 @@
     "series": "",
     "venue": "Blanton",
     "rating": 5,
-    "one_liner_summary": "Stone facades and shadowed arches reveal Mexico\u2019s colonial past in crisp photographs.",
+    "one_liner_summary": "Chiaroscuro portraits of colonial Mexico's carved stone architecture.",
     "description": "<p>Unable to evaluate exhibition Shadows on Stone: Portraits of Colonial Mexican Architecture (LLM unable to find sources).</p>",
     "url": "https://blantonmuseum.org/exhibitions/",
     "screenings": [
@@ -1742,7 +1742,7 @@
     "series": "",
     "venue": "MexicArte",
     "rating": 5,
-    "one_liner_summary": "MexicArte maps Texas\u2019s overlooked 1776 through Indigenous and Spanish colonial artifacts.",
+    "one_liner_summary": "MexicArte connects Texas's Spanish colonial past to the American Revolution.",
     "description": "<p>Unable to evaluate exhibition Connecting Stories: Texas in 1776 (LLM unable to find sources).</p>",
     "url": "https://mexic-artemuseum.org/exhibitions/",
     "screenings": [
@@ -1965,12 +1965,15 @@
     ],
     "end_date": "2027-01-02",
     "artist": "",
-    "artists": "Erin Curtis and Matt Rebholz",
+    "artists": [
+      "Erin Curtis",
+      "Matt Rebholz"
+    ],
     "medium": "",
     "series": "",
     "venue": "ICOSA",
     "rating": 5,
-    "one_liner_summary": "ICOSA artists capture the fleeting light of dusk.",
+    "one_liner_summary": "ICOSA's farewell to the day's final light.",
     "description": "<p>Unable to evaluate exhibition Last Light (LLM unable to find sources).</p>",
     "url": "https://icosacollective.com/exhibitions/",
     "screenings": [
@@ -2200,305 +2203,6 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "LA BOLA NEGRA",
-    "dates": [
-      "2026-12-09",
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14",
-      "2026-12-16"
-    ],
-    "times": [
-      "15:30",
-      "15:45",
-      "16:15",
-      "16:30",
-      "17:45",
-      "19:30"
-    ],
-    "director": "Javier Calvo and Javier Ambrossi",
-    "runtime_minutes": 159,
-    "release_year": 2026,
-    "country": "Spain/France",
-    "language": "Spanish",
-    "rating": 8,
-    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
-    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-09",
-        "time": "19:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-10",
-        "time": "17:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-11",
-        "time": "19:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-12",
-        "time": "15:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-13",
-        "time": "15:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-14",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-16",
-        "time": "16:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "la-bola-negra",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE LAST WALTZ",
-    "dates": [
-      "2026-12-09"
-    ],
-    "times": [
-      "20:00"
-    ],
-    "director": "Martin Scorsese",
-    "runtime_minutes": 117,
-    "release_year": 1978,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "Scorsese's 1978 concert film captures The Band's farewell with raw, intimate grit.",
-    "description": "<p>Unable to evaluate THE LAST WALTZ (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-09",
-        "time": "20:00",
-        "url": "https://www.austinfilm.org/screening/the-last-waltz-2/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-last-waltz",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "ZI",
-    "dates": [
-      "2026-12-10"
-    ],
-    "times": [
-      "16:00"
-    ],
-    "director": "Kogonada",
-    "runtime_minutes": null,
-    "release_year": null,
-    "country": "USA",
-    "language": "Cantonese, Mandarin, English",
-    "rating": 8,
-    "one_liner_summary": "A violinist chases her doppelg\u00e4nger through Hong Kong\u2019s fractured night.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Kogonada gives <em>Zi</em> a disciplined, mobile form. Shot over a single night in Hong Kong, the film moves through alleyways, crowded streets, and transient interiors as Zi, a violinist played by Michelle Mao, encounters visions of another version of herself. The 99 minute structure favors drifting encounters over conventional plot, while the mixture of digital and 16mm imagery gives the city a divided, unstable texture. Mao supplies the film\u2019s center with guarded physicality, and Haley Lu Richardson and Jin Ha add friction without turning the trio into conventional romantic leads. The film\u2019s reserve is deliberate, though some conversations feel underwritten.</p><p>\u2728 Originality  <br>The film\u2019s strongest achievement is its refusal to explain its temporal disturbances. Zi\u2019s visions may involve her past, future, or a damaged present, and the uncertainty remains structurally productive rather than merely cryptic. Kogonada combines wandering, speculative fiction, and conversational drama without settling into any one genre. The result is formally adventurous, though its improvisational passages sometimes resemble a sketchbook more than a fully composed feature.</p><p>\ud83d\udcda Cultural Significance  <br><em>Zi</em> treats Hong Kong as more than atmospheric background. Its movement through the city links personal dislocation with colonial history, multilingual identity, and the experience of being culturally displaced. The use of English, Cantonese, and Mandarin reinforces that concern, while the American outsider figures complicate the film\u2019s perspective rather than simply explaining Hong Kong to an English speaking audience. Its contribution is modest but valuable, particularly as a small scale American and Hong Kong production built around local geography and multilingual exchange.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central idea is that memory is not a stable archive but a force that reorganizes the present. Zi\u2019s medical fears, artistic paralysis, and visions of another self turn time into an emotional problem rather than a puzzle to solve. The conversations with Elle and Min give the film its clearest insights, especially when private anxiety opens onto political memory and the question of whether identity survives radical change. Kogonada does not fully develop every implication, but the film\u2019s ambiguity has purpose. <em>Zi</em> is a strong, searching experiment whose precision of mood and structure outweighs its occasional drift.</p>",
-    "url": "https://www.austinfilm.org/screening/zi/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-10",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/zi/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "zi",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "PAPER TIGER",
-    "dates": [
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-15",
-      "2026-12-16"
-    ],
-    "times": [
-      "12:15",
-      "16:15",
-      "17:00",
-      "18:00"
-    ],
-    "director": "James Gray",
-    "runtime_minutes": 115,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
-    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/paper-tiger/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-10",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-11",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-12",
-        "time": "17:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-13",
-        "time": "12:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-16",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "paper-tiger",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "MY WINNIPEG with C. Rees",
-    "dates": [
-      "2026-12-10",
-      "2026-12-13"
-    ],
-    "times": [
-      "17:45",
-      "18:30"
-    ],
-    "director": "Guy Maddin",
-    "runtime_minutes": 80,
-    "release_year": 2007,
-    "country": "Canada",
-    "language": null,
-    "rating": 9,
-    "one_liner_summary": "Guy Maddin\u2019s handmade hallucination turns Winnipeg into a fever dream of memory.",
-    "description": "<p>\u2605 Rating: <strong>9/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Maddin turns documentary into a handmade cinematic hallucination, combining silent film textures, rear projection, intertitles, rapid dissolves, and aggressively stylized narration. The train journey, the stacked swimming pools, and the staged return to his childhood home show exceptional control of rhythm and visual association. The re-created family scenes, including the carpeted lump standing in for his dead father, make private memory into grotesque theatrical ritual. The film occasionally lets its verbal invention outrun its images, and the frantic editing can reduce individual shots to flashes, but its formal excess remains purposeful. </p><p>\u2728 <strong>Originality</strong>  <br>Few films treat civic history, autobiography, urban myth, and fabricated evidence as interchangeable material. Maddin\u2019s Winnipeg is simultaneously a city, a family romance, a crime scene, and a film set. The recurring train, the invented local legends, the actors impersonating Maddin\u2019s relatives, and the serial about a man repeatedly preparing to jump from a ledge create a structure that comments on its own repetitions. This is not merely an unusual documentary. It is a sustained argument that memory becomes real through performance. </p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film expands the documentary form by rejecting the usual contract between evidence and explanation. Its \u201cdocu-fantasia\u201d treats regional identity as something built from hearsay, civic trauma, family mythology, and cinematic memory. Winnipeg is not presented as neutral geography. It becomes the psychological machinery that produces Maddin\u2019s artistic identity. The film\u2019s importance lies in showing how a local portrait can become a radical inquiry into national memory and the authority of images. </p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>Maddin\u2019s central question is whether filming can release him from the place that formed him. The answer remains unstable, because every attempted escape sends him back into reenactment, narration, and fantasy. The film\u2019s deepest subject is not Winnipeg itself, but the way identity depends on repeated stories whose factual status no longer matters. The staged childhood episodes expose memory as both inheritance and direction, especially in the treatment of the dead sibling, the absent father, and the mother\u2019s domestic power. Its ideas are complex without becoming solemn, though the density of its symbols sometimes produces accumulation rather than development. The result is an exceptional film, funny, difficult, and formally impossible to confuse with anything else.</p>",
-    "url": "https://www.austinfilm.org/screening/my-winnipeg-with-c-rees/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-10",
-        "time": "18:30",
-        "url": "https://www.austinfilm.org/screening/my-winnipeg-with-c-rees/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-13",
-        "time": "17:45",
-        "url": "https://www.austinfilm.org/screening/my-winnipeg-with-c-rees/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "my-winnipeg-with-c.-rees",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "Jason Salmon",
-    "dates": [
-      "2026-12-10",
-      "2026-12-11"
-    ],
-    "times": [
-      "19:00",
-      "21:30"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 6,
-    "one_liner_summary": "A polished stand-up special where Texas, family, and Gen X gripes collide.",
-    "description": "<p>\u2605 Rating: 6/10</p><p>\ud83c\udfad Artistic Merit. The available evidence points to a polished stand-up special, not a formally ambitious film. Its appeal seems to rest on Jason Salmon\u2019s stage control, a clean 50-minute runtime, and a comic persona built around Texas, New York, family life, and Gen X grievances, which suggests competent execution more than visual or structural invention.</p><p>\u2728 Originality. The premise is familiar, a comedian turning autobiography and regional identity into set pieces, yet there is at least some specific texture in the material, especially the contrast between Texas and NYC and the self-aware joke about \u201chistorically accurate\u201d humor. That said, nothing in the descriptions suggests unusual structure, tonal risk, or formal surprise.</p><p>\ud83d\udcda Cultural Significance. As a contemporary comedy special, it fits a well-worn streaming era model, a comic fronting a half-hour-plus personal set for an audience already primed to like the brand. Its cultural footprint appears modest, with significance tied more to Salmon\u2019s career than to the medium itself.</p><p>\ud83d\udca1 Intellectual Depth. The themes look light and conversational, centered on middle-aged self-accounting, regional identity, love, and bodily embarrassment, especially the pedicure material mentioned in the synopsis. That gives the special some human scale, but not much conceptual density.</p>",
-    "url": "https://tickets.austintheatre.org/14135/14267",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-10",
-        "time": "19:00",
-        "url": "https://tickets.austintheatre.org/14135/14267",
-        "venue": "Paramount"
-      },
-      {
-        "date": "2026-12-11",
-        "time": "19:00",
-        "url": "https://tickets.austintheatre.org/14135/14136",
-        "venue": "Paramount"
-      },
-      {
-        "date": "2026-12-11",
-        "time": "21:30",
-        "url": "https://tickets.austintheatre.org/14135/14143",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "jason-salmon",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
     "title": "FATHERLAND",
     "dates": [
       "2026-12-11",
@@ -2615,6 +2319,172 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "minotaur",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "PAPER TIGER",
+    "dates": [
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "times": [
+      "12:15",
+      "16:15",
+      "17:00",
+      "18:00"
+    ],
+    "director": "James Gray",
+    "runtime_minutes": 115,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
+    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/paper-tiger/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-11",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-12",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-13",
+        "time": "12:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-16",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "paper-tiger",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "Jason Salmon",
+    "dates": [
+      "2026-12-11"
+    ],
+    "times": [
+      "19:00",
+      "21:30"
+    ],
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
+    "country": "USA",
+    "language": "English",
+    "rating": 6,
+    "one_liner_summary": "A polished stand-up special where Texas meets Gen X family grievances.",
+    "description": "<p>\u2605 Rating: 6/10</p><p>\ud83c\udfad Artistic Merit. The available evidence points to a polished stand-up special, not a formally ambitious film. Its appeal seems to rest on Jason Salmon\u2019s stage control, a clean 50-minute runtime, and a comic persona built around Texas, New York, family life, and Gen X grievances, which suggests competent execution more than visual or structural invention.</p><p>\u2728 Originality. The premise is familiar, a comedian turning autobiography and regional identity into set pieces, yet there is at least some specific texture in the material, especially the contrast between Texas and NYC and the self-aware joke about \u201chistorically accurate\u201d humor. That said, nothing in the descriptions suggests unusual structure, tonal risk, or formal surprise.</p><p>\ud83d\udcda Cultural Significance. As a contemporary comedy special, it fits a well-worn streaming era model, a comic fronting a half-hour-plus personal set for an audience already primed to like the brand. Its cultural footprint appears modest, with significance tied more to Salmon\u2019s career than to the medium itself.</p><p>\ud83d\udca1 Intellectual Depth. The themes look light and conversational, centered on middle-aged self-accounting, regional identity, love, and bodily embarrassment, especially the pedicure material mentioned in the synopsis. That gives the special some human scale, but not much conceptual density.</p>",
+    "url": "https://tickets.austintheatre.org/14135/14136",
+    "venue": "Paramount",
+    "screenings": [
+      {
+        "date": "2026-12-11",
+        "time": "19:00",
+        "url": "https://tickets.austintheatre.org/14135/14136",
+        "venue": "Paramount"
+      },
+      {
+        "date": "2026-12-11",
+        "time": "21:30",
+        "url": "https://tickets.austintheatre.org/14135/14143",
+        "venue": "Paramount"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "jason-salmon",
+    "venue_display_name": "Paramount",
+    "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "LA BOLA NEGRA",
+    "dates": [
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-16"
+    ],
+    "times": [
+      "15:30",
+      "15:45",
+      "16:15",
+      "16:30",
+      "19:30"
+    ],
+    "director": "Javier Calvo and Javier Ambrossi",
+    "runtime_minutes": 159,
+    "release_year": 2026,
+    "country": "Spain/France",
+    "language": "Spanish",
+    "rating": 8,
+    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
+    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
+    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-11",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-12",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-13",
+        "time": "15:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-14",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-16",
+        "time": "16:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "la-bola-negra",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -2798,7 +2668,7 @@
     "series": "",
     "venue": "FlatbedPress",
     "rating": 5,
-    "one_liner_summary": "Flatbed's annual survey of letterpress and print work from the past year.",
+    "one_liner_summary": "Flatbed\u2019s annual print showcase turns twelve months into tangible, layered art.",
     "description": "<p>Unable to evaluate exhibition Proof of a Year: Flatbed Publications 2026 (LLM unable to find sources).</p>",
     "url": "https://flatbedpress.com/exhibitions/",
     "screenings": [
@@ -3275,6 +3145,38 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "10th-annual-femme-frontera-showcase",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "MY WINNIPEG with C. Rees",
+    "dates": [
+      "2026-12-13"
+    ],
+    "times": [
+      "17:45"
+    ],
+    "director": "Guy Maddin",
+    "runtime_minutes": 80,
+    "release_year": 2007,
+    "country": "Canada",
+    "language": null,
+    "rating": 9,
+    "one_liner_summary": "Guy Maddin\u2019s handmade hallucination turns Winnipeg into a fever dream of memory.",
+    "description": "<p>\u2605 Rating: <strong>9/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Maddin turns documentary into a handmade cinematic hallucination, combining silent film textures, rear projection, intertitles, rapid dissolves, and aggressively stylized narration. The train journey, the stacked swimming pools, and the staged return to his childhood home show exceptional control of rhythm and visual association. The re-created family scenes, including the carpeted lump standing in for his dead father, make private memory into grotesque theatrical ritual. The film occasionally lets its verbal invention outrun its images, and the frantic editing can reduce individual shots to flashes, but its formal excess remains purposeful. </p><p>\u2728 <strong>Originality</strong>  <br>Few films treat civic history, autobiography, urban myth, and fabricated evidence as interchangeable material. Maddin\u2019s Winnipeg is simultaneously a city, a family romance, a crime scene, and a film set. The recurring train, the invented local legends, the actors impersonating Maddin\u2019s relatives, and the serial about a man repeatedly preparing to jump from a ledge create a structure that comments on its own repetitions. This is not merely an unusual documentary. It is a sustained argument that memory becomes real through performance. </p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film expands the documentary form by rejecting the usual contract between evidence and explanation. Its \u201cdocu-fantasia\u201d treats regional identity as something built from hearsay, civic trauma, family mythology, and cinematic memory. Winnipeg is not presented as neutral geography. It becomes the psychological machinery that produces Maddin\u2019s artistic identity. The film\u2019s importance lies in showing how a local portrait can become a radical inquiry into national memory and the authority of images. </p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>Maddin\u2019s central question is whether filming can release him from the place that formed him. The answer remains unstable, because every attempted escape sends him back into reenactment, narration, and fantasy. The film\u2019s deepest subject is not Winnipeg itself, but the way identity depends on repeated stories whose factual status no longer matters. The staged childhood episodes expose memory as both inheritance and direction, especially in the treatment of the dead sibling, the absent father, and the mother\u2019s domestic power. Its ideas are complex without becoming solemn, though the density of its symbols sometimes produces accumulation rather than development. The result is an exceptional film, funny, difficult, and formally impossible to confuse with anything else.</p>",
+    "url": "https://www.austinfilm.org/screening/my-winnipeg-with-c-rees/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-13",
+        "time": "17:45",
+        "url": "https://www.austinfilm.org/screening/my-winnipeg-with-c-rees/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "my-winnipeg-with-c.-rees",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -3792,7 +3694,7 @@
     "artist": "",
     "artists": "",
     "medium": "",
-    "series": null,
+    "series": "",
     "venue": "MassGallery",
     "rating": 5,
     "one_liner_summary": "Female bodybuilders flex against gendered expectations in vintage muscle photography.",
@@ -6045,7 +5947,7 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "ISHIDA - Paris, TEXAS",
+    "title": "headlights gone black",
     "dates": [
       "2027-01-20"
     ],
@@ -6053,11 +5955,11 @@
       "19:30"
     ],
     "program": "",
-    "series": null,
+    "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
+    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -6069,36 +5971,7 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "ishida---paris-texas---2027-01-20-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
-  },
-  {
-    "title": "ISHIDA - Paris, TEXAS",
-    "dates": [
-      "2027-01-21"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": null,
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-21",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "ishida---paris-texas---2027-01-21-1930",
+    "id": "headlights-gone-black---2027-01-20-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
@@ -6133,35 +6006,6 @@
     "id": "ty-herndon",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "ISHIDA - Paris, TEXAS",
-    "dates": [
-      "2027-01-22"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": null,
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-22",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "ishida---paris-texas---2027-01-22-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
   {
     "title": "Sam Baker",
@@ -6249,7 +6093,7 @@
     "series": "",
     "venue": "FlatbedPress",
     "rating": 5,
-    "one_liner_summary": "New York printmakers send love letters to Austin through bold, intimate works.",
+    "one_liner_summary": "New York artists explore love and distance through prints at FlatbedPress.",
     "description": "<p>Unable to evaluate exhibition From New York with Love (LLM unable to find sources).</p>",
     "url": "https://flatbedpress.com/exhibitions/",
     "screenings": [
@@ -6554,7 +6398,7 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "ISHIDA - Paris, TEXAS",
+    "title": "headlights gone black",
     "dates": [
       "2027-01-26"
     ],
@@ -6562,11 +6406,11 @@
       "19:30"
     ],
     "program": "",
-    "series": null,
+    "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
+    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -6578,65 +6422,7 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "ishida---paris-texas---2027-01-26-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
-  },
-  {
-    "title": "ISHIDA - Paris, TEXAS",
-    "dates": [
-      "2027-01-27"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": null,
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-27",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "ishida---paris-texas---2027-01-27-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
-  },
-  {
-    "title": "ISHIDA - Paris, TEXAS",
-    "dates": [
-      "2027-01-28"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": null,
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-28",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "ishida---paris-texas---2027-01-28-1930",
+    "id": "headlights-gone-black---2027-01-26-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
@@ -8635,7 +8421,7 @@
     "country": "USA",
     "language": "English",
     "rating": 5,
-    "one_liner_summary": "Punk icon Henry Rollins delivers fierce spoken word on screen.",
+    "one_liner_summary": "Henry Rollins' raw intellectual fire and punk fury ignite the Paramount screen.",
     "description": "<p>Unable to evaluate Henry Rollins (LLM unable to find sources).</p>",
     "url": "https://tickets.austintheatre.org/14500/14501",
     "venue": "Paramount",
@@ -8650,6 +8436,38 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "henry-rollins",
+    "venue_display_name": "Paramount",
+    "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "Nish Kumar",
+    "dates": [
+      "2027-03-11"
+    ],
+    "times": [
+      "19:00"
+    ],
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "British comedian Nish Kumar brings sharp political wit to the Paramount stage.",
+    "description": "<p>Unable to evaluate Nish Kumar (LLM unable to find sources).</p>",
+    "url": "https://tickets.austintheatre.org/14488/14489",
+    "venue": "Paramount",
+    "screenings": [
+      {
+        "date": "2027-03-11",
+        "time": "19:00",
+        "url": "https://tickets.austintheatre.org/14488/14489",
+        "venue": "Paramount"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "nish-kumar",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
