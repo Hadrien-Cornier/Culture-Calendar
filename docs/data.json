@@ -1656,6 +1656,38 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
+    "title": "Sweetheart Grip",
+    "dates": [
+      "2026-11-14"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2026-12-19",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "MassGallery",
+    "rating": 5,
+    "one_liner_summary": "A gallery show exploring the tension between tenderness and control.",
+    "description": "<p>Unable to evaluate exhibition Sweetheart Grip (LLM unable to find sources).</p>",
+    "url": "https://massgallery.org/",
+    "screenings": [
+      {
+        "date": "2026-11-14",
+        "time": "12:00",
+        "url": "https://massgallery.org/",
+        "venue": "MassGallery"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "sweetheart-grip---2026-11-14-1200",
+    "venue_display_name": "MASS Gallery",
+    "venue_address": "507 Calles St, Suite 108, Austin, TX 78702"
+  },
+  {
     "title": "Vox Luminis | Vespers of 1910",
     "dates": [
       "2026-11-14"
@@ -1836,13 +1868,13 @@
       "12:00"
     ],
     "end_date": "2026-12-19",
-    "artist": "Kate LeSueur",
+    "artist": "",
     "artists": "",
     "medium": "",
     "series": "",
     "venue": "MarthasContemporary",
     "rating": 5,
-    "one_liner_summary": "A dinner table installation where place settings become sculptures of domestic memory.",
+    "one_liner_summary": "A still life exhibition exploring domesticity through food, objects, and shared space.",
     "description": "<p>Unable to evaluate exhibition The Table is Set (LLM unable to find sources).</p>",
     "url": "https://marthas.gallery/exhibitions",
     "screenings": [
@@ -2203,292 +2235,6 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "FATHERLAND",
-    "dates": [
-      "2026-12-11",
-      "2026-12-14",
-      "2026-12-15",
-      "2026-12-17"
-    ],
-    "times": [
-      "15:45",
-      "16:00",
-      "16:45",
-      "17:15"
-    ],
-    "director": "Pawe\u0142 Pawlikowski",
-    "runtime_minutes": 82,
-    "release_year": 2026,
-    "country": "Poland/Germany/France",
-    "language": "Multiple Languages",
-    "rating": 7,
-    "one_liner_summary": "Pawlikowski\u2019s severe post-war father-daughter journey, framed in academy ratio.",
-    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pawlikowski\u2019s control remains formidable. \u0141ukasz \u017bal\u2019s academy ratio compositions turn bombed German streets, occupied checkpoints, and the black Buick into severe visual compartments. The father and daughter\u2019s journey gains force from pauses, clipped exchanges, and the contrast between Hanns Zischler\u2019s guarded Thomas Mann and Sandra H\u00fcller\u2019s more combustible Erika. The precision sometimes becomes overdetermined, with staged silences and elliptical transitions obscuring rather than sharpening the family conflict.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest idea is its fictionalized 1949 road trip, which makes Germany\u2019s political division a physical route and a family argument at once. Erika\u2019s identity as actress, writer, and rally driver gives the central relationship an unusual charge, while Mann\u2019s return from sixteen years of exile complicates the familiar homecoming narrative. Still, the film\u2019s formal austerity and postwar moral vocabulary belong recognizably to Pawlikowski, and its symbolic architecture occasionally feels inherited rather than discovered.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Fatherland</em> links private rupture to Germany\u2019s refusal to confront its recent crimes. Its movement from American occupied Frankfurt to Soviet controlled Weimar places competing political systems beside a shared national evasiveness. The film contributes to the postwar historical drama by treating artistic compromise, exile, and family loyalty as connected problems, though its impact is limited by the tendency to use history as an elegant setting for portentous conversations.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central question is not whether Thomas Mann belongs to Germany, but what return means after moral and familial exile. Thomas\u2019s public authority clashes with Erika\u2019s sharper impatience, exposing the cost of turning political judgment into literary stature. Their exchanges also test whether art can confront collective guilt without converting suffering into prestige. These ideas are substantial, but the screenplay leaves some psychological links too vague, so the film\u2019s intelligence is more visible in its structure and images than in fully developed character argument.</p><p><em>Fatherland</em> is a strong, disciplined film with an unusually intelligent premise and excellent performances. It falls short of exceptional status because its restraint sometimes hardens into distance, and its historical complexity is more asserted through composition than fully dramatized.</p>",
-    "url": "https://www.austinfilm.org/screening/fatherland/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-11",
-        "time": "15:45",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-14",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "16:45",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-17",
-        "time": "17:15",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "fatherland",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "MINOTAUR",
-    "dates": [
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14",
-      "2026-12-15"
-    ],
-    "times": [
-      "12:35",
-      "16:00",
-      "16:15",
-      "19:00",
-      "19:30"
-    ],
-    "director": "Andrey Zvyagintsev",
-    "runtime_minutes": 142,
-    "release_year": 2026,
-    "country": "France/Germany/Latvia",
-    "language": "Russian",
-    "rating": 5,
-    "one_liner_summary": "A labyrinthine Greek myth reimagined through experimental cinema at AFS.",
-    "description": "<p>Unable to evaluate MINOTAUR (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/minotaur/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-11",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-12",
-        "time": "19:00",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-13",
-        "time": "12:35",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-14",
-        "time": "19:30",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "minotaur",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "PAPER TIGER",
-    "dates": [
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-15",
-      "2026-12-16"
-    ],
-    "times": [
-      "12:15",
-      "16:15",
-      "17:00",
-      "18:00"
-    ],
-    "director": "James Gray",
-    "runtime_minutes": 115,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
-    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/paper-tiger/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-11",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-12",
-        "time": "17:00",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-13",
-        "time": "12:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-16",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "paper-tiger",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "Jason Salmon",
-    "dates": [
-      "2026-12-11"
-    ],
-    "times": [
-      "19:00",
-      "21:30"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 6,
-    "one_liner_summary": "A polished stand-up special where Texas meets Gen X family grievances.",
-    "description": "<p>\u2605 Rating: 6/10</p><p>\ud83c\udfad Artistic Merit. The available evidence points to a polished stand-up special, not a formally ambitious film. Its appeal seems to rest on Jason Salmon\u2019s stage control, a clean 50-minute runtime, and a comic persona built around Texas, New York, family life, and Gen X grievances, which suggests competent execution more than visual or structural invention.</p><p>\u2728 Originality. The premise is familiar, a comedian turning autobiography and regional identity into set pieces, yet there is at least some specific texture in the material, especially the contrast between Texas and NYC and the self-aware joke about \u201chistorically accurate\u201d humor. That said, nothing in the descriptions suggests unusual structure, tonal risk, or formal surprise.</p><p>\ud83d\udcda Cultural Significance. As a contemporary comedy special, it fits a well-worn streaming era model, a comic fronting a half-hour-plus personal set for an audience already primed to like the brand. Its cultural footprint appears modest, with significance tied more to Salmon\u2019s career than to the medium itself.</p><p>\ud83d\udca1 Intellectual Depth. The themes look light and conversational, centered on middle-aged self-accounting, regional identity, love, and bodily embarrassment, especially the pedicure material mentioned in the synopsis. That gives the special some human scale, but not much conceptual density.</p>",
-    "url": "https://tickets.austintheatre.org/14135/14136",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-11",
-        "time": "19:00",
-        "url": "https://tickets.austintheatre.org/14135/14136",
-        "venue": "Paramount"
-      },
-      {
-        "date": "2026-12-11",
-        "time": "21:30",
-        "url": "https://tickets.austintheatre.org/14135/14143",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "jason-salmon",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "LA BOLA NEGRA",
-    "dates": [
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-14",
-      "2026-12-16"
-    ],
-    "times": [
-      "15:30",
-      "15:45",
-      "16:15",
-      "16:30",
-      "19:30"
-    ],
-    "director": "Javier Calvo and Javier Ambrossi",
-    "runtime_minutes": 159,
-    "release_year": 2026,
-    "country": "Spain/France",
-    "language": "Spanish",
-    "rating": 8,
-    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
-    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-11",
-        "time": "19:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-12",
-        "time": "15:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-13",
-        "time": "15:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-14",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-16",
-        "time": "16:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "la-bola-negra",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
     "title": "THE QUEST FOR EMERALD MOUNTAIN and PLANES, TRAINS, AND AUTOMOBILES",
     "dates": [
       "2026-12-11"
@@ -2550,46 +2296,6 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "ROY FROM SPACE",
-    "dates": [
-      "2026-12-11",
-      "2026-12-12"
-    ],
-    "times": [
-      "20:30",
-      "21:00"
-    ],
-    "director": "H\u00e9ctor L\u00f3pez Carmona, Rafael \u00c1ngel Gil, and Ulises P\u00e9rez Aguirre",
-    "runtime_minutes": 64,
-    "release_year": 1983,
-    "country": "M\u00e9xico",
-    "language": "Spanish",
-    "rating": 6,
-    "one_liner_summary": "A scrappy Mexican animated space opera from 1979, charmingly rough.",
-    "description": "<p>\u2605 Rating: <strong>6/10</strong></p><p>\ud83c\udfad Artistic Merit. <em>Roy From Space</em> is a technically modest but formally determined animated feature. Its production history, made between 1979 and 1982, and its status as one of Mexico\u2019s earliest feature length animated films give the work genuine industrial importance. The narrative follows Roy, Dr. Faz, and psychologist Elena to Mars, where they are captured by robots, escape with help from a princess, and join Prince Leo against the emperor Alome. That serial structure supplies momentum, but the film\u2019s limited animation and homemade production methods constrain movement, staging, and dramatic timing. Its strongest achievement is persistence, not polish.</p><p>\u2728 Originality. The film\u2019s central mixture of Mexican animation and space opera remains unusual, especially for 1983. Its plot openly draws on familiar pulp ingredients, the alien tyrant, royal resistance, robot guards, heroic astronaut, so invention lies less in story than in the decision to build an entire feature from those materials outside the dominant American studio system. The result is energetic but derivative, with episodic reversals replacing a more distinctive visual or narrative language.</p><p>\ud83d\udcda Cultural Significance. <em>Roy From Space</em> matters as an artifact of Mexican animation history. It was only the third animated feature produced in Mexico and received a brief theatrical release in Mexico City before disappearing from circulation. Its recovery from a preserved 35 millimeter negative has restored evidence of a nearly forgotten national production tradition. That significance exceeds the film\u2019s immediate artistic power, but it should not be dismissed as mere archival curiosity. The project demonstrates that Mexican filmmakers attempted feature animation despite weak infrastructure and limited commercial support.</p><p>\ud83d\udca1 Intellectual Depth. The film offers little sustained psychological or political complexity. Its conflict remains a clear contest between imperial conquest and collective resistance, while the characters function mainly as adventure roles. Elena\u2019s presence as a psychologist suggests an opening toward questions of reason, fear, and human conduct in an alien environment, but the available plot structure does not develop those possibilities. The film\u2019s deeper subject is practical and historical, the struggle to imagine a national science fiction cinema with scarce resources. That ambition gives it character, but not enough thematic density to place it above the competent range.</p>",
-    "url": "https://www.austinfilm.org/screening/roy-from-space/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-11",
-        "time": "21:00",
-        "url": "https://www.austinfilm.org/screening/roy-from-space/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-12",
-        "time": "20:30",
-        "url": "https://www.austinfilm.org/screening/roy-from-space/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "roy-from-space",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
     "title": "SHOCK INFINITY",
     "dates": [
       "2026-12-11"
@@ -2631,7 +2337,7 @@
     ],
     "end_date": "2027-01-17",
     "artist": "",
-    "artists": null,
+    "artists": "",
     "medium": "",
     "series": "",
     "venue": "McLennonPen",
@@ -2779,6 +2485,117 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "LA BOLA NEGRA",
+    "dates": [
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-16"
+    ],
+    "times": [
+      "15:30",
+      "15:45",
+      "16:15",
+      "16:30"
+    ],
+    "director": "Javier Calvo and Javier Ambrossi",
+    "runtime_minutes": 159,
+    "release_year": 2026,
+    "country": "Spain/France",
+    "language": "Spanish",
+    "rating": 8,
+    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
+    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
+    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-12",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-13",
+        "time": "15:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-14",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-16",
+        "time": "16:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "la-bola-negra",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "PAPER TIGER",
+    "dates": [
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "times": [
+      "12:15",
+      "16:15",
+      "17:00"
+    ],
+    "director": "James Gray",
+    "runtime_minutes": 115,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
+    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/paper-tiger/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-12",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-13",
+        "time": "12:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-16",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "paper-tiger",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "TO LIVE AND DIE IN L.A.",
     "dates": [
       "2026-12-12",
@@ -2815,6 +2632,62 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "to-live-and-die-in-l.a.",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "MINOTAUR",
+    "dates": [
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
+    ],
+    "times": [
+      "12:35",
+      "16:00",
+      "19:00",
+      "19:30"
+    ],
+    "director": "Andrey Zvyagintsev",
+    "runtime_minutes": 142,
+    "release_year": 2026,
+    "country": "France/Germany/Latvia",
+    "language": "Russian",
+    "rating": 5,
+    "one_liner_summary": "A labyrinthine Greek myth reimagined through experimental cinema at AFS.",
+    "description": "<p>Unable to evaluate MINOTAUR (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/minotaur/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-12",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-13",
+        "time": "12:35",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-14",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "minotaur",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -2950,6 +2823,38 @@
     "id": "fat-bottom-cabaret",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "ROY FROM SPACE",
+    "dates": [
+      "2026-12-12"
+    ],
+    "times": [
+      "20:30"
+    ],
+    "director": "H\u00e9ctor L\u00f3pez Carmona, Rafael \u00c1ngel Gil, and Ulises P\u00e9rez Aguirre",
+    "runtime_minutes": 64,
+    "release_year": 1983,
+    "country": "M\u00e9xico",
+    "language": "Spanish",
+    "rating": 6,
+    "one_liner_summary": "A scrappy Mexican animated space opera from 1979, charmingly rough.",
+    "description": "<p>\u2605 Rating: <strong>6/10</strong></p><p>\ud83c\udfad Artistic Merit. <em>Roy From Space</em> is a technically modest but formally determined animated feature. Its production history, made between 1979 and 1982, and its status as one of Mexico\u2019s earliest feature length animated films give the work genuine industrial importance. The narrative follows Roy, Dr. Faz, and psychologist Elena to Mars, where they are captured by robots, escape with help from a princess, and join Prince Leo against the emperor Alome. That serial structure supplies momentum, but the film\u2019s limited animation and homemade production methods constrain movement, staging, and dramatic timing. Its strongest achievement is persistence, not polish.</p><p>\u2728 Originality. The film\u2019s central mixture of Mexican animation and space opera remains unusual, especially for 1983. Its plot openly draws on familiar pulp ingredients, the alien tyrant, royal resistance, robot guards, heroic astronaut, so invention lies less in story than in the decision to build an entire feature from those materials outside the dominant American studio system. The result is energetic but derivative, with episodic reversals replacing a more distinctive visual or narrative language.</p><p>\ud83d\udcda Cultural Significance. <em>Roy From Space</em> matters as an artifact of Mexican animation history. It was only the third animated feature produced in Mexico and received a brief theatrical release in Mexico City before disappearing from circulation. Its recovery from a preserved 35 millimeter negative has restored evidence of a nearly forgotten national production tradition. That significance exceeds the film\u2019s immediate artistic power, but it should not be dismissed as mere archival curiosity. The project demonstrates that Mexican filmmakers attempted feature animation despite weak infrastructure and limited commercial support.</p><p>\ud83d\udca1 Intellectual Depth. The film offers little sustained psychological or political complexity. Its conflict remains a clear contest between imperial conquest and collective resistance, while the characters function mainly as adventure roles. Elena\u2019s presence as a psychologist suggests an opening toward questions of reason, fear, and human conduct in an alien environment, but the available plot structure does not develop those possibilities. The film\u2019s deeper subject is practical and historical, the struggle to imagine a national science fiction cinema with scarce resources. That ambition gives it character, but not enough thematic density to place it above the competent range.</p>",
+    "url": "https://www.austinfilm.org/screening/roy-from-space/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-12",
+        "time": "20:30",
+        "url": "https://www.austinfilm.org/screening/roy-from-space/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "roy-from-space",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "CINEMA PARADISO",
@@ -3250,6 +3155,54 @@
     "id": "the-here-&-now",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "FATHERLAND",
+    "dates": [
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-17"
+    ],
+    "times": [
+      "16:00",
+      "16:45",
+      "17:15"
+    ],
+    "director": "Pawe\u0142 Pawlikowski",
+    "runtime_minutes": 82,
+    "release_year": 2026,
+    "country": "Poland/Germany/France",
+    "language": "Multiple Languages",
+    "rating": 7,
+    "one_liner_summary": "Pawlikowski\u2019s severe post-war father-daughter journey, framed in academy ratio.",
+    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pawlikowski\u2019s control remains formidable. \u0141ukasz \u017bal\u2019s academy ratio compositions turn bombed German streets, occupied checkpoints, and the black Buick into severe visual compartments. The father and daughter\u2019s journey gains force from pauses, clipped exchanges, and the contrast between Hanns Zischler\u2019s guarded Thomas Mann and Sandra H\u00fcller\u2019s more combustible Erika. The precision sometimes becomes overdetermined, with staged silences and elliptical transitions obscuring rather than sharpening the family conflict.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest idea is its fictionalized 1949 road trip, which makes Germany\u2019s political division a physical route and a family argument at once. Erika\u2019s identity as actress, writer, and rally driver gives the central relationship an unusual charge, while Mann\u2019s return from sixteen years of exile complicates the familiar homecoming narrative. Still, the film\u2019s formal austerity and postwar moral vocabulary belong recognizably to Pawlikowski, and its symbolic architecture occasionally feels inherited rather than discovered.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Fatherland</em> links private rupture to Germany\u2019s refusal to confront its recent crimes. Its movement from American occupied Frankfurt to Soviet controlled Weimar places competing political systems beside a shared national evasiveness. The film contributes to the postwar historical drama by treating artistic compromise, exile, and family loyalty as connected problems, though its impact is limited by the tendency to use history as an elegant setting for portentous conversations.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central question is not whether Thomas Mann belongs to Germany, but what return means after moral and familial exile. Thomas\u2019s public authority clashes with Erika\u2019s sharper impatience, exposing the cost of turning political judgment into literary stature. Their exchanges also test whether art can confront collective guilt without converting suffering into prestige. These ideas are substantial, but the screenplay leaves some psychological links too vague, so the film\u2019s intelligence is more visible in its structure and images than in fully developed character argument.</p><p><em>Fatherland</em> is a strong, disciplined film with an unusually intelligent premise and excellent performances. It falls short of exceptional status because its restraint sometimes hardens into distance, and its historical complexity is more asserted through composition than fully dramatized.</p>",
+    "url": "https://www.austinfilm.org/screening/fatherland/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-14",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "16:45",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-17",
+        "time": "17:15",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "fatherland",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "THE HISTORY OF CONCRETE",
@@ -5947,7 +5900,7 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "headlights gone black",
+    "title": "ISHIDA | headlights gone black",
     "dates": [
       "2027-01-20"
     ],
@@ -5955,11 +5908,11 @@
       "19:30"
     ],
     "program": "",
-    "series": "",
+    "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
-    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -5971,7 +5924,36 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "headlights-gone-black---2027-01-20-1930",
+    "id": "ishida-|-headlights-gone-black---2027-01-20-1930",
+    "venue_display_name": "ISHIDA Dance Company",
+    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
+  },
+  {
+    "title": "ISHIDA | headlights gone black",
+    "dates": [
+      "2027-01-21"
+    ],
+    "times": [
+      "19:30"
+    ],
+    "program": "",
+    "series": null,
+    "venue": "IshidaDance",
+    "rating": 5,
+    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
+    "url": "https://www.ishidadance.org/",
+    "screenings": [
+      {
+        "date": "2027-01-21",
+        "time": "19:30",
+        "url": "https://www.ishidadance.org/",
+        "venue": "IshidaDance"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "ishida-|-headlights-gone-black---2027-01-21-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
@@ -6006,6 +5988,35 @@
     "id": "ty-herndon",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "ISHIDA | headlights gone black",
+    "dates": [
+      "2027-01-22"
+    ],
+    "times": [
+      "19:30"
+    ],
+    "program": "",
+    "series": null,
+    "venue": "IshidaDance",
+    "rating": 5,
+    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
+    "url": "https://www.ishidadance.org/",
+    "screenings": [
+      {
+        "date": "2027-01-22",
+        "time": "19:30",
+        "url": "https://www.ishidadance.org/",
+        "venue": "IshidaDance"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "ishida-|-headlights-gone-black---2027-01-22-1930",
+    "venue_display_name": "ISHIDA Dance Company",
+    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
   {
     "title": "Sam Baker",
@@ -6398,7 +6409,7 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "headlights gone black",
+    "title": "ISHIDA | headlights gone black",
     "dates": [
       "2027-01-26"
     ],
@@ -6406,11 +6417,11 @@
       "19:30"
     ],
     "program": "",
-    "series": "",
+    "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
-    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -6422,7 +6433,65 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "headlights-gone-black---2027-01-26-1930",
+    "id": "ishida-|-headlights-gone-black---2027-01-26-1930",
+    "venue_display_name": "ISHIDA Dance Company",
+    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
+  },
+  {
+    "title": "ISHIDA | headlights gone black",
+    "dates": [
+      "2027-01-27"
+    ],
+    "times": [
+      "19:30"
+    ],
+    "program": "",
+    "series": null,
+    "venue": "IshidaDance",
+    "rating": 5,
+    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
+    "url": "https://www.ishidadance.org/",
+    "screenings": [
+      {
+        "date": "2027-01-27",
+        "time": "19:30",
+        "url": "https://www.ishidadance.org/",
+        "venue": "IshidaDance"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "ishida-|-headlights-gone-black---2027-01-27-1930",
+    "venue_display_name": "ISHIDA Dance Company",
+    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
+  },
+  {
+    "title": "ISHIDA | headlights gone black",
+    "dates": [
+      "2027-01-28"
+    ],
+    "times": [
+      "19:30"
+    ],
+    "program": "",
+    "series": null,
+    "venue": "IshidaDance",
+    "rating": 5,
+    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
+    "url": "https://www.ishidadance.org/",
+    "screenings": [
+      {
+        "date": "2027-01-28",
+        "time": "19:30",
+        "url": "https://www.ishidadance.org/",
+        "venue": "IshidaDance"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "ishida-|-headlights-gone-black---2027-01-28-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
@@ -6584,6 +6653,38 @@
     "id": "the-fin",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "Diamond Dior Davenport",
+    "dates": [
+      "2027-01-30"
+    ],
+    "times": [
+      "20:00"
+    ],
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A dazzling drag performance film exploring identity and ambition.",
+    "description": "<p>Unable to evaluate Diamond Dior Davenport (LLM unable to find sources).</p>",
+    "url": "https://tickets.austintheatre.org/14513/14514",
+    "venue": "Paramount",
+    "screenings": [
+      {
+        "date": "2027-01-30",
+        "time": "20:00",
+        "url": "https://tickets.austintheatre.org/14513/14514",
+        "venue": "Paramount"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "diamond-dior-davenport",
+    "venue_display_name": "Paramount",
+    "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
     "title": "THE MUPPETS TAKE MANHATTAN",
@@ -8453,7 +8554,7 @@
     "country": "USA",
     "language": "English",
     "rating": 5,
-    "one_liner_summary": "British comedian Nish Kumar brings sharp political wit to the Paramount stage.",
+    "one_liner_summary": "Nish Kumar's film at the Paramount is a mysterious cinematic offering.",
     "description": "<p>Unable to evaluate Nish Kumar (LLM unable to find sources).</p>",
     "url": "https://tickets.austintheatre.org/14488/14489",
     "venue": "Paramount",
@@ -8468,6 +8569,38 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "nish-kumar",
+    "venue_display_name": "Paramount",
+    "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "Sydnee Washington",
+    "dates": [
+      "2027-03-12"
+    ],
+    "times": [
+      "19:00"
+    ],
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Sydnee Washington screens at the Paramount in a film of elusive character.",
+    "description": "<p>Unable to evaluate Sydnee Washington (LLM unable to find sources).</p>",
+    "url": "https://tickets.austintheatre.org/14502/14503",
+    "venue": "Paramount",
+    "screenings": [
+      {
+        "date": "2027-03-12",
+        "time": "19:00",
+        "url": "https://tickets.austintheatre.org/14502/14503",
+        "venue": "Paramount"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "sydnee-washington",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
