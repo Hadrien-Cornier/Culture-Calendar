@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Per-Event ICS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:All screenings of THE MAN WHO FELL TO EARTH
+X-WR-CALNAME:Culture Calendar — THE MAN WHO FELL TO EARTH
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[5/10] THE MAN WHO FELL TO EARTH
+DTSTART;TZID=America/Chicago:20270123T194500
+DTEND;TZID=America/Chicago:20270123T214500
+DTSTAMP:20261212T055932Z
+UID:the-man-who-fell-to-earth-2027-01-23-1945@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nBowie's alien crash-lands into a surreal\, mel
+ ancholic American odyssey.\n\nDetails: https://www.austinfilm.org/screenin
+ g/the-man-who-fell-to-earth/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/the-man-who-fell-to-earth/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] THE MAN WHO FELL TO EARTH
+DTSTART;TZID=America/Chicago:20270124T174500
+DTEND;TZID=America/Chicago:20270124T194500
+DTSTAMP:20261212T055932Z
+UID:the-man-who-fell-to-earth-2027-01-24-1745@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nBowie's alien crash-lands into a surreal\, mel
+ ancholic American odyssey.\n\nDetails: https://www.austinfilm.org/screenin
+ g/the-man-who-fell-to-earth/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/the-man-who-fell-to-earth/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] THE MAN WHO FELL TO EARTH
+DTSTART;TZID=America/Chicago:20270127T194500
+DTEND;TZID=America/Chicago:20270127T214500
+DTSTAMP:20261212T055932Z
+UID:the-man-who-fell-to-earth-2027-01-27-1945@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nBowie's alien crash-lands into a surreal\, mel
+ ancholic American odyssey.\n\nDetails: https://www.austinfilm.org/screenin
+ g/the-man-who-fell-to-earth/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/the-man-who-fell-to-earth/
+END:VEVENT
+END:VCALENDAR

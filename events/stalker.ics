@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Per-Event ICS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:All screenings of STALKER
+X-WR-CALNAME:Culture Calendar — STALKER
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[5/10] STALKER
+DTSTART;TZID=America/Chicago:20270102T133000
+DTEND;TZID=America/Chicago:20270102T153000
+DTSTAMP:20261212T055932Z
+UID:stalker-2027-01-02-1330@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nTarkovsky's sci-fi masterpiece probes desire\,
+  faith\, and the forbidden Zone.\n\nDetails: https://www.austinfilm.org/sc
+ reening/stalker/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/stalker/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] STALKER
+DTSTART;TZID=America/Chicago:20270106T183000
+DTEND;TZID=America/Chicago:20270106T203000
+DTSTAMP:20261212T055932Z
+UID:stalker-2027-01-06-1830@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nTarkovsky's sci-fi masterpiece probes desire\,
+  faith\, and the forbidden Zone.\n\nDetails: https://www.austinfilm.org/sc
+ reening/stalker/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/stalker/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] STALKER
+DTSTART;TZID=America/Chicago:20270109T191500
+DTEND;TZID=America/Chicago:20270109T211500
+DTSTAMP:20261212T055932Z
+UID:stalker-2027-01-09-1915@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nTarkovsky's sci-fi masterpiece probes desire\,
+  faith\, and the forbidden Zone.\n\nDetails: https://www.austinfilm.org/sc
+ reening/stalker/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/stalker/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] STALKER
+DTSTART;TZID=America/Chicago:20270110T133000
+DTEND;TZID=America/Chicago:20270110T153000
+DTSTAMP:20261212T055932Z
+UID:stalker-2027-01-10-1330@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nTarkovsky's sci-fi masterpiece probes desire\,
+  faith\, and the forbidden Zone.\n\nDetails: https://www.austinfilm.org/sc
+ reening/stalker/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/stalker/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Per-Event ICS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:All screenings of END OF THE CENTURY: THE STORY OF THE RAMONE
+ S
+X-WR-CALNAME:Culture Calendar — END OF THE CENTURY: THE STORY OF THE RAM
+ ONES
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[5/10] END OF THE CENTURY: THE STORY OF THE RAMONES
+DTSTART;TZID=America/Chicago:20270118T190000
+DTEND;TZID=America/Chicago:20270118T210000
+DTSTAMP:20261212T055932Z
+UID:end-of-the-century-the-story-of-the-ramones-2027-01-18-1900@culturecal
+ endar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nPunk's founding four brothers\, captured in ra
+ w archival footage and bitter interviews.\n\nDetails: https://www.austinfi
+ lm.org/screening/end-of-the-century-the-story-of-the-ramones/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/end-of-the-century-the-story-of-t
+ he-ramones/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] END OF THE CENTURY: THE STORY OF THE RAMONES
+DTSTART;TZID=America/Chicago:20270123T171500
+DTEND;TZID=America/Chicago:20270123T191500
+DTSTAMP:20261212T055932Z
+UID:end-of-the-century-the-story-of-the-ramones-2027-01-23-1715@culturecal
+ endar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nPunk's founding four brothers\, captured in ra
+ w archival footage and bitter interviews.\n\nDetails: https://www.austinfi
+ lm.org/screening/end-of-the-century-the-story-of-the-ramones/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/end-of-the-century-the-story-of-t
+ he-ramones/
+END:VEVENT
+END:VCALENDAR

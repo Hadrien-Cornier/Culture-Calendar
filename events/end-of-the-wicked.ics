@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Per-Event ICS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:All screenings of END OF THE WICKED
+X-WR-CALNAME:Culture Calendar — END OF THE WICKED
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[5/10] END OF THE WICKED
+DTSTART;TZID=America/Chicago:20270108T203000
+DTEND;TZID=America/Chicago:20270108T223000
+DTSTAMP:20261212T055932Z
+UID:end-of-the-wicked-2027-01-08-2030@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA mysterious\, unclassifiable film screening a
+ t AFS with no available context.\n\nDetails: https://www.austinfilm.org/sc
+ reening/end-of-the-wicked/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/end-of-the-wicked/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] END OF THE WICKED
+DTSTART;TZID=America/Chicago:20270109T204500
+DTEND;TZID=America/Chicago:20270109T224500
+DTSTAMP:20261212T055932Z
+UID:end-of-the-wicked-2027-01-09-2045@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA mysterious\, unclassifiable film screening a
+ t AFS with no available context.\n\nDetails: https://www.austinfilm.org/sc
+ reening/end-of-the-wicked/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/end-of-the-wicked/
+END:VEVENT
+END:VCALENDAR

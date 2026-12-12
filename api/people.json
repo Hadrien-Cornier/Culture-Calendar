@@ -1,0 +1,767 @@
+{
+  "generated_at": "2026-12-12T05:59:31Z",
+  "site_url": "https://hadrien-cornier.github.io/Culture-Calendar/",
+  "count": 95,
+  "data": [
+    {
+      "slug": "alfred-hitchcock",
+      "name": "Alfred Hitchcock",
+      "role": "director",
+      "event_count": 3,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/alfred-hitchcock.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/alfred-hitchcock.ics"
+    },
+    {
+      "slug": "claudio-monteverdi",
+      "name": "Claudio Monteverdi",
+      "role": "composer",
+      "event_count": 3,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/claudio-monteverdi.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/claudio-monteverdi.ics"
+    },
+    {
+      "slug": "giuseppe-verdi",
+      "name": "Giuseppe Verdi",
+      "role": "composer",
+      "event_count": 3,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/giuseppe-verdi.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/giuseppe-verdi.ics"
+    },
+    {
+      "slug": "gordon-parks",
+      "name": "Gordon Parks",
+      "role": "director",
+      "event_count": 3,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/gordon-parks.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/gordon-parks.ics"
+    },
+    {
+      "slug": "johann-sebastian-bach",
+      "name": "Johann Sebastian Bach",
+      "role": "composer",
+      "event_count": 3,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/johann-sebastian-bach.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/johann-sebastian-bach.ics"
+    },
+    {
+      "slug": "jules-massenet",
+      "name": "Jules Massenet",
+      "role": "composer",
+      "event_count": 3,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/jules-massenet.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/jules-massenet.ics"
+    },
+    {
+      "slug": "barbara-strozzi",
+      "name": "Barbara Strozzi",
+      "role": "composer",
+      "event_count": 2,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/barbara-strozzi.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/barbara-strozzi.ics"
+    },
+    {
+      "slug": "camille-saint-saens",
+      "name": "Camille Saint-Saens",
+      "role": "composer",
+      "event_count": 2,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/camille-saint-saens.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/camille-saint-saens.ics"
+    },
+    {
+      "slug": "clara-law",
+      "name": "Clara Law",
+      "role": "director",
+      "event_count": 2,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/clara-law.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/clara-law.ics"
+    },
+    {
+      "slug": "gordon-parks-jr",
+      "name": "Gordon Parks Jr.",
+      "role": "director",
+      "event_count": 2,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/gordon-parks-jr.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/gordon-parks-jr.ics"
+    },
+    {
+      "slug": "gregory-spears",
+      "name": "Gregory Spears",
+      "role": "composer",
+      "event_count": 2,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/gregory-spears.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/gregory-spears.ics"
+    },
+    {
+      "slug": "guillaume-de-machaut",
+      "name": "Guillaume de Machaut",
+      "role": "composer",
+      "event_count": 2,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/guillaume-de-machaut.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/guillaume-de-machaut.ics"
+    },
+    {
+      "slug": "heinrich-schutz",
+      "name": "Heinrich Schutz",
+      "role": "composer",
+      "event_count": 2,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/heinrich-schutz.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/heinrich-schutz.ics"
+    },
+    {
+      "slug": "hildegard-von-bingen",
+      "name": "Hildegard von Bingen",
+      "role": "composer",
+      "event_count": 2,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/hildegard-von-bingen.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/hildegard-von-bingen.ics"
+    },
+    {
+      "slug": "marc-antoine-charpentier",
+      "name": "Marc-Antoine Charpentier",
+      "role": "composer",
+      "event_count": 2,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/marc-antoine-charpentier.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/marc-antoine-charpentier.ics"
+    },
+    {
+      "slug": "robertson-davies",
+      "name": "Robertson Davies",
+      "role": "author",
+      "event_count": 2,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/robertson-davies.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/robertson-davies.ics"
+    },
+    {
+      "slug": "alain-tanner",
+      "name": "Alain Tanner",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/alain-tanner.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/alain-tanner.ics"
+    },
+    {
+      "slug": "alexander-payne",
+      "name": "Alexander Payne",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/alexander-payne.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/alexander-payne.ics"
+    },
+    {
+      "slug": "andrei-tarkovsky",
+      "name": "Andrei Tarkovsky",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/andrei-tarkovsky.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/andrei-tarkovsky.ics"
+    },
+    {
+      "slug": "andrey-zvyagintsev",
+      "name": "Andrey Zvyagintsev",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/andrey-zvyagintsev.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/andrey-zvyagintsev.ics"
+    },
+    {
+      "slug": "andrzej-zuawski",
+      "name": "Andrzej Żuławski",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/andrzej-zuawski.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/andrzej-zuawski.ics"
+    },
+    {
+      "slug": "antonio-vivaldi",
+      "name": "Antonio Vivaldi",
+      "role": "composer",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/antonio-vivaldi.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/antonio-vivaldi.ics"
+    },
+    {
+      "slug": "brad-bird",
+      "name": "Brad Bird",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/brad-bird.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/brad-bird.ics"
+    },
+    {
+      "slug": "brigitte-vasallo",
+      "name": "Brigitte Vasallo",
+      "role": "author",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/brigitte-vasallo.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/brigitte-vasallo.ics"
+    },
+    {
+      "slug": "bela-tarr",
+      "name": "Béla Tarr",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/bela-tarr.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/bela-tarr.ics"
+    },
+    {
+      "slug": "claire-devers",
+      "name": "Claire Devers",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/claire-devers.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/claire-devers.ics"
+    },
+    {
+      "slug": "david-lynch",
+      "name": "David Lynch",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/david-lynch.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/david-lynch.ics"
+    },
+    {
+      "slug": "don-hartman",
+      "name": "Don Hartman",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/don-hartman.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/don-hartman.ics"
+    },
+    {
+      "slug": "dr-christian-chika-onu",
+      "name": "Dr. Christian Chika Onu",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/dr-christian-chika-onu.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/dr-christian-chika-onu.ics"
+    },
+    {
+      "slug": "eileen-chang",
+      "name": "Eileen Chang",
+      "role": "author",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/eileen-chang.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/eileen-chang.ics"
+    },
+    {
+      "slug": "eliot-weinberger",
+      "name": "Eliot Weinberger",
+      "role": "author",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/eliot-weinberger.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/eliot-weinberger.ics"
+    },
+    {
+      "slug": "eric-de-kuyper",
+      "name": "Eric de Kuyper",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/eric-de-kuyper.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/eric-de-kuyper.ics"
+    },
+    {
+      "slug": "esther-yi",
+      "name": "Esther Yi",
+      "role": "author",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/esther-yi.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/esther-yi.ics"
+    },
+    {
+      "slug": "eugene-lim",
+      "name": "Eugene Lim",
+      "role": "author",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/eugene-lim.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/eugene-lim.ics"
+    },
+    {
+      "slug": "euzhan-palcy",
+      "name": "Euzhan Palcy",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/euzhan-palcy.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/euzhan-palcy.ics"
+    },
+    {
+      "slug": "frank-oz",
+      "name": "Frank Oz",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/frank-oz.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/frank-oz.ics"
+    },
+    {
+      "slug": "frederic-chopin",
+      "name": "Frederic Chopin",
+      "role": "composer",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/frederic-chopin.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/frederic-chopin.ics"
+    },
+    {
+      "slug": "george-frideric-handel",
+      "name": "George Frideric Handel",
+      "role": "composer",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/george-frideric-handel.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/george-frideric-handel.ics"
+    },
+    {
+      "slug": "giuseppe-tornatore",
+      "name": "Giuseppe Tornatore",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/giuseppe-tornatore.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/giuseppe-tornatore.ics"
+    },
+    {
+      "slug": "gregg-araki",
+      "name": "Gregg Araki",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/gregg-araki.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/gregg-araki.ics"
+    },
+    {
+      "slug": "guy-maddin",
+      "name": "Guy Maddin",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/guy-maddin.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/guy-maddin.ics"
+    },
+    {
+      "slug": "halldor-laxness",
+      "name": "Halldór Laxness",
+      "role": "author",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/halldor-laxness.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/halldor-laxness.ics"
+    },
+    {
+      "slug": "haruki-kadokawa",
+      "name": "Haruki Kadokawa",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/haruki-kadokawa.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/haruki-kadokawa.ics"
+    },
+    {
+      "slug": "hisayasu-sato",
+      "name": "Hisayasu Satô",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/hisayasu-sato.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/hisayasu-sato.ics"
+    },
+    {
+      "slug": "howard-hawks",
+      "name": "Howard Hawks",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/howard-hawks.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/howard-hawks.ics"
+    },
+    {
+      "slug": "hector-lopez-carmona-rafael-angel-gil-and-ulises-perez-aguirre",
+      "name": "Héctor López Carmona, Rafael Ángel Gil, and Ulises Pérez Aguirre",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/hector-lopez-carmona-rafael-angel-gil-and-ulises-perez-aguirre.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/hector-lopez-carmona-rafael-angel-gil-and-ulises-perez-aguirre.ics"
+    },
+    {
+      "slug": "igor-stravinsky",
+      "name": "Igor Stravinsky",
+      "role": "composer",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/igor-stravinsky.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/igor-stravinsky.ics"
+    },
+    {
+      "slug": "itamar-vieira-junior",
+      "name": "Itamar Vieira Junior",
+      "role": "author",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/itamar-vieira-junior.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/itamar-vieira-junior.ics"
+    },
+    {
+      "slug": "james-gray",
+      "name": "James Gray",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/james-gray.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/james-gray.ics"
+    },
+    {
+      "slug": "javier-calvo-and-javier-ambrossi",
+      "name": "Javier Calvo and Javier Ambrossi",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/javier-calvo-and-javier-ambrossi.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/javier-calvo-and-javier-ambrossi.ics"
+    },
+    {
+      "slug": "jim-fields-and-michael-gramaglia",
+      "name": "Jim Fields and Michael Gramaglia",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/jim-fields-and-michael-gramaglia.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/jim-fields-and-michael-gramaglia.ics"
+    },
+    {
+      "slug": "john-cassavetes",
+      "name": "John Cassavetes",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/john-cassavetes.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/john-cassavetes.ics"
+    },
+    {
+      "slug": "john-wilson",
+      "name": "John Wilson",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/john-wilson.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/john-wilson.ics"
+    },
+    {
+      "slug": "ken-russell",
+      "name": "Ken Russell",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/ken-russell.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/ken-russell.ics"
+    },
+    {
+      "slug": "lasse-hallstrom",
+      "name": "Lasse Hallström",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/lasse-hallstrom.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/lasse-hallstrom.ics"
+    },
+    {
+      "slug": "marlon-riggs",
+      "name": "Marlon Riggs",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/marlon-riggs.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/marlon-riggs.ics"
+    },
+    {
+      "slug": "martin-scorsese",
+      "name": "Martin Scorsese",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/martin-scorsese.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/martin-scorsese.ics"
+    },
+    {
+      "slug": "maurice-ravel",
+      "name": "Maurice Ravel",
+      "role": "composer",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/maurice-ravel.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/maurice-ravel.ics"
+    },
+    {
+      "slug": "mervyn-leroy",
+      "name": "Mervyn LeRoy",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/mervyn-leroy.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/mervyn-leroy.ics"
+    },
+    {
+      "slug": "michael-marczak",
+      "name": "Michael Marczak",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/michael-marczak.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/michael-marczak.ics"
+    },
+    {
+      "slug": "mira-nair",
+      "name": "Mira Nair",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/mira-nair.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/mira-nair.ics"
+    },
+    {
+      "slug": "monika-treut",
+      "name": "Monika Treut",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/monika-treut.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/monika-treut.ics"
+    },
+    {
+      "slug": "nicolas-roeg",
+      "name": "Nicolas Roeg",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/nicolas-roeg.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/nicolas-roeg.ics"
+    },
+    {
+      "slug": "park-syeyoung",
+      "name": "Park Syeyoung",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/park-syeyoung.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/park-syeyoung.ics"
+    },
+    {
+      "slug": "patrick-radden-keefe",
+      "name": "Patrick Radden Keefe",
+      "role": "author",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/patrick-radden-keefe.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/patrick-radden-keefe.ics"
+    },
+    {
+      "slug": "paul-thomas-anderson",
+      "name": "Paul Thomas Anderson",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/paul-thomas-anderson.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/paul-thomas-anderson.ics"
+    },
+    {
+      "slug": "pawe-pawlikowski",
+      "name": "Paweł Pawlikowski",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/pawe-pawlikowski.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/pawe-pawlikowski.ics"
+    },
+    {
+      "slug": "pedro-almodovar",
+      "name": "Pedro Almodóvar",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/pedro-almodovar.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/pedro-almodovar.ics"
+    },
+    {
+      "slug": "philip-kaufman",
+      "name": "Philip Kaufman",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/philip-kaufman.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/philip-kaufman.ics"
+    },
+    {
+      "slug": "pradip-krishen",
+      "name": "Pradip Krishen",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/pradip-krishen.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/pradip-krishen.ics"
+    },
+    {
+      "slug": "rainer-werner-fassbinder",
+      "name": "Rainer Werner Fassbinder",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/rainer-werner-fassbinder.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/rainer-werner-fassbinder.ics"
+    },
+    {
+      "slug": "richard-quine",
+      "name": "Richard Quine",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/richard-quine.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/richard-quine.ics"
+    },
+    {
+      "slug": "robert-downey-sr",
+      "name": "Robert Downey, Sr.",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/robert-downey-sr.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/robert-downey-sr.ics"
+    },
+    {
+      "slug": "ryusuke-hamaguchi",
+      "name": "Ryusuke Hamaguchi",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/ryusuke-hamaguchi.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/ryusuke-hamaguchi.ics"
+    },
+    {
+      "slug": "sergei-prokofiev",
+      "name": "Sergei Prokofiev",
+      "role": "composer",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/sergei-prokofiev.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/sergei-prokofiev.ics"
+    },
+    {
+      "slug": "stanley-donen",
+      "name": "Stanley Donen",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/stanley-donen.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/stanley-donen.ics"
+    },
+    {
+      "slug": "stephen-frears",
+      "name": "Stephen Frears",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/stephen-frears.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/stephen-frears.ics"
+    },
+    {
+      "slug": "sydney-pollack",
+      "name": "Sydney Pollack",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/sydney-pollack.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/sydney-pollack.ics"
+    },
+    {
+      "slug": "teco-benson",
+      "name": "Teco Benson",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/teco-benson.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/teco-benson.ics"
+    },
+    {
+      "slug": "terry-gilliam",
+      "name": "Terry Gilliam",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/terry-gilliam.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/terry-gilliam.ics"
+    },
+    {
+      "slug": "tobe-hooper",
+      "name": "Tobe Hooper",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/tobe-hooper.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/tobe-hooper.ics"
+    },
+    {
+      "slug": "tsui-hark",
+      "name": "Tsui Hark",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/tsui-hark.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/tsui-hark.ics"
+    },
+    {
+      "slug": "various",
+      "name": "Various",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/various.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/various.ics"
+    },
+    {
+      "slug": "vasily-grossman-no-end-page-just-come-if-you-want-we-re-discussing-up-to-the-end-next-month",
+      "name": "Vasily Grossman (no end page just come if you want, we're discussing up to the end next month)",
+      "role": "author",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/vasily-grossman-no-end-page-just-come-if-you-want-we-re-discussing-up-to-the-end-next-month.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/vasily-grossman-no-end-page-just-come-if-you-want-we-re-discussing-up-to-the-end-next-month.ics"
+    },
+    {
+      "slug": "vincent-minnelli",
+      "name": "Vincent Minnelli",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/vincent-minnelli.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/vincent-minnelli.ics"
+    },
+    {
+      "slug": "w-s-van-dyke",
+      "name": "W.S. Van Dyke",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/w-s-van-dyke.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/w-s-van-dyke.ics"
+    },
+    {
+      "slug": "wes-anderson",
+      "name": "Wes Anderson",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/wes-anderson.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/wes-anderson.ics"
+    },
+    {
+      "slug": "william-friedkin",
+      "name": "William Friedkin",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/william-friedkin.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/william-friedkin.ics"
+    },
+    {
+      "slug": "william-greaves-and-david-greaves",
+      "name": "William Greaves and David Greaves",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/william-greaves-and-david-greaves.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/william-greaves-and-david-greaves.ics"
+    },
+    {
+      "slug": "wim-wenders",
+      "name": "Wim Wenders",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/wim-wenders.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/wim-wenders.ics"
+    },
+    {
+      "slug": "wolfgang-amadeus-mozart",
+      "name": "Wolfgang Amadeus Mozart",
+      "role": "composer",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/wolfgang-amadeus-mozart.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/wolfgang-amadeus-mozart.ics"
+    },
+    {
+      "slug": "wong-kar-wai",
+      "name": "Wong Kar-wai",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/wong-kar-wai.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/wong-kar-wai.ics"
+    },
+    {
+      "slug": "yasmin-zaher",
+      "name": "Yasmin Zaher",
+      "role": "author",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/yasmin-zaher.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/yasmin-zaher.ics"
+    },
+    {
+      "slug": "yukiko-motoya",
+      "name": "Yukiko Motoya",
+      "role": "author",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/yukiko-motoya.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/yukiko-motoya.ics"
+    },
+    {
+      "slug": "zeb-ejiro",
+      "name": "Zeb Ejiro",
+      "role": "director",
+      "event_count": 1,
+      "page_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/zeb-ejiro.html",
+      "ics_url": "https://hadrien-cornier.github.io/Culture-Calendar/people/zeb-ejiro.ics"
+    }
+  ]
+}

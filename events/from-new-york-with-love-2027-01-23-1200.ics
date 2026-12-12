@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Per-Event ICS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:All screenings of From New York with Love
+X-WR-CALNAME:Culture Calendar — From New York with Love
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[5/10] From New York with Love
+DTSTART;TZID=America/Chicago:20270123T120000
+DTEND;TZID=America/Chicago:20270123T140000
+DTSTAMP:20261212T055932Z
+UID:from-new-york-with-love---2027-01-23-1200-2027-01-23-1200@culturecalen
+ dar.local
+CATEGORIES:Visual Arts,Exhibition
+DESCRIPTION:Rating: 5/10\n\nNew York artists explore love and distance thr
+ ough prints at FlatbedPress.\n\nDetails: https://flatbedpress.com/exhibiti
+ ons/
+LOCATION:FlatbedPress
+URL:https://flatbedpress.com/exhibitions/
+END:VEVENT
+END:VCALENDAR

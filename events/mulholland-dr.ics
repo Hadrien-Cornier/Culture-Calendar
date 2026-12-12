@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Per-Event ICS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:All screenings of MULHOLLAND DR.
+X-WR-CALNAME:Culture Calendar — MULHOLLAND DR.
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[5/10] MULHOLLAND DR.
+DTSTART;TZID=America/Chicago:20270129T193000
+DTEND;TZID=America/Chicago:20270129T213000
+DTSTAMP:20261212T055932Z
+UID:mulholland-dr.-2027-01-29-1930@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nLynch's cryptic Hollywood dream where identity
+  and illusion blur.\n\nDetails: https://www.austinfilm.org/screening/mulho
+ lland-dr/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/mulholland-dr/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] MULHOLLAND DR.
+DTSTART;TZID=America/Chicago:20270130T173000
+DTEND;TZID=America/Chicago:20270130T193000
+DTSTAMP:20261212T055932Z
+UID:mulholland-dr.-2027-01-30-1730@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nLynch's cryptic Hollywood dream where identity
+  and illusion blur.\n\nDetails: https://www.austinfilm.org/screening/mulho
+ lland-dr/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/mulholland-dr/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] MULHOLLAND DR.
+DTSTART;TZID=America/Chicago:20270204T191500
+DTEND;TZID=America/Chicago:20270204T211500
+DTSTAMP:20261212T055932Z
+UID:mulholland-dr.-2027-02-04-1915@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nLynch's cryptic Hollywood dream where identity
+  and illusion blur.\n\nDetails: https://www.austinfilm.org/screening/mulho
+ lland-dr/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/mulholland-dr/
+END:VEVENT
+END:VCALENDAR

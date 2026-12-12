@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Per-Event ICS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:All screenings of HAPPY TOGETHER
+X-WR-CALNAME:Culture Calendar — HAPPY TOGETHER
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[5/10] HAPPY TOGETHER
+DTSTART;TZID=America/Chicago:20270214T130000
+DTEND;TZID=America/Chicago:20270214T150000
+DTSTAMP:20261212T055932Z
+UID:happy-together-2027-02-14-1300@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nWong Kar-wai’s lovers drift apart in a neon-
+ lit Buenos Aires.\n\nDetails: https://www.austinfilm.org/screening/happy-t
+ ogether/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/happy-together/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] HAPPY TOGETHER
+DTSTART;TZID=America/Chicago:20270215T190000
+DTEND;TZID=America/Chicago:20270215T210000
+DTSTAMP:20261212T055932Z
+UID:happy-together-2027-02-15-1900@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nWong Kar-wai’s lovers drift apart in a neon-
+ lit Buenos Aires.\n\nDetails: https://www.austinfilm.org/screening/happy-t
+ ogether/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/happy-together/
+END:VEVENT
+END:VCALENDAR

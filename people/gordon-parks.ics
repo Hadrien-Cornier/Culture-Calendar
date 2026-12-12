@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Austin Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming Austin events featuring Gordon Parks (director)
+X-WR-CALNAME:Culture Calendar — Gordon Parks
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[5/10] THE LEARNING TREE
+DTSTART;TZID=America/Chicago:20270126T193000
+DTEND;TZID=America/Chicago:20270126T213000
+DTSTAMP:20261212T055932Z
+UID:gordon-parks-the-learning-tree-2027-01-26-1930@culturecalendar.local
+CATEGORIES:Film
+DESCRIPTION:Rating: 5/10\n\nGordon Parks' Kansas boyhood: racial awakening
+  under a spreading tree.\n\nDetails: https://www.austinfilm.org/screening/
+ the-learning-tree/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/the-learning-tree/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] THE LEARNING TREE
+DTSTART;TZID=America/Chicago:20270131T144500
+DTEND;TZID=America/Chicago:20270131T164500
+DTSTAMP:20261212T055932Z
+UID:gordon-parks-the-learning-tree-2027-01-31-1445@culturecalendar.local
+CATEGORIES:Film
+DESCRIPTION:Rating: 5/10\n\nGordon Parks' Kansas boyhood: racial awakening
+  under a spreading tree.\n\nDetails: https://www.austinfilm.org/screening/
+ the-learning-tree/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/the-learning-tree/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] SHAFT
+DTSTART;TZID=America/Chicago:20270202T193000
+DTEND;TZID=America/Chicago:20270202T213000
+DTSTAMP:20261212T055932Z
+UID:gordon-parks-shaft-2027-02-02-1930@culturecalendar.local
+CATEGORIES:Film
+DESCRIPTION:Rating: 5/10\n\nBlaxploitation icon John Shaft returns in a sl
+ eek\, gritty 1970s crime thriller.\n\nDetails: https://www.austinfilm.org/
+ screening/shaft/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/shaft/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] SHAFT
+DTSTART;TZID=America/Chicago:20270206T133000
+DTEND;TZID=America/Chicago:20270206T153000
+DTSTAMP:20261212T055932Z
+UID:gordon-parks-shaft-2027-02-06-1330@culturecalendar.local
+CATEGORIES:Film
+DESCRIPTION:Rating: 5/10\n\nBlaxploitation icon John Shaft returns in a sl
+ eek\, gritty 1970s crime thriller.\n\nDetails: https://www.austinfilm.org/
+ screening/shaft/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/shaft/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] LEADBELLY
+DTSTART;TZID=America/Chicago:20270209T193000
+DTEND;TZID=America/Chicago:20270209T213000
+DTSTAMP:20261212T055932Z
+UID:gordon-parks-leadbelly-2027-02-09-1930@culturecalendar.local
+CATEGORIES:Film
+DESCRIPTION:Rating: 5/10\n\nThe life and music of folk-blues legend Lead B
+ elly on screen.\n\nDetails: https://www.austinfilm.org/screening/leadbelly
+ /
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/leadbelly/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] LEADBELLY
+DTSTART;TZID=America/Chicago:20270213T130000
+DTEND;TZID=America/Chicago:20270213T150000
+DTSTAMP:20261212T055932Z
+UID:gordon-parks-leadbelly-2027-02-13-1300@culturecalendar.local
+CATEGORIES:Film
+DESCRIPTION:Rating: 5/10\n\nThe life and music of folk-blues legend Lead B
+ elly on screen.\n\nDetails: https://www.austinfilm.org/screening/leadbelly
+ /
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/leadbelly/
+END:VEVENT
+END:VCALENDAR
