@@ -908,70 +908,6 @@
     "venue_address": "4800 Alexander Ave, Austin, TX 78756"
   },
   {
-    "title": "Selections from the Collection: Juan Sandoval Jr.",
-    "dates": [
-      "2026-09-11"
-    ],
-    "times": [
-      "10:00"
-    ],
-    "end_date": "2027-01-03",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "MexicArte",
-    "rating": 5,
-    "one_liner_summary": "Juan Sandoval Jr.'s vibrant, surreal Chicano pop culture at MexicArte.",
-    "description": "<p>Unable to evaluate exhibition Selections from the Collection: Juan Sandoval Jr. (LLM unable to find sources).</p>",
-    "url": "https://mexic-artemuseum.org/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-09-11",
-        "time": "10:00",
-        "url": "https://mexic-artemuseum.org/exhibitions/",
-        "venue": "MexicArte"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "selections-from-the-collection-juan-sandoval-jr.---2026-09-11-1000",
-    "venue_display_name": "Mexic-Arte Museum",
-    "venue_address": "419 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "D\u00eda de los Muertos: Coleccionando Memorias",
-    "dates": [
-      "2026-09-11"
-    ],
-    "times": [
-      "10:00"
-    ],
-    "end_date": "2027-01-03",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "MexicArte",
-    "rating": 5,
-    "one_liner_summary": "D\u00eda de los Muertos art and altars collect vivid memories at MexicArte.",
-    "description": "<p>Unable to evaluate exhibition D\u00eda de los Muertos: Coleccionando Memorias (LLM unable to find sources).</p>",
-    "url": "https://mexic-artemuseum.org/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-09-11",
-        "time": "10:00",
-        "url": "https://mexic-artemuseum.org/exhibitions/",
-        "venue": "MexicArte"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "d\u00eda-de-los-muertos-coleccionando-memorias---2026-09-11-1000",
-    "venue_display_name": "Mexic-Arte Museum",
-    "venue_address": "419 Congress Ave, Austin, TX 78701"
-  },
-  {
     "title": "Bach & Beer",
     "dates": [
       "2026-09-11"
@@ -1656,38 +1592,6 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "Sweetheart Grip",
-    "dates": [
-      "2026-11-14"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2026-12-19",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "MassGallery",
-    "rating": 5,
-    "one_liner_summary": "A gallery show exploring tension between intimacy and control through visual art.",
-    "description": "<p>Unable to evaluate exhibition Sweetheart Grip (LLM unable to find sources).</p>",
-    "url": "https://massgallery.org/",
-    "screenings": [
-      {
-        "date": "2026-11-14",
-        "time": "12:00",
-        "url": "https://massgallery.org/",
-        "venue": "MassGallery"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "sweetheart-grip---2026-11-14-1200",
-    "venue_display_name": "MASS Gallery",
-    "venue_address": "507 Calles St, Suite 108, Austin, TX 78702"
-  },
-  {
     "title": "Vox Luminis | Vespers of 1910",
     "dates": [
       "2026-11-14"
@@ -1758,38 +1662,6 @@
     "id": "tha\u00efs---2026-11-14-1930",
     "venue_display_name": "Austin Opera",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "Connecting Stories: Texas in 1776",
-    "dates": [
-      "2026-11-15"
-    ],
-    "times": [
-      "10:00"
-    ],
-    "end_date": "2027-02-14",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "MexicArte",
-    "rating": 5,
-    "one_liner_summary": "MexicArte connects Texas's Spanish colonial past to the American Revolution.",
-    "description": "<p>Unable to evaluate exhibition Connecting Stories: Texas in 1776 (LLM unable to find sources).</p>",
-    "url": "https://mexic-artemuseum.org/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-11-15",
-        "time": "10:00",
-        "url": "https://mexic-artemuseum.org/exhibitions/",
-        "venue": "MexicArte"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "connecting-stories-texas-in-1776---2026-11-15-1000",
-    "venue_display_name": "Mexic-Arte Museum",
-    "venue_address": "419 Congress Ave, Austin, TX 78701"
   },
   {
     "title": "Tha\u00efs",
@@ -1988,39 +1860,68 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "Last Light",
+    "title": "Time Will Tell",
     "dates": [
       "2026-12-04"
     ],
     "times": [
       "12:00"
     ],
-    "end_date": "2027-01-02",
-    "artist": "",
-    "artists": [
-      "Erin Curtis",
-      "Matt Rebholz"
-    ],
+    "end_date": "2027-01-16",
+    "artist": "Alicia Eggert",
+    "artists": "",
     "medium": "",
     "series": "",
-    "venue": "ICOSA",
+    "venue": "IvesterContemporary",
     "rating": 5,
-    "one_liner_summary": "ICOSA's farewell to the day's final light.",
-    "description": "<p>Unable to evaluate exhibition Last Light (LLM unable to find sources).</p>",
-    "url": "https://icosacollective.com/exhibitions/",
+    "one_liner_summary": "Time's passage and promise in visual art at IvesterContemporary.",
+    "description": "<p>Unable to evaluate exhibition Time Will Tell (LLM unable to find sources).</p>",
+    "url": "https://ivestercontemporary.com/exhibitions/",
     "screenings": [
       {
         "date": "2026-12-04",
         "time": "12:00",
-        "url": "https://icosacollective.com/exhibitions/",
-        "venue": "ICOSA"
+        "url": "https://ivestercontemporary.com/exhibitions/",
+        "venue": "IvesterContemporary"
       }
     ],
     "review_confidence": "unknown",
     "type": "visual_arts",
-    "id": "last-light---2026-12-04-1200",
-    "venue_display_name": "ICOSA Collective",
-    "venue_address": "916 Springdale Rd, Building 2 #102, Austin, TX 78702"
+    "id": "time-will-tell---2026-12-04-1200",
+    "venue_display_name": "Ivester Contemporary",
+    "venue_address": "916 Springdale Rd, Building 2 Suite 107, Austin, TX 78702"
+  },
+  {
+    "title": "What is Found Underneath",
+    "dates": [
+      "2026-12-04"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2027-01-16",
+    "artist": "Antonio Lechuga",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "IvesterContemporary",
+    "rating": 5,
+    "one_liner_summary": "An exhibition exploring hidden layers beneath the surface of everyday objects.",
+    "description": "<p>Unable to evaluate exhibition What is Found Underneath (LLM unable to find sources).</p>",
+    "url": "https://ivestercontemporary.com/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-12-04",
+        "time": "12:00",
+        "url": "https://ivestercontemporary.com/exhibitions/",
+        "venue": "IvesterContemporary"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "what-is-found-underneath---2026-12-04-1200",
+    "venue_display_name": "Ivester Contemporary",
+    "venue_address": "916 Springdale Rd, Building 2 Suite 107, Austin, TX 78702"
   },
   {
     "title": "HUNDREDS OF BEAVERS",
@@ -2328,6 +2229,38 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
+    "title": "Clay Open Call Show",
+    "dates": [
+      "2026-12-12"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2027-01-17",
+    "artist": "",
+    "artists": null,
+    "medium": "",
+    "series": "",
+    "venue": "McLennonPen",
+    "rating": 5,
+    "one_liner_summary": "An open call exhibition of clay works, raw and unpolished.",
+    "description": "<p>Unable to evaluate exhibition Clay Open Call Show (LLM unable to find sources).</p>",
+    "url": "https://mclennonpenco.com/exhibitions",
+    "screenings": [
+      {
+        "date": "2026-12-12",
+        "time": "12:00",
+        "url": "https://mclennonpenco.com/exhibitions",
+        "venue": "McLennonPen"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "clay-open-call-show---2026-12-12-1200",
+    "venue_display_name": "McLennon Pen Co. Gallery",
+    "venue_address": "1114 W 5th St, Suite 202, Austin, TX 78703"
+  },
+  {
     "title": "Proof of a Year: Flatbed Publications 2026",
     "dates": [
       "2026-12-12"
@@ -2448,38 +2381,6 @@
     "id": "the-nutcracker---2026-12-12-1930",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "ROY FROM SPACE",
-    "dates": [
-      "2026-12-12"
-    ],
-    "times": [
-      "20:30"
-    ],
-    "director": "H\u00e9ctor L\u00f3pez Carmona, Rafael \u00c1ngel Gil, and Ulises P\u00e9rez Aguirre",
-    "runtime_minutes": 64,
-    "release_year": 1983,
-    "country": "M\u00e9xico",
-    "language": "Spanish",
-    "rating": 6,
-    "one_liner_summary": "A scrappy Mexican animated space opera from 1979, charmingly rough.",
-    "description": "<p>\u2605 Rating: <strong>6/10</strong></p><p>\ud83c\udfad Artistic Merit. <em>Roy From Space</em> is a technically modest but formally determined animated feature. Its production history, made between 1979 and 1982, and its status as one of Mexico\u2019s earliest feature length animated films give the work genuine industrial importance. The narrative follows Roy, Dr. Faz, and psychologist Elena to Mars, where they are captured by robots, escape with help from a princess, and join Prince Leo against the emperor Alome. That serial structure supplies momentum, but the film\u2019s limited animation and homemade production methods constrain movement, staging, and dramatic timing. Its strongest achievement is persistence, not polish.</p><p>\u2728 Originality. The film\u2019s central mixture of Mexican animation and space opera remains unusual, especially for 1983. Its plot openly draws on familiar pulp ingredients, the alien tyrant, royal resistance, robot guards, heroic astronaut, so invention lies less in story than in the decision to build an entire feature from those materials outside the dominant American studio system. The result is energetic but derivative, with episodic reversals replacing a more distinctive visual or narrative language.</p><p>\ud83d\udcda Cultural Significance. <em>Roy From Space</em> matters as an artifact of Mexican animation history. It was only the third animated feature produced in Mexico and received a brief theatrical release in Mexico City before disappearing from circulation. Its recovery from a preserved 35 millimeter negative has restored evidence of a nearly forgotten national production tradition. That significance exceeds the film\u2019s immediate artistic power, but it should not be dismissed as mere archival curiosity. The project demonstrates that Mexican filmmakers attempted feature animation despite weak infrastructure and limited commercial support.</p><p>\ud83d\udca1 Intellectual Depth. The film offers little sustained psychological or political complexity. Its conflict remains a clear contest between imperial conquest and collective resistance, while the characters function mainly as adventure roles. Elena\u2019s presence as a psychologist suggests an opening toward questions of reason, fear, and human conduct in an alien environment, but the available plot structure does not develop those possibilities. The film\u2019s deeper subject is practical and historical, the struggle to imagine a national science fiction cinema with scarce resources. That ambition gives it character, but not enough thematic density to place it above the competent range.</p>",
-    "url": "https://www.austinfilm.org/screening/roy-from-space/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-12",
-        "time": "20:30",
-        "url": "https://www.austinfilm.org/screening/roy-from-space/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "roy-from-space",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "PAPER TIGER",
@@ -3479,7 +3380,7 @@
     "artist": "",
     "artists": "",
     "medium": "",
-    "series": "",
+    "series": null,
     "venue": "MassGallery",
     "rating": 5,
     "one_liner_summary": "Female bodybuilders flex against gendered expectations in vintage muscle photography.",
@@ -4665,6 +4566,38 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 3",
+    "dates": [
+      "2026-12-29"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2026-12-29",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-3---2026-12-29-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "CAMERON WINTER AT CARNEGIE HALL",
     "dates": [
       "2026-12-30",
@@ -5046,6 +4979,38 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 4",
+    "dates": [
+      "2027-01-05"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-05",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-4---2027-01-05-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "NOTORIOUS",
     "dates": [
       "2027-01-07",
@@ -5298,6 +5263,38 @@
     "id": "autumn-moon",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 5",
+    "dates": [
+      "2027-01-12"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-12",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-5---2027-01-12-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
   },
   {
     "title": "THE AMERICAN FRIEND",
@@ -5685,6 +5682,38 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 6",
+    "dates": [
+      "2027-01-19"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-19",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-6---2027-01-19-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "REBECCA",
     "dates": [
       "2027-01-20",
@@ -5743,7 +5772,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS reimagines Wim Wenders' road movie as contemporary dance.",
     "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -5772,7 +5801,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS reimagines Wim Wenders' road movie as contemporary dance.",
     "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -5833,7 +5862,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS reimagines Wim Wenders' road movie as contemporary dance.",
     "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6252,7 +6281,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS reimagines Wim Wenders' road movie as contemporary dance.",
     "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6270,6 +6299,38 @@
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 7",
+    "dates": [
+      "2027-01-26"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-26",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-7---2027-01-26-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "ISHIDA - Paris, TEXAS",
     "dates": [
       "2027-01-27"
@@ -6281,7 +6342,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS reimagines Wim Wenders' road movie as contemporary dance.",
     "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6310,7 +6371,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS blends intimate storytelling with precise, grounded movement.",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS reimagines Wim Wenders' road movie as contemporary dance.",
     "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6709,6 +6770,38 @@
     "id": "brubeck-brothers-quartet",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 8",
+    "dates": [
+      "2027-02-02"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-02-02",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-8---2027-02-02-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
   },
   {
     "title": "MINNIE AND MOSKOWITZ",
