@@ -908,6 +908,70 @@
     "venue_address": "4800 Alexander Ave, Austin, TX 78756"
   },
   {
+    "title": "Selections from the Collection: Juan Sandoval Jr.",
+    "dates": [
+      "2026-09-11"
+    ],
+    "times": [
+      "10:00"
+    ],
+    "end_date": "2027-01-03",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "MexicArte",
+    "rating": 5,
+    "one_liner_summary": "Juan Sandoval Jr.'s vivid prints explore Chicano identity and borderland life.",
+    "description": "<p>Unable to evaluate exhibition Selections from the Collection: Juan Sandoval Jr. (LLM unable to find sources).</p>",
+    "url": "https://mexic-artemuseum.org/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-09-11",
+        "time": "10:00",
+        "url": "https://mexic-artemuseum.org/exhibitions/",
+        "venue": "MexicArte"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "selections-from-the-collection-juan-sandoval-jr.---2026-09-11-1000",
+    "venue_display_name": "Mexic-Arte Museum",
+    "venue_address": "419 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "D\u00eda de los Muertos: Coleccionando Memorias",
+    "dates": [
+      "2026-09-11"
+    ],
+    "times": [
+      "10:00"
+    ],
+    "end_date": "2027-01-03",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "MexicArte",
+    "rating": 5,
+    "one_liner_summary": "Ofrendas and memory objects honor ancestors in this Mexican folk art exhibition.",
+    "description": "<p>Unable to evaluate exhibition D\u00eda de los Muertos: Coleccionando Memorias (LLM unable to find sources).</p>",
+    "url": "https://mexic-artemuseum.org/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-09-11",
+        "time": "10:00",
+        "url": "https://mexic-artemuseum.org/exhibitions/",
+        "venue": "MexicArte"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "d\u00eda-de-los-muertos-coleccionando-memorias---2026-09-11-1000",
+    "venue_display_name": "Mexic-Arte Museum",
+    "venue_address": "419 Congress Ave, Austin, TX 78701"
+  },
+  {
     "title": "Bach & Beer",
     "dates": [
       "2026-09-11"
@@ -1076,70 +1140,6 @@
     "id": "a-midsummer-nights-dream---2026-09-26-1930",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "Haas Brothers: Uncanny Valley",
-    "dates": [
-      "2026-09-27"
-    ],
-    "times": [
-      "10:00"
-    ],
-    "end_date": "2027-01-17",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "Blanton",
-    "rating": 5,
-    "one_liner_summary": "Playful sculptures blur animal, human, and machine in a surreal menagerie.",
-    "description": "<p>Unable to evaluate exhibition Haas Brothers: Uncanny Valley (LLM unable to find sources).</p>",
-    "url": "https://blantonmuseum.org/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-09-27",
-        "time": "10:00",
-        "url": "https://blantonmuseum.org/exhibitions/",
-        "venue": "Blanton"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "haas-brothers-uncanny-valley---2026-09-27-1000",
-    "venue_display_name": "Blanton Museum of Art",
-    "venue_address": "200 E Martin Luther King Jr Blvd, Austin, TX 78712"
-  },
-  {
-    "title": "The European Avant-Garde: From Impressionism to Cubism",
-    "dates": [
-      "2026-09-27"
-    ],
-    "times": [
-      "10:00"
-    ],
-    "end_date": "2029-08-05",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "Blanton",
-    "rating": 5,
-    "one_liner_summary": "A brisk march through modernism's birth, from Monet's light to Picasso's fractured planes.",
-    "description": "<p>Unable to evaluate exhibition The European Avant-Garde: From Impressionism to Cubism (LLM unable to find sources).</p>",
-    "url": "https://blantonmuseum.org/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-09-27",
-        "time": "10:00",
-        "url": "https://blantonmuseum.org/exhibitions/",
-        "venue": "Blanton"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "the-european-avant-garde-from-impressionism-to-cubism---2026-09-27-1000",
-    "venue_display_name": "Blanton Museum of Art",
-    "venue_address": "200 E Martin Luther King Jr Blvd, Austin, TX 78712"
   },
   {
     "title": "Eurotour: A Medieval Odyssey, c. 1100-1450",
@@ -1332,38 +1332,6 @@
     "id": "ofrenda---2026-10-04-1400",
     "venue_display_name": "Austin Opera",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "Shadows on Stone: Portraits of Colonial Mexican Architecture",
-    "dates": [
-      "2026-10-10"
-    ],
-    "times": [
-      "10:00"
-    ],
-    "end_date": "2027-01-31",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "Blanton",
-    "rating": 5,
-    "one_liner_summary": "Chiaroscuro portraits of colonial Mexico's carved stone architecture.",
-    "description": "<p>Unable to evaluate exhibition Shadows on Stone: Portraits of Colonial Mexican Architecture (LLM unable to find sources).</p>",
-    "url": "https://blantonmuseum.org/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-10-10",
-        "time": "10:00",
-        "url": "https://blantonmuseum.org/exhibitions/",
-        "venue": "Blanton"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "shadows-on-stone-portraits-of-colonial-mexican-architecture---2026-10-10-1000",
-    "venue_display_name": "Blanton Museum of Art",
-    "venue_address": "200 E Martin Luther King Jr Blvd, Austin, TX 78712"
   },
   {
     "title": "Pulcinella",
@@ -1664,6 +1632,38 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
+    "title": "Connecting Stories: Texas in 1776",
+    "dates": [
+      "2026-11-15"
+    ],
+    "times": [
+      "10:00"
+    ],
+    "end_date": "2027-02-14",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "MexicArte",
+    "rating": 5,
+    "one_liner_summary": "MexicArte maps Texas\u2019s overlooked 1776 through Indigenous and Spanish colonial artifacts.",
+    "description": "<p>Unable to evaluate exhibition Connecting Stories: Texas in 1776 (LLM unable to find sources).</p>",
+    "url": "https://mexic-artemuseum.org/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-11-15",
+        "time": "10:00",
+        "url": "https://mexic-artemuseum.org/exhibitions/",
+        "venue": "MexicArte"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "connecting-stories-texas-in-1776---2026-11-15-1000",
+    "venue_display_name": "Mexic-Arte Museum",
+    "venue_address": "419 Congress Ave, Austin, TX 78701"
+  },
+  {
     "title": "Tha\u00efs",
     "dates": [
       "2026-11-15"
@@ -1860,68 +1860,39 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "Time Will Tell",
+    "title": "Last Light",
     "dates": [
       "2026-12-04"
     ],
     "times": [
       "12:00"
     ],
-    "end_date": "2027-01-16",
-    "artist": "Alicia Eggert",
-    "artists": "",
+    "end_date": "2027-01-02",
+    "artist": "",
+    "artists": [
+      "Erin Curtis",
+      "Matt Rebholz"
+    ],
     "medium": "",
     "series": "",
-    "venue": "IvesterContemporary",
+    "venue": "ICOSA",
     "rating": 5,
-    "one_liner_summary": "Time's passage and promise in visual art at IvesterContemporary.",
-    "description": "<p>Unable to evaluate exhibition Time Will Tell (LLM unable to find sources).</p>",
-    "url": "https://ivestercontemporary.com/exhibitions/",
+    "one_liner_summary": "ICOSA's \"Last Light\" explores fading daylight through abstract paintings and sculptural forms.",
+    "description": "<p>Unable to evaluate exhibition Last Light (LLM unable to find sources).</p>",
+    "url": "https://icosacollective.com/exhibitions/",
     "screenings": [
       {
         "date": "2026-12-04",
         "time": "12:00",
-        "url": "https://ivestercontemporary.com/exhibitions/",
-        "venue": "IvesterContemporary"
+        "url": "https://icosacollective.com/exhibitions/",
+        "venue": "ICOSA"
       }
     ],
     "review_confidence": "unknown",
     "type": "visual_arts",
-    "id": "time-will-tell---2026-12-04-1200",
-    "venue_display_name": "Ivester Contemporary",
-    "venue_address": "916 Springdale Rd, Building 2 Suite 107, Austin, TX 78702"
-  },
-  {
-    "title": "What is Found Underneath",
-    "dates": [
-      "2026-12-04"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2027-01-16",
-    "artist": "Antonio Lechuga",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "IvesterContemporary",
-    "rating": 5,
-    "one_liner_summary": "An exhibition exploring hidden layers beneath the surface of everyday objects.",
-    "description": "<p>Unable to evaluate exhibition What is Found Underneath (LLM unable to find sources).</p>",
-    "url": "https://ivestercontemporary.com/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-12-04",
-        "time": "12:00",
-        "url": "https://ivestercontemporary.com/exhibitions/",
-        "venue": "IvesterContemporary"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "what-is-found-underneath---2026-12-04-1200",
-    "venue_display_name": "Ivester Contemporary",
-    "venue_address": "916 Springdale Rd, Building 2 Suite 107, Austin, TX 78702"
+    "id": "last-light---2026-12-04-1200",
+    "venue_display_name": "ICOSA Collective",
+    "venue_address": "916 Springdale Rd, Building 2 #102, Austin, TX 78702"
   },
   {
     "title": "HUNDREDS OF BEAVERS",
@@ -2238,12 +2209,12 @@
     ],
     "end_date": "2027-01-17",
     "artist": "",
-    "artists": null,
+    "artists": [],
     "medium": "",
     "series": "",
     "venue": "McLennonPen",
     "rating": 5,
-    "one_liner_summary": "An open call exhibition of clay works, raw and unpolished.",
+    "one_liner_summary": "Open call ceramics show at McLennonPen features diverse clay works.",
     "description": "<p>Unable to evaluate exhibition Clay Open Call Show (LLM unable to find sources).</p>",
     "url": "https://mclennonpenco.com/exhibitions",
     "screenings": [
@@ -2383,173 +2354,6 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "PAPER TIGER",
-    "dates": [
-      "2026-12-13",
-      "2026-12-15",
-      "2026-12-16"
-    ],
-    "times": [
-      "12:15",
-      "16:15"
-    ],
-    "director": "James Gray",
-    "runtime_minutes": 115,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
-    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/paper-tiger/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-13",
-        "time": "12:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-16",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "paper-tiger",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "MINOTAUR",
-    "dates": [
-      "2026-12-13",
-      "2026-12-14",
-      "2026-12-15"
-    ],
-    "times": [
-      "12:35",
-      "16:00",
-      "19:30"
-    ],
-    "director": "Andrey Zvyagintsev",
-    "runtime_minutes": 142,
-    "release_year": 2026,
-    "country": "France/Germany/Latvia",
-    "language": "Russian",
-    "rating": 5,
-    "one_liner_summary": "A labyrinthine Greek myth reimagined through experimental cinema at AFS.",
-    "description": "<p>Unable to evaluate MINOTAUR (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/minotaur/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-13",
-        "time": "12:35",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-14",
-        "time": "19:30",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-15",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "minotaur",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "CINEMA PARADISO",
-    "dates": [
-      "2026-12-13",
-      "2026-12-16"
-    ],
-    "times": [
-      "13:00",
-      "18:30"
-    ],
-    "director": "Giuseppe Tornatore",
-    "runtime_minutes": 155,
-    "release_year": 1988,
-    "country": "Italy",
-    "language": "Italian",
-    "rating": 8,
-    "one_liner_summary": "Tornatore's cinema-love story, Morricone's score, and a boy's projectionist memories.",
-    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Tornatore builds the film around a clean visual and emotional structure, moving from Salvatore\u2019s adult life in Rome back through his childhood in Giancaldo. The projection booth, the village square, and the packed auditorium become precise social spaces, not mere backdrops. Ennio Morricone\u2019s score gives the film its emotional architecture, while the editing links fragments of film history to Salvatore\u2019s private memory. The 155 minute version also exposes the film\u2019s weakness, its middle sections repeat familiar emotional beats and occasionally overstates their importance.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest invention is its use of censorship as narrative material. The priest\u2019s bell announces each cut, turning suppressed kisses into a visual archive that later returns in Alfredo\u2019s reel. The final montage converts those discarded fragments into a private inheritance, an unusually direct image of cinema recovering what institutions erase. The larger story, however, follows recognizable patterns, the gifted child, the wise mentor, the lost love, and the artist who must leave home. Its achievement lies less in plot innovation than in joining these conventions to the material life of projection, celluloid, and communal spectatorship.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Cinema Paradiso</em> helped establish the modern popular film about loving movies, presenting cinema as a village institution, a place for flirtation, gossip, class mixing, escape, and shared fantasy. Its international success, including the Academy Award for Best Foreign Language Film and the Cannes Grand Prix, made Tornatore a major international director and helped renew global interest in Italian cinema. The film\u2019s influence is clearest in the familiar image of the cinema as a disappearing civic space, and in the widespread imitation of its kissing montage finale.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film treats memory as both preservation and distortion. Adult Salvatore remembers the theater as a communal sanctuary, yet the story also shows poverty, censorship, war damage, religious authority, and the loneliness produced by ambition. Alfredo\u2019s command that Salvatore leave Giancaldo is generous but severe, since artistic freedom requires abandoning the people and places that formed him. The final reel offers release without restoring the past. Its images survive only because they were cut away, making the film\u2019s central argument concrete, cinema preserves experience by transforming it, not by returning it intact.</p>",
-    "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-13",
-        "time": "13:00",
-        "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-16",
-        "time": "18:30",
-        "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "cinema-paradiso",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "Laboratorio, The Youth Edition",
-    "dates": [
-      "2026-12-13"
-    ],
-    "times": [
-      "14:00"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 6,
-    "one_liner_summary": "A live musical event for families with rotating guest artists and a tight 60-minute runtime.",
-    "description": "<p>\u2605 Rating: [6/10]</p><p>\ud83c\udfad Artistic Merit, The piece appears built as a live musical event rather than a conventional narrative film, and that limits what can be judged from the available material. Still, the premise has some craft, a rotating guest artist structure, a youth-facing format, and a 60 minute runtime suggest a tightly managed performance designed to stay buoyant and readable for children and families.  </p><p>\u2728 Originality, Its clearest strength is the modular concept, each performance changes with a different guest artist, which avoids the dead weight of a fixed, prefabricated show. The idea of treating Latine culture as a living, collaborative stage experiment is more specific than routine educational programming, though the description also signals a celebratory frame that may keep it from sharper surprise.  </p><p>\ud83d\udcda Cultural Significance, The work matters most as a public presentation of Latine culture in an accessible, intergenerational setting. Its emphasis on \u201cthe American experiment\u201d and a mixed ensemble of ages and backgrounds gives it civic ambition, but the available evidence points to community value more than lasting artistic impact.  </p><p>\ud83d\udca1 Intellectual Depth, The central idea is clear, culture is not static, it is made in real time through collaboration, variation, and shared performance. That is a sturdy thought, but the concept as described seems more affirmative than searching, with little sign of conflict, ambiguity, or formal risk beyond the changing guest-artist structure.</p>",
-    "url": "https://tickets.austintheatre.org/14064/14065",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-13",
-        "time": "14:00",
-        "url": "https://tickets.austintheatre.org/14064/14065",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "laboratorio-the-youth-edition",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
     "title": "THE NUTCRACKER",
     "dates": [
       "2026-12-13"
@@ -2577,38 +2381,6 @@
     "id": "the-nutcracker---2026-12-13-1400",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "POUND + Truth & Soul Book Launch",
-    "dates": [
-      "2026-12-13"
-    ],
-    "times": [
-      "15:00"
-    ],
-    "director": "Robert Downey, Sr.",
-    "runtime_minutes": 92,
-    "release_year": 1970,
-    "country": "USA",
-    "language": "English",
-    "rating": 7,
-    "one_liner_summary": "Actors play pound animals in a claustrophobic Off-Off Broadway experiment.",
-    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Downey stages a single night in a city pound as a compressed theatrical laboratory. Eighteen dogs, a cat, and a penguin are played by human actors, with behavior and speech replacing makeup and costume. The device produces a deliberately artificial performance style, closer to an Off-Off Broadway experiment than conventional cinema. The film\u2019s strongest formal choice is its confinement, which turns waiting, bickering, sexual aggression, and fear of execution into the material of the drama. Its weakness is equally clear. The staging can feel static, and the camera rarely transforms the theatrical premise into a fully cinematic language. Still, the ensemble\u2019s sharply differentiated physical types, including the Boxer, Greyhound, and Mexican Hairless, give the film a durable comic architecture.</p><p>\u2728 <strong>Originality</strong>  <br>The premise remains genuinely strange. Human beings do not imitate dogs through costumes, but through social behavior, status games, bodily habits, and absurdly literal breed identities. That choice avoids sentimental animal storytelling and makes the pound an unstable miniature society. The parallel plot involving the Honky Killer and the inmates\u2019 possible revolt expands the film beyond a waiting-room farce, though it also creates tonal clutter. The result is uneven but inventive, with \u201cjailhouse humping\u201d and funk-driven interruptions pushing the comedy toward unruly counterculture rather than polished satire.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Pound</em> belongs to the American underground tradition that used cheap, abrasive comedy to attack respectable social behavior. Its allegory of confinement, hierarchy, expendability, and institutional violence gives the animal shelter a clear political charge without reducing the film to a single topical message. The picture also marks the screen debut of five-year-old Robert Downey Jr. as Puppy, a fact of film history but not a substitute for artistic value. Its generally negative reception and later obscurity suggest that its abrasive form limited its immediate reach, while its survival in repertory screenings confirms its value as a singular artifact of early 1970s art cinema.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central idea is simple and productive. A society awaiting death reveals its rules more nakedly than a society pretending to be free. Breed becomes class, personality becomes destiny, and the pound\u2019s bureaucratic machinery turns individual life into a disposal problem. Downey complicates that allegory with contradictory impulses, hope for a governor\u2019s pardon, fantasies of escape, sexual rivalry, and the external threat of a serial killer. The film does not resolve these tensions into a coherent philosophy. Its thinking arrives through collision and performance, not argument. That disorder is part of its intelligence, but it also keeps <em>Pound</em> from reaching the sustained complexity of a masterpiece.</p><p><strong>Overall judgment:</strong> A strong, unruly experiment whose conceptual invention exceeds its cinematic control. It earns a 7 for converting a theatrical conceit into a sharp social allegory, even when the film\u2019s pacing and stagebound execution work against it.</p>",
-    "url": "https://www.austinfilm.org/screening/pound/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-13",
-        "time": "15:00",
-        "url": "https://www.austinfilm.org/screening/pound/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "pound-+-truth-&-soul-book-launch",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "Joy and Light: Delights of the Season",
@@ -2641,189 +2413,6 @@
     "id": "joy-and-light-delights-of-the-season---2026-12-13-1500",
     "venue_display_name": "Early Music Austin",
     "venue_address": "3201 Windsor Rd, Austin, TX 78703"
-  },
-  {
-    "title": "LA BOLA NEGRA",
-    "dates": [
-      "2026-12-13",
-      "2026-12-14",
-      "2026-12-16"
-    ],
-    "times": [
-      "15:45",
-      "16:15",
-      "16:30"
-    ],
-    "director": "Javier Calvo and Javier Ambrossi",
-    "runtime_minutes": 159,
-    "release_year": 2026,
-    "country": "Spain/France",
-    "language": "Spanish",
-    "rating": 8,
-    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
-    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-13",
-        "time": "15:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-14",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-16",
-        "time": "16:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "la-bola-negra",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "10th ANNUAL FEMME FRONTERA SHOWCASE",
-    "dates": [
-      "2026-12-13"
-    ],
-    "times": [
-      "16:45"
-    ],
-    "director": "Various",
-    "runtime_minutes": null,
-    "release_year": null,
-    "country": "2026",
-    "language": null,
-    "rating": 7,
-    "one_liner_summary": "A sharp mix of comedy, fantasy, and drama exploring borderland lives.",
-    "description": "<p>\u2605 Rating: <strong>7/10</strong></p><p><strong>\ud83c\udfad Artistic Merit</strong>  <br>As a program, the showcase benefits from sharp variety rather than a single unified style. The selections move between comedy, fantasy, documentary, and intimate family drama, with films such as <em>Juana Pelos</em>, <em>Pocha</em>, <em>Thin Places</em>, and <em>Firewall</em> using personal conflicts to give borderland experience a concrete dramatic shape. The format is inherently uneven, however, and the available record does not establish whether every film sustains its premise formally.</p><p><strong>\u2728 Originality</strong>  <br>The strongest ideas redirect familiar subjects into specific cinematic situations. <em>Firewall</em> joins Iranian political separation to the legend of Zahhak, while <em>Juana Pelos</em> turns puberty, body hair, and conservative family pressure into comic rebellion. That range suggests a high-entropy program, though the summaries also reveal recurring festival subjects, migration, grief, identity, and language, which may limit surprise across the full selection.</p><p><strong>\ud83d\udcda Cultural Significance</strong>  <br>The showcase makes a clear contribution by presenting eight shorts from filmmakers connected to Peru, New Zealand, Bolivia, Iran, the Cherokee Nation, Puerto Rico, Albuquerque, and El Paso. Its focus on women and gender-expansive filmmakers from border regions and beyond gives the program institutional value, especially in a field where these perspectives remain underrepresented. Its significance lies less in one landmark film than in building a durable platform for voices usually excluded from mainstream distribution.</p><p><strong>\ud83d\udca1 Intellectual Depth</strong>  <br>The program appears most compelling when social questions become family problems. <em>Pocha</em> treats language as an obstacle to intimacy, <em>Thin Places</em> examines grief through a sisterly bond that persists beyond death, and <em>Firewall</em> links private longing to censorship and political rupture. These are substantial premises, but the available descriptions cannot confirm the films\u2019 formal complexity or whether they avoid familiar resolutions. The showcase earns a strong rating for its range, specificity, and cultural purpose, but not an exceptional score without evidence of consistently daring execution.</p>",
-    "url": "https://www.austinfilm.org/screening/femme-frontera-2026/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-13",
-        "time": "16:45",
-        "url": "https://www.austinfilm.org/screening/femme-frontera-2026/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "10th-annual-femme-frontera-showcase",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "MY WINNIPEG with C. Rees",
-    "dates": [
-      "2026-12-13"
-    ],
-    "times": [
-      "17:45"
-    ],
-    "director": "Guy Maddin",
-    "runtime_minutes": 80,
-    "release_year": 2007,
-    "country": "Canada",
-    "language": null,
-    "rating": 9,
-    "one_liner_summary": "Guy Maddin\u2019s handmade hallucination turns Winnipeg into a fever dream of memory.",
-    "description": "<p>\u2605 Rating: <strong>9/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Maddin turns documentary into a handmade cinematic hallucination, combining silent film textures, rear projection, intertitles, rapid dissolves, and aggressively stylized narration. The train journey, the stacked swimming pools, and the staged return to his childhood home show exceptional control of rhythm and visual association. The re-created family scenes, including the carpeted lump standing in for his dead father, make private memory into grotesque theatrical ritual. The film occasionally lets its verbal invention outrun its images, and the frantic editing can reduce individual shots to flashes, but its formal excess remains purposeful. </p><p>\u2728 <strong>Originality</strong>  <br>Few films treat civic history, autobiography, urban myth, and fabricated evidence as interchangeable material. Maddin\u2019s Winnipeg is simultaneously a city, a family romance, a crime scene, and a film set. The recurring train, the invented local legends, the actors impersonating Maddin\u2019s relatives, and the serial about a man repeatedly preparing to jump from a ledge create a structure that comments on its own repetitions. This is not merely an unusual documentary. It is a sustained argument that memory becomes real through performance. </p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film expands the documentary form by rejecting the usual contract between evidence and explanation. Its \u201cdocu-fantasia\u201d treats regional identity as something built from hearsay, civic trauma, family mythology, and cinematic memory. Winnipeg is not presented as neutral geography. It becomes the psychological machinery that produces Maddin\u2019s artistic identity. The film\u2019s importance lies in showing how a local portrait can become a radical inquiry into national memory and the authority of images. </p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>Maddin\u2019s central question is whether filming can release him from the place that formed him. The answer remains unstable, because every attempted escape sends him back into reenactment, narration, and fantasy. The film\u2019s deepest subject is not Winnipeg itself, but the way identity depends on repeated stories whose factual status no longer matters. The staged childhood episodes expose memory as both inheritance and direction, especially in the treatment of the dead sibling, the absent father, and the mother\u2019s domestic power. Its ideas are complex without becoming solemn, though the density of its symbols sometimes produces accumulation rather than development. The result is an exceptional film, funny, difficult, and formally impossible to confuse with anything else.</p>",
-    "url": "https://www.austinfilm.org/screening/my-winnipeg-with-c-rees/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-13",
-        "time": "17:45",
-        "url": "https://www.austinfilm.org/screening/my-winnipeg-with-c-rees/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "my-winnipeg-with-c.-rees",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "WHITE CHRISTMAS",
-    "dates": [
-      "2026-12-13",
-      "2026-12-17"
-    ],
-    "times": [
-      "19:00"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 7,
-    "one_liner_summary": "Curtiz\u2019s Technicolor musical pairs wartime nostalgia with crisp, comic staging.",
-    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p><strong>\ud83c\udfad Artistic Merit</strong>  <br>Michael Curtiz directs <em>White Christmas</em> with efficient studio polish, using Technicolor, VistaVision framing, and tightly staged musical numbers to give the film scale without sacrificing clarity. The strongest sequence is \u201cSisters,\u201d where synchronized movement and theatrical symmetry turn a deliberately artificial performance into a sharp comic device. Bing Crosby supplies relaxed vocal control, Danny Kaye brings elastic physical timing, and Rosemary Clooney provides the film\u2019s most grounded presence. The plot is mechanically assembled, but the production remains precise and entertaining.</p><p><strong>\u2728 Originality</strong>  <br>The film is not especially innovative. Its story, two entertainers, two sisters, romantic misunderstandings, and a threatened Vermont inn, follows established musical comedy formulas. Its best invention lies in the tension between backstage performance and private feeling. \u201cThe Best Things Happen While You\u2019re Dancing\u201d and \u201cCount Your Blessings Instead of Sheep\u201d use song not merely as decoration, but as a way to expose courtship, anxiety, and emotional restraint. The film\u2019s originality is therefore formal and performative, not narrative.</p><p><strong>\ud83d\udcda Cultural Significance</strong>  <br>Its cultural importance is substantial. Irving Berlin\u2019s \u201cWhite Christmas\u201d already ranked as an exceptionally successful American popular song before the film, and the movie made it the organizing emblem of a postwar entertainment fantasy. The picture was the highest grossing film of 1954 and the biggest commercial success of Curtiz\u2019s career. Its vision of veterans converting wartime loyalty into theatrical prosperity helped define the polished, commercially optimistic American musical of the period.</p><p><strong>\ud83d\udca1 Intellectual Depth</strong>  <br>The film\u2019s ideas are modest but more interesting than its confectionary surface suggests. Bob and Phil\u2019s military bond becomes a business partnership, while General Waverly\u2019s failing inn represents a displaced wartime hierarchy trying to survive in civilian life. The climactic Christmas show repairs both the inn and the characters\u2019 damaged sense of belonging. Yet the film avoids serious conflict once its misunderstandings are resolved, and its nostalgia smooths over the social tensions it briefly raises. Its complexity is emotional and structural, not philosophical.</p>",
-    "url": "https://tickets.austintheatre.org/14385/14387",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-13",
-        "time": "19:00",
-        "url": "https://tickets.austintheatre.org/14385/14387",
-        "venue": "Paramount"
-      },
-      {
-        "date": "2026-12-17",
-        "time": "19:00",
-        "url": "https://tickets.austintheatre.org/14385/14388",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "white-christmas",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "THE HERE & NOW",
-    "dates": [
-      "2026-12-13"
-    ],
-    "times": [
-      "20:00"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "Parker's controlled sadness can't rescue a New York drama that repeats itself.",
-    "description": "<p>\u2605 Rating: <strong>5/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Fabien Constant gives the film a clean, restrained visual style, using New York streets to frame Vivienne\u2019s isolation within constant public movement. Sarah Jessica Parker supplies controlled sadness in the doctor\u2019s office and during the rehearsal scenes, but the direction rarely turns that performance into sustained cinematic tension. The second half leans on repeated encounters and obvious emotional cues, weakening the film\u2019s formal discipline.</p><p>\u2728 <strong>Originality</strong>  <br>The premise, a singer confronting a possible terminal brain tumor during one day in Manhattan, offers a useful structure for examining a life built around postponed relationships. The film\u2019s execution is conventional. The recurring Lyft driver, sudden reconciliations, and illness driven self examination push the story toward familiar melodrama rather than surprise. Its strongest idea, that professional composure can conceal emotional neglect, never receives an equally inventive form.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film contributes little to the language of illness drama or urban character study. Its most relevant observation concerns affluent metropolitan loneliness, Vivienne is surrounded by colleagues, family, lovers, and strangers, yet remains unable to speak plainly about her condition. That subject has social value, but the film treats it as personal sentiment rather than a wider cultural argument.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film asks whether a compressed awareness of death can correct years of emotional avoidance. Vivienne\u2019s strained relationship with her daughter, her distance from her mother, and her guarded exchanges with Nick provide the material for a serious moral inquiry. The screenplay identifies the problem clearly, but resolves it through gestures and apologies instead of difficult consequences. The result is competent and occasionally affecting, but not complex enough to justify a higher score.</p>",
-    "url": "https://tickets.austintheatre.org/14280/14281",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-13",
-        "time": "20:00",
-        "url": "https://tickets.austintheatre.org/14280/14281",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-here-&-now",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
     "title": "FATHERLAND",
@@ -2870,6 +2459,46 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "fatherland",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "LA BOLA NEGRA",
+    "dates": [
+      "2026-12-14",
+      "2026-12-16"
+    ],
+    "times": [
+      "16:15",
+      "16:30"
+    ],
+    "director": "Javier Calvo and Javier Ambrossi",
+    "runtime_minutes": 159,
+    "release_year": 2026,
+    "country": "Spain/France",
+    "language": "Spanish",
+    "rating": 8,
+    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
+    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
+    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-14",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-16",
+        "time": "16:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "la-bola-negra",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -2994,6 +2623,46 @@
     "venue_address": "606 W 12th St, Austin, TX 78701"
   },
   {
+    "title": "MINOTAUR",
+    "dates": [
+      "2026-12-14",
+      "2026-12-15"
+    ],
+    "times": [
+      "16:00",
+      "19:30"
+    ],
+    "director": "Andrey Zvyagintsev",
+    "runtime_minutes": 142,
+    "release_year": 2026,
+    "country": "France/Germany/Latvia",
+    "language": "Russian",
+    "rating": 5,
+    "one_liner_summary": "A labyrinthine Greek myth reimagined through experimental cinema at AFS.",
+    "description": "<p>Unable to evaluate MINOTAUR (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/minotaur/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-14",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-15",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "minotaur",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "THE PREACHER'S WIFE presented by Black Is Not a Genre",
     "dates": [
       "2026-12-14"
@@ -3056,6 +2725,45 @@
     "id": "the-secret-sisters",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "PAPER TIGER",
+    "dates": [
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "times": [
+      "16:15"
+    ],
+    "director": "James Gray",
+    "runtime_minutes": 115,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
+    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/paper-tiger/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-15",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-16",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "paper-tiger",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "GENTLEMEN PREFER BLONDES",
@@ -3273,6 +2981,38 @@
     "venue_address": ""
   },
   {
+    "title": "CINEMA PARADISO",
+    "dates": [
+      "2026-12-16"
+    ],
+    "times": [
+      "18:30"
+    ],
+    "director": "Giuseppe Tornatore",
+    "runtime_minutes": 155,
+    "release_year": 1988,
+    "country": "Italy",
+    "language": "Italian",
+    "rating": 8,
+    "one_liner_summary": "Tornatore's cinema-love story, Morricone's score, and a boy's projectionist memories.",
+    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Tornatore builds the film around a clean visual and emotional structure, moving from Salvatore\u2019s adult life in Rome back through his childhood in Giancaldo. The projection booth, the village square, and the packed auditorium become precise social spaces, not mere backdrops. Ennio Morricone\u2019s score gives the film its emotional architecture, while the editing links fragments of film history to Salvatore\u2019s private memory. The 155 minute version also exposes the film\u2019s weakness, its middle sections repeat familiar emotional beats and occasionally overstates their importance.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest invention is its use of censorship as narrative material. The priest\u2019s bell announces each cut, turning suppressed kisses into a visual archive that later returns in Alfredo\u2019s reel. The final montage converts those discarded fragments into a private inheritance, an unusually direct image of cinema recovering what institutions erase. The larger story, however, follows recognizable patterns, the gifted child, the wise mentor, the lost love, and the artist who must leave home. Its achievement lies less in plot innovation than in joining these conventions to the material life of projection, celluloid, and communal spectatorship.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Cinema Paradiso</em> helped establish the modern popular film about loving movies, presenting cinema as a village institution, a place for flirtation, gossip, class mixing, escape, and shared fantasy. Its international success, including the Academy Award for Best Foreign Language Film and the Cannes Grand Prix, made Tornatore a major international director and helped renew global interest in Italian cinema. The film\u2019s influence is clearest in the familiar image of the cinema as a disappearing civic space, and in the widespread imitation of its kissing montage finale.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film treats memory as both preservation and distortion. Adult Salvatore remembers the theater as a communal sanctuary, yet the story also shows poverty, censorship, war damage, religious authority, and the loneliness produced by ambition. Alfredo\u2019s command that Salvatore leave Giancaldo is generous but severe, since artistic freedom requires abandoning the people and places that formed him. The final reel offers release without restoring the past. Its images survive only because they were cut away, making the film\u2019s central argument concrete, cinema preserves experience by transforming it, not by returning it intact.</p>",
+    "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-16",
+        "time": "18:30",
+        "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "cinema-paradiso",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "THE HOLDOVERS",
     "dates": [
       "2026-12-16"
@@ -3369,6 +3109,38 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "WHITE CHRISTMAS",
+    "dates": [
+      "2026-12-17"
+    ],
+    "times": [
+      "19:00"
+    ],
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
+    "country": "USA",
+    "language": "English",
+    "rating": 7,
+    "one_liner_summary": "Technicolor musical with comic symmetry and Crosby's relaxed vocals.",
+    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p><strong>\ud83c\udfad Artistic Merit</strong>  <br>Michael Curtiz directs <em>White Christmas</em> with efficient studio polish, using Technicolor, VistaVision framing, and tightly staged musical numbers to give the film scale without sacrificing clarity. The strongest sequence is \u201cSisters,\u201d where synchronized movement and theatrical symmetry turn a deliberately artificial performance into a sharp comic device. Bing Crosby supplies relaxed vocal control, Danny Kaye brings elastic physical timing, and Rosemary Clooney provides the film\u2019s most grounded presence. The plot is mechanically assembled, but the production remains precise and entertaining.</p><p><strong>\u2728 Originality</strong>  <br>The film is not especially innovative. Its story, two entertainers, two sisters, romantic misunderstandings, and a threatened Vermont inn, follows established musical comedy formulas. Its best invention lies in the tension between backstage performance and private feeling. \u201cThe Best Things Happen While You\u2019re Dancing\u201d and \u201cCount Your Blessings Instead of Sheep\u201d use song not merely as decoration, but as a way to expose courtship, anxiety, and emotional restraint. The film\u2019s originality is therefore formal and performative, not narrative.</p><p><strong>\ud83d\udcda Cultural Significance</strong>  <br>Its cultural importance is substantial. Irving Berlin\u2019s \u201cWhite Christmas\u201d already ranked as an exceptionally successful American popular song before the film, and the movie made it the organizing emblem of a postwar entertainment fantasy. The picture was the highest grossing film of 1954 and the biggest commercial success of Curtiz\u2019s career. Its vision of veterans converting wartime loyalty into theatrical prosperity helped define the polished, commercially optimistic American musical of the period.</p><p><strong>\ud83d\udca1 Intellectual Depth</strong>  <br>The film\u2019s ideas are modest but more interesting than its confectionary surface suggests. Bob and Phil\u2019s military bond becomes a business partnership, while General Waverly\u2019s failing inn represents a displaced wartime hierarchy trying to survive in civilian life. The climactic Christmas show repairs both the inn and the characters\u2019 damaged sense of belonging. Yet the film avoids serious conflict once its misunderstandings are resolved, and its nostalgia smooths over the social tensions it briefly raises. Its complexity is emotional and structural, not philosophical.</p>",
+    "url": "https://tickets.austintheatre.org/14385/14388",
+    "venue": "Paramount",
+    "screenings": [
+      {
+        "date": "2026-12-17",
+        "time": "19:00",
+        "url": "https://tickets.austintheatre.org/14385/14388",
+        "venue": "Paramount"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "white-christmas",
+    "venue_display_name": "Paramount",
+    "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
     "title": "Pumping Iron 2-The Women",
     "dates": [
       "2026-12-17"
@@ -3380,7 +3152,7 @@
     "artist": "",
     "artists": "",
     "medium": "",
-    "series": null,
+    "series": "",
     "venue": "MassGallery",
     "rating": 5,
     "one_liner_summary": "Female bodybuilders flex against gendered expectations in vintage muscle photography.",
@@ -4566,38 +4338,6 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 3",
-    "dates": [
-      "2026-12-29"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2026-12-29",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-3---2026-12-29-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
-  },
-  {
     "title": "CAMERON WINTER AT CARNEGIE HALL",
     "dates": [
       "2026-12-30",
@@ -4979,38 +4719,6 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 4",
-    "dates": [
-      "2027-01-05"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2027-01-05",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-4---2027-01-05-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
-  },
-  {
     "title": "NOTORIOUS",
     "dates": [
       "2027-01-07",
@@ -5263,38 +4971,6 @@
     "id": "autumn-moon",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 5",
-    "dates": [
-      "2027-01-12"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2027-01-12",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-5---2027-01-12-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
   },
   {
     "title": "THE AMERICAN FRIEND",
@@ -5682,38 +5358,6 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 6",
-    "dates": [
-      "2027-01-19"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2027-01-19",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-6---2027-01-19-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
-  },
-  {
     "title": "REBECCA",
     "dates": [
       "2027-01-20",
@@ -5772,7 +5416,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS reimagines Wim Wenders' road movie as contemporary dance.",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS \u2014 a raw, cinematic duet of longing and dust.",
     "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -5801,7 +5445,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS reimagines Wim Wenders' road movie as contemporary dance.",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS \u2014 a raw, cinematic duet of longing and dust.",
     "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -5862,7 +5506,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS reimagines Wim Wenders' road movie as contemporary dance.",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS \u2014 a raw, cinematic duet of longing and dust.",
     "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6281,7 +5925,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS reimagines Wim Wenders' road movie as contemporary dance.",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS \u2014 a raw, cinematic duet of longing and dust.",
     "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6299,38 +5943,6 @@
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
   {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 7",
-    "dates": [
-      "2027-01-26"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2027-01-26",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-7---2027-01-26-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
-  },
-  {
     "title": "ISHIDA - Paris, TEXAS",
     "dates": [
       "2027-01-27"
@@ -6342,7 +5954,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS reimagines Wim Wenders' road movie as contemporary dance.",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS \u2014 a raw, cinematic duet of longing and dust.",
     "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6371,7 +5983,7 @@
     "series": "",
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's Paris, TEXAS reimagines Wim Wenders' road movie as contemporary dance.",
+    "one_liner_summary": "IshidaDance's Paris, TEXAS \u2014 a raw, cinematic duet of longing and dust.",
     "description": "<p>Unable to evaluate dance performance ISHIDA - Paris, TEXAS (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6770,38 +6382,6 @@
     "id": "brubeck-brothers-quartet",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 8",
-    "dates": [
-      "2027-02-02"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2027-02-02",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-8---2027-02-02-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
   },
   {
     "title": "MINNIE AND MOSKOWITZ",
