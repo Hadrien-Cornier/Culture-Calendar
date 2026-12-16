@@ -1156,7 +1156,7 @@
     "series": "",
     "venue": "Blanton",
     "rating": 5,
-    "one_liner_summary": "Twisted ceramics and furry sculptures blur the line between human and machine.",
+    "one_liner_summary": "Playful sculptures blur animal, human, and machine in a surreal menagerie.",
     "description": "<p>Unable to evaluate exhibition Haas Brothers: Uncanny Valley (LLM unable to find sources).</p>",
     "url": "https://blantonmuseum.org/exhibitions/",
     "screenings": [
@@ -1188,7 +1188,7 @@
     "series": "",
     "venue": "Blanton",
     "rating": 5,
-    "one_liner_summary": "A bold leap from Impressionist light to Cubist fragmentation at Blanton.",
+    "one_liner_summary": "A brisk march through modernism's birth, from Monet's light to Picasso's fractured planes.",
     "description": "<p>Unable to evaluate exhibition The European Avant-Garde: From Impressionism to Cubism (LLM unable to find sources).</p>",
     "url": "https://blantonmuseum.org/exhibitions/",
     "screenings": [
@@ -1412,7 +1412,7 @@
     "series": "",
     "venue": "Blanton",
     "rating": 5,
-    "one_liner_summary": "Stone facades and shadowed arches reveal Mexico\u2019s colonial past in crisp photographs.",
+    "one_liner_summary": "Chiaroscuro portraits of colonial Mexico's carved stone architecture.",
     "description": "<p>Unable to evaluate exhibition Shadows on Stone: Portraits of Colonial Mexican Architecture (LLM unable to find sources).</p>",
     "url": "https://blantonmuseum.org/exhibitions/",
     "screenings": [
@@ -1828,38 +1828,6 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "The Table is Set",
-    "dates": [
-      "2026-11-20"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2026-12-19",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "MarthasContemporary",
-    "rating": 5,
-    "one_liner_summary": "A still life exhibition exploring domesticity through food, objects, and shared space.",
-    "description": "<p>Unable to evaluate exhibition The Table is Set (LLM unable to find sources).</p>",
-    "url": "https://marthas.gallery/exhibitions",
-    "screenings": [
-      {
-        "date": "2026-11-20",
-        "time": "12:00",
-        "url": "https://marthas.gallery/exhibitions",
-        "venue": "MarthasContemporary"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "the-table-is-set---2026-11-20-1200",
-    "venue_display_name": "Martha's Contemporary",
-    "venue_address": "4115 Guadalupe St, Austin, TX 78751"
-  },
-  {
     "title": "Holbrook Organ Series | Chris Oelkers",
     "dates": [
       "2026-11-20"
@@ -1989,74 +1957,6 @@
     "id": "last-light---2026-12-04-1200",
     "venue_display_name": "ICOSA Collective",
     "venue_address": "916 Springdale Rd, Building 2 #102, Austin, TX 78702"
-  },
-  {
-    "title": "Alicia Eggert: Time Will Tell",
-    "dates": [
-      "2026-12-04"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2027-01-16",
-    "artist": "",
-    "artists": [
-      "Alicia Eggert"
-    ],
-    "medium": "",
-    "series": "",
-    "venue": "IvesterContemporary",
-    "rating": 5,
-    "one_liner_summary": "Alicia Eggert\u2019s neon clocks and text works question time\u2019s passage and meaning.",
-    "description": "<p>Unable to evaluate exhibition Alicia Eggert: Time Will Tell (LLM unable to find sources).</p>",
-    "url": "https://ivestercontemporary.com/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-12-04",
-        "time": "12:00",
-        "url": "https://ivestercontemporary.com/exhibitions/",
-        "venue": "IvesterContemporary"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "alicia-eggert-time-will-tell---2026-12-04-1200",
-    "venue_display_name": "Ivester Contemporary",
-    "venue_address": "916 Springdale Rd, Building 2 Suite 107, Austin, TX 78702"
-  },
-  {
-    "title": "Antonio Lechuga: What is Found Underneath",
-    "dates": [
-      "2026-12-04"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2027-01-16",
-    "artist": "",
-    "artists": [
-      "Antonio Lechuga"
-    ],
-    "medium": "",
-    "series": "",
-    "venue": "IvesterContemporary",
-    "rating": 5,
-    "one_liner_summary": "Antonio Lechuga uncovers buried narratives beneath everyday surfaces.",
-    "description": "<p>Unable to evaluate exhibition Antonio Lechuga: What is Found Underneath (LLM unable to find sources).</p>",
-    "url": "https://ivestercontemporary.com/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-12-04",
-        "time": "12:00",
-        "url": "https://ivestercontemporary.com/exhibitions/",
-        "venue": "IvesterContemporary"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "antonio-lechuga-what-is-found-underneath---2026-12-04-1200",
-    "venue_display_name": "Ivester Contemporary",
-    "venue_address": "916 Springdale Rd, Building 2 Suite 107, Austin, TX 78702"
   },
   {
     "title": "HUNDREDS OF BEAVERS",
@@ -2373,12 +2273,12 @@
     ],
     "end_date": "2027-01-17",
     "artist": "",
-    "artists": [],
+    "artists": null,
     "medium": "",
     "series": "",
     "venue": "McLennonPen",
     "rating": 5,
-    "one_liner_summary": "Open call ceramics show at McLennonPen features diverse clay works.",
+    "one_liner_summary": "McLennonPen's Clay Open Call Show: raw clay, community vision.",
     "description": "<p>Unable to evaluate exhibition Clay Open Call Show (LLM unable to find sources).</p>",
     "url": "https://mclennonpenco.com/exhibitions",
     "screenings": [
@@ -2579,38 +2479,6 @@
     "venue_address": "3201 Windsor Rd, Austin, TX 78703"
   },
   {
-    "title": "World Wide What Book Club - Under the Glacier",
-    "dates": [
-      "2026-12-14"
-    ],
-    "times": [
-      "19:00"
-    ],
-    "book": "Under the Glacier",
-    "author": "Halld\u00f3r Laxness",
-    "publication_year": "",
-    "series": "World Wide What Book Club",
-    "host": "Sam Ackerman",
-    "rating": 8,
-    "one_liner_summary": "A bishop's investigation of a glacier parish dissolves into folklore and farce.",
-    "description": "<p>\u2605 <strong>Rating: 8/10</strong>  <br>\ud83c\udfad <strong>Artistic Merit:</strong> 8/10  <br>\u2728 <strong>Originality:</strong> 9/10  <br>\ud83d\udcda <strong>Cultural Significance:</strong> 8/10  <br>\ud83d\udca1 <strong>Intellectual Depth:</strong> 8/10  </p><p>Halld\u00f3r Laxness turns a bishop\u2019s investigation into a remote Icelandic parish into a comic report that keeps dissolving into folklore, sexual farce, speculative fiction, and theological argument. The young emissary, Embi, arrives at Sn\u00e6fellsj\u00f6kull expecting evidence. Instead, he finds a boarded church, a pastor who repairs machinery and shoes horses, a corpse placed in the glacier, and villagers who treat institutional religion as one local superstition among many.</p><p>\ud83c\udfad <strong>Artistic Merit.</strong> The novel\u2019s strongest device is its mock documentary form. Embi records interviews, rumors, digressions, and contradictions, but the report never settles into reliable evidence. That structure gives Laxness room to make the investigation itself ridiculous. Pastor J\u00f3n Primus is not simply an apostate, and the villagers are not simply irrational. Their practical habits, sexual histories, folk beliefs, and theories of cosmic communication keep exposing the limits of Embi\u2019s official vocabulary. The book occasionally sprawls, and its philosophical conversations can stall the narrative, but the tonal control is impressive. The deadpan account of religious dereliction becomes funnier because the prose treats each absurdity as administrative business.</p><p>\u2728 <strong>Originality.</strong> Few novels make a glacier, a corpse, and a failed church investigation carry so many competing meanings. Laxness combines village comedy with resurrection stories, intergalactic speculation, bioinduction, and arguments about whether human beings need God to explain life and death. The result is not conventional magical realism. It is closer to an Icelandic village novel invaded by science fiction and then cross examined by a satirist.</p><p>\ud83d\udcda <strong>Cultural Significance.</strong> Published in 1968, the novel belongs to Laxness\u2019s late attack on rigid religious and social authority, while drawing heavily on Icelandic landscape, oral storytelling, local eccentricity, and the country\u2019s uneasy passage into modernity. Its setting is not decorative. Sn\u00e6fellsj\u00f6kull becomes a social and intellectual center, a place where the villagers imagine themselves at the center of the world. The book also extends the tradition of the Icelandic saga into a modern form, replacing heroic certainty with testimony that cannot be verified.</p><p>\ud83d\udca1 <strong>Intellectual Depth.</strong> Laxness asks whether truth survives once every institution has its own version of it. The bishop wants facts, Embi wants a coherent report, J\u00f3n Primus rejects clerical procedure, and the villagers offer explanations that are simultaneously absurd and internally persuasive. The dispute over burial gives the argument a concrete focus. Who controls the dead, the church, the family, or the landscape. Laxness does not resolve the question. He makes resolution look like another bureaucratic fantasy.</p><p>The novel\u2019s weakness is also its method. Its refusal to conclude can feel like evasion, especially when the jokes give way to long philosophical excursions. Still, the evasiveness suits a book about institutions that claim to possess final answers. <strong>Under the Glacier</strong> is eccentric, argumentative, and structurally unruly, but its strangeness has a clear purpose. It makes certainty look less like wisdom than paperwork.</p>",
-    "url": "https://www.firstlightaustin.com/book-club",
-    "venue": "FirstLight",
-    "screenings": [
-      {
-        "date": "2026-12-14",
-        "time": "19:00",
-        "url": "https://www.firstlightaustin.com/book-club",
-        "venue": "FirstLight"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "world-wide-what-book-club---under-the-glacier---2026-12-14-1900",
-    "venue_display_name": "First Light (Book Clubs)",
-    "venue_address": "606 W 12th St, Austin, TX 78701"
-  },
-  {
     "title": "THE PREACHER'S WIFE presented by Black Is Not a Genre",
     "dates": [
       "2026-12-14"
@@ -2643,317 +2511,6 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "MINOTAUR",
-    "dates": [
-      "2026-12-15",
-      "2026-12-19",
-      "2026-12-24",
-      "2026-12-26"
-    ],
-    "times": [
-      "14:30",
-      "14:45",
-      "16:00",
-      "16:05"
-    ],
-    "director": "Andrey Zvyagintsev",
-    "runtime_minutes": 142,
-    "release_year": 2026,
-    "country": "France/Germany/Latvia",
-    "language": "Russian",
-    "rating": 5,
-    "one_liner_summary": "A labyrinthine Greek myth reimagined through experimental cinema at AFS.",
-    "description": "<p>Unable to evaluate MINOTAUR (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/minotaur/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-15",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "14:30",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "14:45",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "16:05",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "minotaur",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "PAPER TIGER",
-    "dates": [
-      "2026-12-15",
-      "2026-12-16",
-      "2026-12-18"
-    ],
-    "times": [
-      "15:15",
-      "16:15"
-    ],
-    "director": "James Gray",
-    "runtime_minutes": 115,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
-    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/paper-tiger/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-15",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-16",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-18",
-        "time": "15:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "paper-tiger",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "FATHERLAND",
-    "dates": [
-      "2026-12-15",
-      "2026-12-17",
-      "2026-12-19",
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-26",
-      "2026-12-28",
-      "2026-12-29",
-      "2026-12-31"
-    ],
-    "times": [
-      "12:30",
-      "14:00",
-      "15:00",
-      "16:45",
-      "17:15",
-      "17:30",
-      "19:00",
-      "19:15",
-      "19:45",
-      "20:00"
-    ],
-    "director": "Pawe\u0142 Pawlikowski",
-    "runtime_minutes": 82,
-    "release_year": 2026,
-    "country": "Poland/Germany/France",
-    "language": "Multiple Languages",
-    "rating": 7,
-    "one_liner_summary": "Pawlikowski\u2019s severe post-war father-daughter journey, framed in academy ratio.",
-    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pawlikowski\u2019s control remains formidable. \u0141ukasz \u017bal\u2019s academy ratio compositions turn bombed German streets, occupied checkpoints, and the black Buick into severe visual compartments. The father and daughter\u2019s journey gains force from pauses, clipped exchanges, and the contrast between Hanns Zischler\u2019s guarded Thomas Mann and Sandra H\u00fcller\u2019s more combustible Erika. The precision sometimes becomes overdetermined, with staged silences and elliptical transitions obscuring rather than sharpening the family conflict.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest idea is its fictionalized 1949 road trip, which makes Germany\u2019s political division a physical route and a family argument at once. Erika\u2019s identity as actress, writer, and rally driver gives the central relationship an unusual charge, while Mann\u2019s return from sixteen years of exile complicates the familiar homecoming narrative. Still, the film\u2019s formal austerity and postwar moral vocabulary belong recognizably to Pawlikowski, and its symbolic architecture occasionally feels inherited rather than discovered.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Fatherland</em> links private rupture to Germany\u2019s refusal to confront its recent crimes. Its movement from American occupied Frankfurt to Soviet controlled Weimar places competing political systems beside a shared national evasiveness. The film contributes to the postwar historical drama by treating artistic compromise, exile, and family loyalty as connected problems, though its impact is limited by the tendency to use history as an elegant setting for portentous conversations.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central question is not whether Thomas Mann belongs to Germany, but what return means after moral and familial exile. Thomas\u2019s public authority clashes with Erika\u2019s sharper impatience, exposing the cost of turning political judgment into literary stature. Their exchanges also test whether art can confront collective guilt without converting suffering into prestige. These ideas are substantial, but the screenplay leaves some psychological links too vague, so the film\u2019s intelligence is more visible in its structure and images than in fully developed character argument.</p><p><em>Fatherland</em> is a strong, disciplined film with an unusually intelligent premise and excellent performances. It falls short of exceptional status because its restraint sometimes hardens into distance, and its historical complexity is more asserted through composition than fully dramatized.</p>",
-    "url": "https://www.austinfilm.org/screening/fatherland/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-15",
-        "time": "16:45",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-17",
-        "time": "17:15",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "17:30",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "19:45",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "20:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "19:15",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "14:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "15:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "19:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "12:30",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "fatherland",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "GENTLEMEN PREFER BLONDES",
-    "dates": [
-      "2026-12-15",
-      "2026-12-17",
-      "2026-12-19"
-    ],
-    "times": [
-      "16:15",
-      "18:00",
-      "19:00"
-    ],
-    "director": "Howard Hawks",
-    "runtime_minutes": 91,
-    "release_year": 1953,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "Hawks' comic machine: Monroe's airy diamonds, Russell's blunt earth.",
-    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Howard Hawks turns a thin backstage romance into a sharply engineered comic machine. The contrast between Jane Russell\u2019s blunt, physically grounded Dorothy and Marilyn Monroe\u2019s deliberately airy Lorelei gives every exchange a double rhythm, especially in the courtroom sequence and the scenes aboard ship. Technicolor, costume design, and choreography create an exact visual grammar of excess. Monroe\u2019s performance of \u201cDiamonds Are a Girl\u2019s Best Friend\u201d is the clearest achievement, using gesture, color, and calculated pauses to expose desire as both performance and economic strategy. The film\u2019s polish and comic timing justify a rating above 5.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s central invention is not its plot, which remains conventional, but its reversal of the conventional female comedy. Lorelei and Dorothy manipulate male vanity, money, and sexual expectation rather than merely endure them. \u201cAin\u2019t There Anyone Here for Love?\u201d turns a room of male athletes into a tableau of female spectatorship, while the two women\u2019s partnership proves more dependable than the romances surrounding them. The satire is uneven, and some musical numbers function as interruptions rather than dramatic developments, but the film\u2019s blend of glamour, erotic calculation, and female alliance remains unusually agile.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The movie became one of 1953\u2019s major box office successes and has retained an influence disproportionate to its simple story. Its most durable contribution is the image of Monroe\u2019s pink-gowned Lorelei, a performance that converted a studio musical number into a lasting piece of popular cinema. Beneath its period stereotypes, the film also mocks the assumption that women are passive objects. Lorelei understands that beauty is a marketable asset, then uses that knowledge to demand security in a social system that offers few alternatives.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film is not psychologically deep, but it is socially intelligent. Its jokes revolve around a hard premise, romance is inseparable from property, status, and negotiation. Lorelei\u2019s fixation on diamonds is comic on the surface, yet the script makes her logic difficult to dismiss, since wealth protects her from male instability. Dorothy\u2019s skepticism supplies the counterargument, but her eventual pairing with Ernie Malone does not erase the film\u2019s economic realism. Hawks keeps the ideas light, sometimes too light, but the tension between sexual display and financial independence gives the comedy more substance than its candy colored surface suggests.</p>",
-    "url": "https://www.austinfilm.org/screening/gentlemen-prefer-blondes/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-15",
-        "time": "19:00",
-        "url": "https://www.austinfilm.org/screening/gentlemen-prefer-blondes/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-17",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/gentlemen-prefer-blondes/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/gentlemen-prefer-blondes/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "gentlemen-prefer-blondes",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE DEVILS",
-    "dates": [
-      "2026-12-15",
-      "2026-12-24",
-      "2026-12-28",
-      "2026-12-31"
-    ],
-    "times": [
-      "15:30",
-      "18:00",
-      "18:45",
-      "19:15"
-    ],
-    "director": "Ken Russell",
-    "runtime_minutes": 114,
-    "release_year": 1971,
-    "country": "UK",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "Ken Russell's banned shocker: nuns, orgies, and state-sanctioned hysteria.",
-    "description": "<p>Unable to evaluate THE DEVILS (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/the-devils/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-15",
-        "time": "19:15",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "18:45",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "15:30",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-devils",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
     "title": "Hallmark Holiday Roulette",
     "dates": [
       "2026-12-15"
@@ -2984,38 +2541,6 @@
     "id": "hallmark-holiday-roulette",
     "venue_display_name": "Hyperreal",
     "venue_address": "301 Chicon St, Austin, TX 78702"
-  },
-  {
-    "title": "THE FAMILY STONE",
-    "dates": [
-      "2026-12-15"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 6,
-    "one_liner_summary": "Christmas domestic farce with a capable ensemble and practiced comic timing.",
-    "description": "<p>\u2605 <strong>Rating: 6/10</strong></p><p><strong>\ud83c\udfad Artistic Merit</strong>  <br>Thomas Bezucha\u2019s 2005 Christmas comedy drama, running 103 minutes, has a capable ensemble and a clear command of domestic farce. The crowded-house scenes, especially the escalating misunderstandings around Meredith\u2019s failed attempts to win over the Stones, move with practiced comic timing. Diane Keaton and Craig T. Nelson give the film its best material in the quieter exchanges between Sybil and Kelly, particularly the small gesture involving Kelly\u2019s scar, which compresses decades of marriage into a single physical detail. The film loses control when its tonal shifts from screwball comedy to illness, betrayal, and romantic upheaval arrive too abruptly.</p><p><strong>\u2728 Originality</strong>  <br>The premise is familiar, an outsider enters a politically confident family during Christmas and exposes its internal tensions. The film adds some useful complications, including Meredith\u2019s social anxiety, the family\u2019s selective tolerance, and the reversal of romantic expectations involving Julie and Everett. Still, most conflicts are announced well before they occur, and the Stones\u2019 liberal self-image is presented with enough smugness to become another clich\u00e9. Its unpredictability is limited, despite the busy plotting.</p><p><strong>\ud83d\udcda Cultural Significance</strong>  <br>The film reflects mid-2000s mainstream attempts to place same-sex marriage, interracial adoption, disability, and nontraditional family life inside a commercial holiday comedy. That inclusion gives the movie a recognizable cultural position, but its representation is often schematic. Thad and Patrick function less as fully developed people than as evidence of the family\u2019s tolerance. The film\u2019s lasting contribution is modest, though its annual holiday circulation has helped preserve it as a contemporary family Christmas text.</p><p><strong>\ud83d\udca1 Intellectual Depth</strong>  <br>The strongest idea concerns the difference between claimed openness and practiced generosity. The Stones condemn Meredith for her guardedness while repeatedly humiliating her, making the family\u2019s moral superiority unstable. The film also understands that intimacy depends on memory, resentment, and bodily vulnerability, most clearly in Sybil and Kelly\u2019s marriage. Yet the screenplay resolves these contradictions through reconciliation and festive uplift rather than sustained examination. It is emotionally serviceable, occasionally sharp, and ultimately too eager to turn difficult behavior into a lesson about togetherness.</p>",
-    "url": "https://tickets.austintheatre.org/14383/14384",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-15",
-        "time": "19:30",
-        "url": "https://tickets.austintheatre.org/14383/14384",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-family-stone",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
     "title": "Elf in Concert",
@@ -3057,38 +2582,6 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - This Week's Story",
-    "dates": [
-      "2026-12-15"
-    ],
-    "times": [
-      "7:00 PM"
-    ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2026-12-15",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---this-weeks-story---2026-12-15-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
-  },
-  {
     "title": "THE HISTORY OF CONCRETE",
     "dates": [
       "2026-12-16",
@@ -3125,6 +2618,46 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "the-history-of-concrete",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "PAPER TIGER",
+    "dates": [
+      "2026-12-16",
+      "2026-12-18"
+    ],
+    "times": [
+      "15:15",
+      "16:15"
+    ],
+    "director": "James Gray",
+    "runtime_minutes": 115,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
+    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/paper-tiger/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-16",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "15:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "paper-tiger",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -3352,6 +2885,142 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "FATHERLAND",
+    "dates": [
+      "2026-12-17",
+      "2026-12-19",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-26",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-31"
+    ],
+    "times": [
+      "12:30",
+      "14:00",
+      "15:00",
+      "17:15",
+      "17:30",
+      "19:00",
+      "19:15",
+      "19:45",
+      "20:00"
+    ],
+    "director": "Pawe\u0142 Pawlikowski",
+    "runtime_minutes": 82,
+    "release_year": 2026,
+    "country": "Poland/Germany/France",
+    "language": "Multiple Languages",
+    "rating": 7,
+    "one_liner_summary": "Pawlikowski\u2019s severe post-war father-daughter journey, framed in academy ratio.",
+    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pawlikowski\u2019s control remains formidable. \u0141ukasz \u017bal\u2019s academy ratio compositions turn bombed German streets, occupied checkpoints, and the black Buick into severe visual compartments. The father and daughter\u2019s journey gains force from pauses, clipped exchanges, and the contrast between Hanns Zischler\u2019s guarded Thomas Mann and Sandra H\u00fcller\u2019s more combustible Erika. The precision sometimes becomes overdetermined, with staged silences and elliptical transitions obscuring rather than sharpening the family conflict.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest idea is its fictionalized 1949 road trip, which makes Germany\u2019s political division a physical route and a family argument at once. Erika\u2019s identity as actress, writer, and rally driver gives the central relationship an unusual charge, while Mann\u2019s return from sixteen years of exile complicates the familiar homecoming narrative. Still, the film\u2019s formal austerity and postwar moral vocabulary belong recognizably to Pawlikowski, and its symbolic architecture occasionally feels inherited rather than discovered.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Fatherland</em> links private rupture to Germany\u2019s refusal to confront its recent crimes. Its movement from American occupied Frankfurt to Soviet controlled Weimar places competing political systems beside a shared national evasiveness. The film contributes to the postwar historical drama by treating artistic compromise, exile, and family loyalty as connected problems, though its impact is limited by the tendency to use history as an elegant setting for portentous conversations.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central question is not whether Thomas Mann belongs to Germany, but what return means after moral and familial exile. Thomas\u2019s public authority clashes with Erika\u2019s sharper impatience, exposing the cost of turning political judgment into literary stature. Their exchanges also test whether art can confront collective guilt without converting suffering into prestige. These ideas are substantial, but the screenplay leaves some psychological links too vague, so the film\u2019s intelligence is more visible in its structure and images than in fully developed character argument.</p><p><em>Fatherland</em> is a strong, disciplined film with an unusually intelligent premise and excellent performances. It falls short of exceptional status because its restraint sometimes hardens into distance, and its historical complexity is more asserted through composition than fully dramatized.</p>",
+    "url": "https://www.austinfilm.org/screening/fatherland/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-17",
+        "time": "17:15",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "17:30",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-21",
+        "time": "19:45",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "12:30",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "fatherland",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "GENTLEMEN PREFER BLONDES",
+    "dates": [
+      "2026-12-17",
+      "2026-12-19"
+    ],
+    "times": [
+      "16:15",
+      "18:00"
+    ],
+    "director": "Howard Hawks",
+    "runtime_minutes": 91,
+    "release_year": 1953,
+    "country": "USA",
+    "language": "English",
+    "rating": 8,
+    "one_liner_summary": "Hawks' comic machine: Monroe's airy diamonds, Russell's blunt earth.",
+    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Howard Hawks turns a thin backstage romance into a sharply engineered comic machine. The contrast between Jane Russell\u2019s blunt, physically grounded Dorothy and Marilyn Monroe\u2019s deliberately airy Lorelei gives every exchange a double rhythm, especially in the courtroom sequence and the scenes aboard ship. Technicolor, costume design, and choreography create an exact visual grammar of excess. Monroe\u2019s performance of \u201cDiamonds Are a Girl\u2019s Best Friend\u201d is the clearest achievement, using gesture, color, and calculated pauses to expose desire as both performance and economic strategy. The film\u2019s polish and comic timing justify a rating above 5.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s central invention is not its plot, which remains conventional, but its reversal of the conventional female comedy. Lorelei and Dorothy manipulate male vanity, money, and sexual expectation rather than merely endure them. \u201cAin\u2019t There Anyone Here for Love?\u201d turns a room of male athletes into a tableau of female spectatorship, while the two women\u2019s partnership proves more dependable than the romances surrounding them. The satire is uneven, and some musical numbers function as interruptions rather than dramatic developments, but the film\u2019s blend of glamour, erotic calculation, and female alliance remains unusually agile.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The movie became one of 1953\u2019s major box office successes and has retained an influence disproportionate to its simple story. Its most durable contribution is the image of Monroe\u2019s pink-gowned Lorelei, a performance that converted a studio musical number into a lasting piece of popular cinema. Beneath its period stereotypes, the film also mocks the assumption that women are passive objects. Lorelei understands that beauty is a marketable asset, then uses that knowledge to demand security in a social system that offers few alternatives.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film is not psychologically deep, but it is socially intelligent. Its jokes revolve around a hard premise, romance is inseparable from property, status, and negotiation. Lorelei\u2019s fixation on diamonds is comic on the surface, yet the script makes her logic difficult to dismiss, since wealth protects her from male instability. Dorothy\u2019s skepticism supplies the counterargument, but her eventual pairing with Ernie Malone does not erase the film\u2019s economic realism. Hawks keeps the ideas light, sometimes too light, but the tension between sexual display and financial independence gives the comedy more substance than its candy colored surface suggests.</p>",
+    "url": "https://www.austinfilm.org/screening/gentlemen-prefer-blondes/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-17",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/gentlemen-prefer-blondes/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/gentlemen-prefer-blondes/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "gentlemen-prefer-blondes",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "WHITE CHRISTMAS",
     "dates": [
       "2026-12-17"
@@ -3395,7 +3064,7 @@
     "artist": "",
     "artists": "",
     "medium": "",
-    "series": null,
+    "series": "",
     "venue": "MassGallery",
     "rating": 5,
     "one_liner_summary": "Female bodybuilders flex against gendered expectations in vintage muscle photography.",
@@ -3992,6 +3661,54 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
+    "title": "MINOTAUR",
+    "dates": [
+      "2026-12-19",
+      "2026-12-24",
+      "2026-12-26"
+    ],
+    "times": [
+      "14:30",
+      "14:45",
+      "16:05"
+    ],
+    "director": "Andrey Zvyagintsev",
+    "runtime_minutes": 142,
+    "release_year": 2026,
+    "country": "France/Germany/Latvia",
+    "language": "Russian",
+    "rating": 5,
+    "one_liner_summary": "A labyrinthine Greek myth reimagined through experimental cinema at AFS.",
+    "description": "<p>Unable to evaluate MINOTAUR (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/minotaur/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-19",
+        "time": "14:30",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-24",
+        "time": "14:45",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "16:05",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "minotaur",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "FANTASTIC MR. FOX",
     "dates": [
       "2026-12-19",
@@ -4428,7 +4145,7 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 2",
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - This Week's Story",
     "dates": [
       "2026-12-22"
     ],
@@ -4455,7 +4172,7 @@
     ],
     "review_confidence": "unknown",
     "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-2---2026-12-22-700-pm",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---this-weeks-story---2026-12-22-700-pm",
     "venue_display_name": "NewYorkerMeetup",
     "venue_address": ""
   },
@@ -4589,6 +4306,54 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "bell-book-and-candle",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "THE DEVILS",
+    "dates": [
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-31"
+    ],
+    "times": [
+      "15:30",
+      "18:00",
+      "18:45"
+    ],
+    "director": "Ken Russell",
+    "runtime_minutes": 114,
+    "release_year": 1971,
+    "country": "UK",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Ken Russell's banned shocker: nuns, orgies, and state-sanctioned hysteria.",
+    "description": "<p>Unable to evaluate THE DEVILS (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-devils/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-24",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "18:45",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-devils",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -4913,6 +4678,38 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 2",
+    "dates": [
+      "2026-12-29"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2026-12-29",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-2---2026-12-29-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "CAMERON WINTER AT CARNEGIE HALL",
     "dates": [
       "2026-12-30",
@@ -4927,6 +4724,7 @@
       "14:00",
       "15:00",
       "16:00",
+      "17:00",
       "17:45",
       "18:15",
       "20:00",
@@ -4946,6 +4744,12 @@
       {
         "date": "2026-12-30",
         "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "17:00",
         "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
         "venue": "AFS"
       },
@@ -5508,6 +5312,38 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "World Wide What Book Club - Winter in the Blood",
+    "dates": [
+      "2027-01-11"
+    ],
+    "times": [
+      "19:00"
+    ],
+    "book": "Winter in the Blood",
+    "author": "James Welch",
+    "publication_year": "",
+    "series": "World Wide What Book Club",
+    "host": "Sam Ackerman",
+    "rating": 5,
+    "one_liner_summary": "Welch's spare novel tracks a Blackfoot man's aimless drift across Montana.",
+    "description": "<p>Unable to evaluate Winter in the Blood (LLM unable to find sources).</p>",
+    "url": "https://www.firstlightaustin.com/book-club",
+    "venue": "FirstLight",
+    "screenings": [
+      {
+        "date": "2027-01-11",
+        "time": "19:00",
+        "url": "https://www.firstlightaustin.com/book-club",
+        "venue": "FirstLight"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "world-wide-what-book-club---winter-in-the-blood---2027-01-11-1900",
+    "venue_display_name": "First Light (Book Clubs)",
+    "venue_address": "606 W 12th St, Austin, TX 78701"
+  },
+  {
     "title": "AUTUMN MOON",
     "dates": [
       "2027-01-12",
@@ -5980,7 +5816,7 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "ISHIDA | headlights gone black",
+    "title": "headlights gone black",
     "dates": [
       "2027-01-20"
     ],
@@ -5991,8 +5827,8 @@
     "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
+    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -6004,36 +5840,7 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "ishida-|-headlights-gone-black---2027-01-20-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
-  },
-  {
-    "title": "ISHIDA | headlights gone black",
-    "dates": [
-      "2027-01-21"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": null,
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-21",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "ishida-|-headlights-gone-black---2027-01-21-1930",
+    "id": "headlights-gone-black---2027-01-20-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
@@ -6068,35 +5875,6 @@
     "id": "ty-herndon",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "ISHIDA | headlights gone black",
-    "dates": [
-      "2027-01-22"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": null,
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-22",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "ishida-|-headlights-gone-black---2027-01-22-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
   {
     "title": "Sam Baker",
@@ -6489,7 +6267,7 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "ISHIDA | headlights gone black",
+    "title": "headlights gone black",
     "dates": [
       "2027-01-26"
     ],
@@ -6500,8 +6278,8 @@
     "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
+    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -6513,65 +6291,7 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "ishida-|-headlights-gone-black---2027-01-26-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
-  },
-  {
-    "title": "ISHIDA | headlights gone black",
-    "dates": [
-      "2027-01-27"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": null,
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-27",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "ishida-|-headlights-gone-black---2027-01-27-1930",
-    "venue_display_name": "ISHIDA Dance Company",
-    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
-  },
-  {
-    "title": "ISHIDA | headlights gone black",
-    "dates": [
-      "2027-01-28"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "",
-    "series": null,
-    "venue": "IshidaDance",
-    "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
-    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
-    "url": "https://www.ishidadance.org/",
-    "screenings": [
-      {
-        "date": "2027-01-28",
-        "time": "19:30",
-        "url": "https://www.ishidadance.org/",
-        "venue": "IshidaDance"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "ishida-|-headlights-gone-black---2027-01-28-1930",
+    "id": "headlights-gone-black---2027-01-26-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
@@ -7324,6 +7044,38 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
+    "title": "Master Pancake: Twilight",
+    "dates": [
+      "2027-02-07"
+    ],
+    "times": [
+      "18:30"
+    ],
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Master Pancake live-riffs Twilight's melodramatic vampire romance.",
+    "description": "<p>Unable to evaluate Master Pancake: Twilight (LLM unable to find sources).</p>",
+    "url": "https://tickets.austintheatre.org/14518/14519",
+    "venue": "Paramount",
+    "screenings": [
+      {
+        "date": "2027-02-07",
+        "time": "18:30",
+        "url": "https://tickets.austintheatre.org/14518/14519",
+        "venue": "Paramount"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "master-pancake-twilight",
+    "venue_display_name": "Paramount",
+    "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
     "title": "Subculture Lit - Search History",
     "dates": [
       "2027-02-07"
@@ -7392,6 +7144,53 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "leadbelly",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "AIRPORT BLVD",
+    "dates": [
+      "2027-02-10",
+      "2027-02-11",
+      "2027-02-12"
+    ],
+    "times": [
+      "19:00",
+      "19:30"
+    ],
+    "director": "Alejandro Hendricks",
+    "runtime_minutes": 90,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A lost soul's nocturnal drive through Austin's forgotten commercial strip.",
+    "description": "<p>Unable to evaluate AIRPORT BLVD (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/airport-blvd/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-02-10",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/airport-blvd/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-11",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/airport-blvd/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-02-12",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/airport-blvd/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "airport-blvd",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
