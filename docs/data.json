@@ -1828,6 +1828,38 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
+    "title": "The Table is Set",
+    "dates": [
+      "2026-11-20"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2026-12-19",
+    "artist": "Kate LeSueur",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "MarthasContemporary",
+    "rating": 5,
+    "one_liner_summary": "A table set with objects, but the meaning remains elusive.",
+    "description": "<p>Unable to evaluate exhibition The Table is Set (LLM unable to find sources).</p>",
+    "url": "https://marthas.gallery/exhibitions",
+    "screenings": [
+      {
+        "date": "2026-11-20",
+        "time": "12:00",
+        "url": "https://marthas.gallery/exhibitions",
+        "venue": "MarthasContemporary"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "the-table-is-set---2026-11-20-1200",
+    "venue_display_name": "Martha's Contemporary",
+    "venue_address": "4115 Guadalupe St, Austin, TX 78751"
+  },
+  {
     "title": "Holbrook Organ Series | Chris Oelkers",
     "dates": [
       "2026-11-20"
@@ -1957,6 +1989,74 @@
     "id": "last-light---2026-12-04-1200",
     "venue_display_name": "ICOSA Collective",
     "venue_address": "916 Springdale Rd, Building 2 #102, Austin, TX 78702"
+  },
+  {
+    "title": "Alicia Eggert: Time Will Tell",
+    "dates": [
+      "2026-12-04"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2027-01-16",
+    "artist": "",
+    "artists": [
+      "Alicia Eggert"
+    ],
+    "medium": "",
+    "series": "",
+    "venue": "IvesterContemporary",
+    "rating": 5,
+    "one_liner_summary": "Alicia Eggert\u2019s neon clocks and text works question time\u2019s passage and meaning.",
+    "description": "<p>Unable to evaluate exhibition Alicia Eggert: Time Will Tell (LLM unable to find sources).</p>",
+    "url": "https://ivestercontemporary.com/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-12-04",
+        "time": "12:00",
+        "url": "https://ivestercontemporary.com/exhibitions/",
+        "venue": "IvesterContemporary"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "alicia-eggert-time-will-tell---2026-12-04-1200",
+    "venue_display_name": "Ivester Contemporary",
+    "venue_address": "916 Springdale Rd, Building 2 Suite 107, Austin, TX 78702"
+  },
+  {
+    "title": "Antonio Lechuga: What is Found Underneath",
+    "dates": [
+      "2026-12-04"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2027-01-16",
+    "artist": "",
+    "artists": [
+      "Antonio Lechuga"
+    ],
+    "medium": "",
+    "series": "",
+    "venue": "IvesterContemporary",
+    "rating": 5,
+    "one_liner_summary": "Antonio Lechuga uncovers buried narratives beneath everyday surfaces.",
+    "description": "<p>Unable to evaluate exhibition Antonio Lechuga: What is Found Underneath (LLM unable to find sources).</p>",
+    "url": "https://ivestercontemporary.com/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-12-04",
+        "time": "12:00",
+        "url": "https://ivestercontemporary.com/exhibitions/",
+        "venue": "IvesterContemporary"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "antonio-lechuga-what-is-found-underneath---2026-12-04-1200",
+    "venue_display_name": "Ivester Contemporary",
+    "venue_address": "916 Springdale Rd, Building 2 Suite 107, Austin, TX 78702"
   },
   {
     "title": "HUNDREDS OF BEAVERS",
@@ -3064,7 +3164,7 @@
     "artist": "",
     "artists": "",
     "medium": "",
-    "series": "",
+    "series": null,
     "venue": "MassGallery",
     "rating": 5,
     "one_liner_summary": "Female bodybuilders flex against gendered expectations in vintage muscle photography.",
@@ -5325,7 +5425,7 @@
     "series": "World Wide What Book Club",
     "host": "Sam Ackerman",
     "rating": 5,
-    "one_liner_summary": "Welch's spare novel tracks a Blackfoot man's aimless drift across Montana.",
+    "one_liner_summary": "Welch's spare novel tracks a Blackfeet man's drift through Montana barrooms.",
     "description": "<p>Unable to evaluate Winter in the Blood (LLM unable to find sources).</p>",
     "url": "https://www.firstlightaustin.com/book-club",
     "venue": "FirstLight",
@@ -5816,7 +5916,7 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "headlights gone black",
+    "title": "ISHIDA | headlights gone black",
     "dates": [
       "2027-01-20"
     ],
@@ -5827,8 +5927,8 @@
     "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
-    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -5840,7 +5940,36 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "headlights-gone-black---2027-01-20-1930",
+    "id": "ishida-|-headlights-gone-black---2027-01-20-1930",
+    "venue_display_name": "ISHIDA Dance Company",
+    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
+  },
+  {
+    "title": "ISHIDA | headlights gone black",
+    "dates": [
+      "2027-01-21"
+    ],
+    "times": [
+      "19:30"
+    ],
+    "program": "",
+    "series": null,
+    "venue": "IshidaDance",
+    "rating": 5,
+    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
+    "url": "https://www.ishidadance.org/",
+    "screenings": [
+      {
+        "date": "2027-01-21",
+        "time": "19:30",
+        "url": "https://www.ishidadance.org/",
+        "venue": "IshidaDance"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "ishida-|-headlights-gone-black---2027-01-21-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
@@ -5875,6 +6004,35 @@
     "id": "ty-herndon",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "ISHIDA | headlights gone black",
+    "dates": [
+      "2027-01-22"
+    ],
+    "times": [
+      "19:30"
+    ],
+    "program": "",
+    "series": null,
+    "venue": "IshidaDance",
+    "rating": 5,
+    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
+    "url": "https://www.ishidadance.org/",
+    "screenings": [
+      {
+        "date": "2027-01-22",
+        "time": "19:30",
+        "url": "https://www.ishidadance.org/",
+        "venue": "IshidaDance"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "ishida-|-headlights-gone-black---2027-01-22-1930",
+    "venue_display_name": "ISHIDA Dance Company",
+    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
   {
     "title": "Sam Baker",
@@ -6267,7 +6425,7 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "headlights gone black",
+    "title": "ISHIDA | headlights gone black",
     "dates": [
       "2027-01-26"
     ],
@@ -6278,8 +6436,8 @@
     "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's \"headlights gone black\" \u2014 a dark, abstract journey through motion and shadow.",
-    "description": "<p>Unable to evaluate dance performance headlights gone black (LLM unable to find sources).</p>",
+    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
       {
@@ -6291,7 +6449,65 @@
     ],
     "review_confidence": "unknown",
     "type": "dance",
-    "id": "headlights-gone-black---2027-01-26-1930",
+    "id": "ishida-|-headlights-gone-black---2027-01-26-1930",
+    "venue_display_name": "ISHIDA Dance Company",
+    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
+  },
+  {
+    "title": "ISHIDA | headlights gone black",
+    "dates": [
+      "2027-01-27"
+    ],
+    "times": [
+      "19:30"
+    ],
+    "program": "",
+    "series": null,
+    "venue": "IshidaDance",
+    "rating": 5,
+    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
+    "url": "https://www.ishidadance.org/",
+    "screenings": [
+      {
+        "date": "2027-01-27",
+        "time": "19:30",
+        "url": "https://www.ishidadance.org/",
+        "venue": "IshidaDance"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "ishida-|-headlights-gone-black---2027-01-27-1930",
+    "venue_display_name": "ISHIDA Dance Company",
+    "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
+  },
+  {
+    "title": "ISHIDA | headlights gone black",
+    "dates": [
+      "2027-01-28"
+    ],
+    "times": [
+      "19:30"
+    ],
+    "program": "",
+    "series": null,
+    "venue": "IshidaDance",
+    "rating": 5,
+    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
+    "url": "https://www.ishidadance.org/",
+    "screenings": [
+      {
+        "date": "2027-01-28",
+        "time": "19:30",
+        "url": "https://www.ishidadance.org/",
+        "venue": "IshidaDance"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "ishida-|-headlights-gone-black---2027-01-28-1930",
     "venue_display_name": "ISHIDA Dance Company",
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
@@ -7057,7 +7273,7 @@
     "country": "USA",
     "language": "English",
     "rating": 5,
-    "one_liner_summary": "Master Pancake live-riffs Twilight's melodramatic vampire romance.",
+    "one_liner_summary": "Comedic roasting of the vampire romance with live audience interaction.",
     "description": "<p>Unable to evaluate Master Pancake: Twilight (LLM unable to find sources).</p>",
     "url": "https://tickets.austintheatre.org/14518/14519",
     "venue": "Paramount",
@@ -8390,7 +8606,8 @@
   {
     "title": "Henry Rollins",
     "dates": [
-      "2027-03-08"
+      "2027-03-08",
+      "2027-03-09"
     ],
     "times": [
       "19:00"
@@ -8410,6 +8627,12 @@
         "date": "2027-03-08",
         "time": "19:00",
         "url": "https://tickets.austintheatre.org/14500/14501",
+        "venue": "Paramount"
+      },
+      {
+        "date": "2027-03-09",
+        "time": "19:00",
+        "url": "https://tickets.austintheatre.org/14500/14534",
         "venue": "Paramount"
       }
     ],
