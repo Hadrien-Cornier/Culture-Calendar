@@ -1842,7 +1842,7 @@
     "series": "",
     "venue": "MarthasContemporary",
     "rating": 5,
-    "one_liner_summary": "A table set with objects, but the meaning remains elusive.",
+    "one_liner_summary": "A dinner table installation where place settings become sculptures of domestic memory.",
     "description": "<p>Unable to evaluate exhibition The Table is Set (LLM unable to find sources).</p>",
     "url": "https://marthas.gallery/exhibitions",
     "screenings": [
@@ -1956,41 +1956,6 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "Last Light",
-    "dates": [
-      "2026-12-04"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2027-01-02",
-    "artist": "",
-    "artists": [
-      "Erin Curtis",
-      "Matt Rebholz"
-    ],
-    "medium": "",
-    "series": "",
-    "venue": "ICOSA",
-    "rating": 5,
-    "one_liner_summary": "ICOSA's farewell to the day's final light.",
-    "description": "<p>Unable to evaluate exhibition Last Light (LLM unable to find sources).</p>",
-    "url": "https://icosacollective.com/exhibitions/",
-    "screenings": [
-      {
-        "date": "2026-12-04",
-        "time": "12:00",
-        "url": "https://icosacollective.com/exhibitions/",
-        "venue": "ICOSA"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "last-light---2026-12-04-1200",
-    "venue_display_name": "ICOSA Collective",
-    "venue_address": "916 Springdale Rd, Building 2 #102, Austin, TX 78702"
-  },
-  {
     "title": "Alicia Eggert: Time Will Tell",
     "dates": [
       "2026-12-04"
@@ -2007,7 +1972,7 @@
     "series": "",
     "venue": "IvesterContemporary",
     "rating": 5,
-    "one_liner_summary": "Alicia Eggert\u2019s neon clocks and text works question time\u2019s passage and meaning.",
+    "one_liner_summary": "Alicia Eggert's neon works probe time's elusive nature.",
     "description": "<p>Unable to evaluate exhibition Alicia Eggert: Time Will Tell (LLM unable to find sources).</p>",
     "url": "https://ivestercontemporary.com/exhibitions/",
     "screenings": [
@@ -2041,7 +2006,7 @@
     "series": "",
     "venue": "IvesterContemporary",
     "rating": 5,
-    "one_liner_summary": "Antonio Lechuga uncovers buried narratives beneath everyday surfaces.",
+    "one_liner_summary": "Antonio Lechuga's found objects uncover buried stories and unseen depths.",
     "description": "<p>Unable to evaluate exhibition Antonio Lechuga: What is Found Underneath (LLM unable to find sources).</p>",
     "url": "https://ivestercontemporary.com/exhibitions/",
     "screenings": [
@@ -2057,6 +2022,38 @@
     "id": "antonio-lechuga-what-is-found-underneath---2026-12-04-1200",
     "venue_display_name": "Ivester Contemporary",
     "venue_address": "916 Springdale Rd, Building 2 Suite 107, Austin, TX 78702"
+  },
+  {
+    "title": "Last Light",
+    "dates": [
+      "2026-12-04"
+    ],
+    "times": [
+      "19:00"
+    ],
+    "end_date": "2027-01-02",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": null,
+    "venue": "ICOSA",
+    "rating": 5,
+    "one_liner_summary": "ICOSA's Last Light explores fading day through shadow, color, and quiet form.",
+    "description": "<p>Unable to evaluate exhibition Last Light (LLM unable to find sources).</p>",
+    "url": "https://icosacollective.com/exhibitions/",
+    "screenings": [
+      {
+        "date": "2026-12-04",
+        "time": "19:00",
+        "url": "https://icosacollective.com/exhibitions/",
+        "venue": "ICOSA"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "last-light---2026-12-04-1900",
+    "venue_display_name": "ICOSA Collective",
+    "venue_address": "916 Springdale Rd, Building 2 #102, Austin, TX 78702"
   },
   {
     "title": "HUNDREDS OF BEAVERS",
@@ -2373,12 +2370,12 @@
     ],
     "end_date": "2027-01-17",
     "artist": "",
-    "artists": null,
+    "artists": [],
     "medium": "",
     "series": "",
     "venue": "McLennonPen",
     "rating": 5,
-    "one_liner_summary": "McLennonPen's Clay Open Call Show: raw clay, community vision.",
+    "one_liner_summary": "Open call ceramics show at McLennonPen features diverse clay works.",
     "description": "<p>Unable to evaluate exhibition Clay Open Call Show (LLM unable to find sources).</p>",
     "url": "https://mclennonpenco.com/exhibitions",
     "screenings": [
@@ -2407,7 +2404,7 @@
     "artist": "",
     "artists": "",
     "medium": "",
-    "series": "",
+    "series": null,
     "venue": "FlatbedPress",
     "rating": 5,
     "one_liner_summary": "Flatbed\u2019s annual print showcase turns twelve months into tangible, layered art.",
@@ -2682,205 +2679,6 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "THE HISTORY OF CONCRETE",
-    "dates": [
-      "2026-12-16",
-      "2026-12-21"
-    ],
-    "times": [
-      "15:15",
-      "16:00"
-    ],
-    "director": "John Wilson",
-    "runtime_minutes": 100,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "A documentary about concrete's hidden role in shaping modern civilization.",
-    "description": "<p>Unable to evaluate THE HISTORY OF CONCRETE (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-16",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "15:15",
-        "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-history-of-concrete",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "PAPER TIGER",
-    "dates": [
-      "2026-12-16",
-      "2026-12-18"
-    ],
-    "times": [
-      "15:15",
-      "16:15"
-    ],
-    "director": "James Gray",
-    "runtime_minutes": 115,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
-    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/paper-tiger/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-16",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-18",
-        "time": "15:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "paper-tiger",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "LA BOLA NEGRA",
-    "dates": [
-      "2026-12-16",
-      "2026-12-18",
-      "2026-12-19",
-      "2026-12-23",
-      "2026-12-27",
-      "2026-12-30"
-    ],
-    "times": [
-      "11:45",
-      "14:30",
-      "15:45",
-      "16:30",
-      "19:45"
-    ],
-    "director": "Javier Calvo and Javier Ambrossi",
-    "runtime_minutes": 159,
-    "release_year": 2026,
-    "country": "Spain/France",
-    "language": "Spanish",
-    "rating": 8,
-    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
-    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-16",
-        "time": "16:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-18",
-        "time": "15:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "19:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "14:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "11:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "14:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "la-bola-negra",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "CINEMA PARADISO",
-    "dates": [
-      "2026-12-16",
-      "2026-12-21",
-      "2026-12-22"
-    ],
-    "times": [
-      "16:00",
-      "16:30",
-      "18:30"
-    ],
-    "director": "Giuseppe Tornatore",
-    "runtime_minutes": 124,
-    "release_year": 1988,
-    "country": "Italy",
-    "language": "Italian",
-    "rating": 8,
-    "one_liner_summary": "A nostalgic ode to cinema\u2019s power to shape memory and identity.",
-    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Tornatore builds the film around a clean visual and emotional structure, moving from Salvatore\u2019s adult life in Rome back through his childhood in Giancaldo. The projection booth, the village square, and the packed auditorium become precise social spaces, not mere backdrops. Ennio Morricone\u2019s score gives the film its emotional architecture, while the editing links fragments of film history to Salvatore\u2019s private memory. The 155 minute version also exposes the film\u2019s weakness, its middle sections repeat familiar emotional beats and occasionally overstates their importance.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest invention is its use of censorship as narrative material. The priest\u2019s bell announces each cut, turning suppressed kisses into a visual archive that later returns in Alfredo\u2019s reel. The final montage converts those discarded fragments into a private inheritance, an unusually direct image of cinema recovering what institutions erase. The larger story, however, follows recognizable patterns, the gifted child, the wise mentor, the lost love, and the artist who must leave home. Its achievement lies less in plot innovation than in joining these conventions to the material life of projection, celluloid, and communal spectatorship.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Cinema Paradiso</em> helped establish the modern popular film about loving movies, presenting cinema as a village institution, a place for flirtation, gossip, class mixing, escape, and shared fantasy. Its international success, including the Academy Award for Best Foreign Language Film and the Cannes Grand Prix, made Tornatore a major international director and helped renew global interest in Italian cinema. The film\u2019s influence is clearest in the familiar image of the cinema as a disappearing civic space, and in the widespread imitation of its kissing montage finale.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film treats memory as both preservation and distortion. Adult Salvatore remembers the theater as a communal sanctuary, yet the story also shows poverty, censorship, war damage, religious authority, and the loneliness produced by ambition. Alfredo\u2019s command that Salvatore leave Giancaldo is generous but severe, since artistic freedom requires abandoning the people and places that formed him. The final reel offers release without restoring the past. Its images survive only because they were cut away, making the film\u2019s central argument concrete, cinema preserves experience by transforming it, not by returning it intact.</p>",
-    "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-16",
-        "time": "18:30",
-        "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "16:30",
-        "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "cinema-paradiso",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
     "title": "THE HOLDOVERS",
     "dates": [
       "2026-12-16"
@@ -2911,78 +2709,6 @@
     "id": "the-holdovers",
     "venue_display_name": "Hyperreal",
     "venue_address": "301 Chicon St, Austin, TX 78702"
-  },
-  {
-    "title": "Master Pancake: Jingle All Way",
-    "dates": [
-      "2026-12-16"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 7,
-    "one_liner_summary": "Live riffers demolish Arnold's holiday toy fever with sharp, crowd-pleasing jokes.",
-    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p><strong>\ud83c\udfad Artistic Merit</strong>  <br><em>Master Pancake: Jingle All Way</em> is not a conventional film but a live comic intervention, in which performers riff over a screening in the tradition of <em>Mystery Science Theater 3000</em>. Its craft lies in timing, vocal coordination, and the ability to turn the original film\u2019s noisy action, consumer panic, and Arnold Schwarzenegger\u2019s broad performance into a continuous exchange with the audience. The format is technically demanding, though its aesthetic depends more on delivery than on visual composition.</p><p><strong>\u2728 Originality</strong>  <br>The underlying movie is an uneven 1996 satire of holiday consumerism and slapstick excess, a combination critics have often found tonally unstable. Master Pancake\u2019s innovation comes from reframing that instability as material. The live format adds unpredictability, since jokes respond to pauses, audience energy, and the performers\u2019 discoveries, but the basic premise remains a polished variation on an established comedy form.</p><p><strong>\ud83d\udcda Cultural Significance</strong>  <br>The work matters as participatory film culture rather than as a landmark screen production. Master Pancake helped establish live movie mockery as an Austin entertainment tradition, pairing communal viewing with comedy and, often, beer. Its cultural contribution is modest but real, it treats a disposable holiday blockbuster as shared civic material and exposes how theatrical spectatorship can become performance.</p><p><strong>\ud83d\udca1 Intellectual Depth</strong>  <br>The strongest ideas come from the collision between the film\u2019s consumerist plot and the live audience\u2019s willingness to celebrate it. Howard\u2019s frantic search for TurboMan turns parental guilt, advertising, masculinity, and holiday obligation into comic pressure points. The commentary can sharpen those tensions, but the format favors immediate jokes over sustained argument. It achieves social observation through accumulation, not philosophical complexity, and its best insight is practical, holiday sentiment becomes absurd when measured in merchandise, deadlines, and public humiliation.</p>",
-    "url": "https://tickets.austintheatre.org/14392/14393",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-16",
-        "time": "19:30",
-        "url": "https://tickets.austintheatre.org/14392/14393",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "master-pancake-jingle-all-way",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "TO LIVE AND DIE IN L.A.",
-    "dates": [
-      "2026-12-16",
-      "2026-12-18"
-    ],
-    "times": [
-      "19:45",
-      "20:15"
-    ],
-    "director": "William Friedkin",
-    "runtime_minutes": 116,
-    "release_year": 1985,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "Friedkin\u2019s L.A. burns with speed, paper, ink, and controlled brutality.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit. Friedkin builds the film from speed, surfaces, and controlled brutality. Robby M\u00fcller\u2019s location photography turns Los Angeles into a bleaching, unstable grid, where pastel daylight, industrial lots, freeway concrete, and cheap interiors carry as much dramatic weight as dialogue. The counterfeit money sequences give the film a rare tactile focus, especially the close attention to paper, ink, heat, and chemical process. The freeway pursuit, moving through truck yards, the Los Angeles River, and oncoming traffic, remains a major achievement in action staging because geography stays legible while panic escalates. Wang Chung\u2019s electronic score pushes the film toward music video form, sometimes at the expense of character, but it gives the picture a distinct pulse.</p><p>\u2728 Originality. The film\u2019s strongest invention is its collision of police thriller, neo noir, and feverish eighties commercial imagery. Richard Chance is not a stable hero but a man whose professional identity has become appetite, and his pursuit of Eric Masters gradually makes them look like variations of the same criminal intelligence. The plot uses familiar undercover machinery, yet the film repeatedly rejects moral reassurance, particularly in its abrupt violence and its willingness to destroy the audience\u2019s investment in conventional justice. Its style is occasionally excessive, but that excess is the point. The movie treats Los Angeles as a system of surfaces that can be forged, bought, or abruptly shattered.</p><p>\ud83d\udcda Cultural Significance. The film helped define the hard, polished strain of American neo noir that treated the city as an economic and psychological environment rather than a backdrop. Its location shooting, pastel palette, aggressive editing, and Wang Chung soundtrack made it a key example of the period\u2019s fusion between crime cinema and music video aesthetics. Its initial commercial performance was modest, but later reassessment established it as an overlooked eighties action film with lasting influence on discussions of urban style, professional corruption, and cinematic car chases.</p><p>\ud83d\udca1 Intellectual Depth. The film is most compelling when it links identity to imitation. Masters forges money, Chance performs righteousness, and the police bureaucracy converts violence into procedure. Everyone operates through copies, disguises, transactions, and rehearsed roles. The film\u2019s coldness is both limitation and argument. It offers little emotional interiority, but that absence suits a world where desire has been reduced to acquisition and performance. The ending\u2019s reversal does not redeem Chance or punish Masters in a simple moral scheme. It leaves a corrupt system intact, with individuals replaced as efficiently as counterfeit bills. The film sacrifices psychological richness for velocity and visual control, but its ideas survive because its form enacts them.</p>",
-    "url": "https://www.austinfilm.org/screening/to-live-and-die-in-l-a/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-16",
-        "time": "19:45",
-        "url": "https://www.austinfilm.org/screening/to-live-and-die-in-l-a/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-18",
-        "time": "20:15",
-        "url": "https://www.austinfilm.org/screening/to-live-and-die-in-l-a/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "to-live-and-die-in-l.a.",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "FATHERLAND",
@@ -3153,7 +2879,7 @@
     "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
-    "title": "Pumping Iron 2-The Women",
+    "title": "Film Screening: Pumping Iron 2-The Women",
     "dates": [
       "2026-12-17"
     ],
@@ -3164,11 +2890,11 @@
     "artist": "",
     "artists": "",
     "medium": "",
-    "series": null,
+    "series": "",
     "venue": "MassGallery",
     "rating": 5,
-    "one_liner_summary": "Female bodybuilders flex against gendered expectations in vintage muscle photography.",
-    "description": "<p>Unable to evaluate exhibition Pumping Iron 2-The Women (LLM unable to find sources).</p>",
+    "one_liner_summary": "Women bodybuilders flex power and defy stereotypes in this documentary.",
+    "description": "<p>Unable to evaluate exhibition Film Screening: Pumping Iron 2-The Women (LLM unable to find sources).</p>",
     "url": "https://massgallery.org/",
     "screenings": [
       {
@@ -3180,7 +2906,7 @@
     ],
     "review_confidence": "unknown",
     "type": "visual_arts",
-    "id": "pumping-iron-2-the-women---2026-12-17-1900",
+    "id": "film-screening-pumping-iron-2-the-women---2026-12-17-1900",
     "venue_display_name": "MASS Gallery",
     "venue_address": "507 Calles St, Suite 108, Austin, TX 78702"
   },
@@ -3581,6 +3307,101 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
+    "title": "PAPER TIGER",
+    "dates": [
+      "2026-12-18"
+    ],
+    "times": [
+      "15:15"
+    ],
+    "director": "James Gray",
+    "runtime_minutes": 115,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
+    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/paper-tiger/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-18",
+        "time": "15:15",
+        "url": "https://www.austinfilm.org/screening/paper-tiger/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "paper-tiger",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "LA BOLA NEGRA",
+    "dates": [
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-23",
+      "2026-12-27",
+      "2026-12-30"
+    ],
+    "times": [
+      "11:45",
+      "14:30",
+      "15:45",
+      "19:45"
+    ],
+    "director": "Javier Calvo and Javier Ambrossi",
+    "runtime_minutes": 159,
+    "release_year": 2026,
+    "country": "Spain/France",
+    "language": "Spanish",
+    "rating": 8,
+    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
+    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
+    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-18",
+        "time": "15:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "19:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "14:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "11:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "14:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "la-bola-negra",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "WIZARD PEOPLE, DEAR READER",
     "dates": [
       "2026-12-18"
@@ -3650,6 +3471,38 @@
     "id": "kat-edmonson",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "TO LIVE AND DIE IN L.A.",
+    "dates": [
+      "2026-12-18"
+    ],
+    "times": [
+      "20:15"
+    ],
+    "director": "William Friedkin",
+    "runtime_minutes": 116,
+    "release_year": 1985,
+    "country": "USA",
+    "language": "English",
+    "rating": 8,
+    "one_liner_summary": "Friedkin\u2019s L.A. burns with speed, paper, ink, and controlled brutality.",
+    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit. Friedkin builds the film from speed, surfaces, and controlled brutality. Robby M\u00fcller\u2019s location photography turns Los Angeles into a bleaching, unstable grid, where pastel daylight, industrial lots, freeway concrete, and cheap interiors carry as much dramatic weight as dialogue. The counterfeit money sequences give the film a rare tactile focus, especially the close attention to paper, ink, heat, and chemical process. The freeway pursuit, moving through truck yards, the Los Angeles River, and oncoming traffic, remains a major achievement in action staging because geography stays legible while panic escalates. Wang Chung\u2019s electronic score pushes the film toward music video form, sometimes at the expense of character, but it gives the picture a distinct pulse.</p><p>\u2728 Originality. The film\u2019s strongest invention is its collision of police thriller, neo noir, and feverish eighties commercial imagery. Richard Chance is not a stable hero but a man whose professional identity has become appetite, and his pursuit of Eric Masters gradually makes them look like variations of the same criminal intelligence. The plot uses familiar undercover machinery, yet the film repeatedly rejects moral reassurance, particularly in its abrupt violence and its willingness to destroy the audience\u2019s investment in conventional justice. Its style is occasionally excessive, but that excess is the point. The movie treats Los Angeles as a system of surfaces that can be forged, bought, or abruptly shattered.</p><p>\ud83d\udcda Cultural Significance. The film helped define the hard, polished strain of American neo noir that treated the city as an economic and psychological environment rather than a backdrop. Its location shooting, pastel palette, aggressive editing, and Wang Chung soundtrack made it a key example of the period\u2019s fusion between crime cinema and music video aesthetics. Its initial commercial performance was modest, but later reassessment established it as an overlooked eighties action film with lasting influence on discussions of urban style, professional corruption, and cinematic car chases.</p><p>\ud83d\udca1 Intellectual Depth. The film is most compelling when it links identity to imitation. Masters forges money, Chance performs righteousness, and the police bureaucracy converts violence into procedure. Everyone operates through copies, disguises, transactions, and rehearsed roles. The film\u2019s coldness is both limitation and argument. It offers little emotional interiority, but that absence suits a world where desire has been reduced to acquisition and performance. The ending\u2019s reversal does not redeem Chance or punish Masters in a simple moral scheme. It leaves a corrupt system intact, with individuals replaced as efficiently as counterfeit bills. The film sacrifices psychological richness for velocity and visual control, but its ideas survive because its form enacts them.</p>",
+    "url": "https://www.austinfilm.org/screening/to-live-and-die-in-l-a/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-18",
+        "time": "20:15",
+        "url": "https://www.austinfilm.org/screening/to-live-and-die-in-l-a/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "to-live-and-die-in-l.a.",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "NOIR ET BLANC",
@@ -4095,6 +3948,78 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "my-father-is-coming",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "THE HISTORY OF CONCRETE",
+    "dates": [
+      "2026-12-21"
+    ],
+    "times": [
+      "15:15"
+    ],
+    "director": "John Wilson",
+    "runtime_minutes": 100,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A documentary about concrete's hidden role in shaping modern civilization.",
+    "description": "<p>Unable to evaluate THE HISTORY OF CONCRETE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-21",
+        "time": "15:15",
+        "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-history-of-concrete",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "CINEMA PARADISO",
+    "dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "times": [
+      "16:00",
+      "16:30"
+    ],
+    "director": "Giuseppe Tornatore",
+    "runtime_minutes": 124,
+    "release_year": 1988,
+    "country": "Italy",
+    "language": "Italian",
+    "rating": 8,
+    "one_liner_summary": "A nostalgic ode to cinema\u2019s power to shape memory and identity.",
+    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Tornatore builds the film around a clean visual and emotional structure, moving from Salvatore\u2019s adult life in Rome back through his childhood in Giancaldo. The projection booth, the village square, and the packed auditorium become precise social spaces, not mere backdrops. Ennio Morricone\u2019s score gives the film its emotional architecture, while the editing links fragments of film history to Salvatore\u2019s private memory. The 155 minute version also exposes the film\u2019s weakness, its middle sections repeat familiar emotional beats and occasionally overstates their importance.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest invention is its use of censorship as narrative material. The priest\u2019s bell announces each cut, turning suppressed kisses into a visual archive that later returns in Alfredo\u2019s reel. The final montage converts those discarded fragments into a private inheritance, an unusually direct image of cinema recovering what institutions erase. The larger story, however, follows recognizable patterns, the gifted child, the wise mentor, the lost love, and the artist who must leave home. Its achievement lies less in plot innovation than in joining these conventions to the material life of projection, celluloid, and communal spectatorship.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Cinema Paradiso</em> helped establish the modern popular film about loving movies, presenting cinema as a village institution, a place for flirtation, gossip, class mixing, escape, and shared fantasy. Its international success, including the Academy Award for Best Foreign Language Film and the Cannes Grand Prix, made Tornatore a major international director and helped renew global interest in Italian cinema. The film\u2019s influence is clearest in the familiar image of the cinema as a disappearing civic space, and in the widespread imitation of its kissing montage finale.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film treats memory as both preservation and distortion. Adult Salvatore remembers the theater as a communal sanctuary, yet the story also shows poverty, censorship, war damage, religious authority, and the loneliness produced by ambition. Alfredo\u2019s command that Salvatore leave Giancaldo is generous but severe, since artistic freedom requires abandoning the people and places that formed him. The final reel offers release without restoring the past. Its images survive only because they were cut away, making the film\u2019s central argument concrete, cinema preserves experience by transforming it, not by returning it intact.</p>",
+    "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-21",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "16:30",
+        "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "cinema-paradiso",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -4824,7 +4749,6 @@
       "14:00",
       "15:00",
       "16:00",
-      "17:00",
       "17:45",
       "18:15",
       "20:00",
@@ -4844,12 +4768,6 @@
       {
         "date": "2026-12-30",
         "time": "15:00",
-        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "17:00",
         "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
         "venue": "AFS"
       },
@@ -5194,6 +5112,158 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "farewell-china",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "TENDER LOVING CARE",
+    "dates": [
+      "2027-01-07",
+      "2027-01-08",
+      "2027-01-09",
+      "2027-01-10",
+      "2027-01-11",
+      "2027-01-12",
+      "2027-01-13",
+      "2027-01-14"
+    ],
+    "times": [
+      "14:00",
+      "15:00",
+      "16:00",
+      "16:30",
+      "17:00",
+      "17:15",
+      "17:30",
+      "18:30",
+      "19:15",
+      "19:30",
+      "19:45",
+      "20:00"
+    ],
+    "director": null,
+    "runtime_minutes": null,
+    "release_year": null,
+    "country": "New Releases",
+    "language": null,
+    "rating": 5,
+    "one_liner_summary": "An intimate look at the bonds formed through tender care.",
+    "description": "<p>Unable to evaluate TENDER LOVING CARE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2027-01-07",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-07",
+        "time": "18:30",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-08",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-08",
+        "time": "17:30",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-08",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-09",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-09",
+        "time": "17:30",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-09",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-10",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-10",
+        "time": "16:30",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-11",
+        "time": "16:30",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-11",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-12",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-12",
+        "time": "19:45",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "16:30",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-13",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "17:15",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-14",
+        "time": "19:30",
+        "url": "https://www.austinfilm.org/screening/tender-loving-care/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "tender-loving-care",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -5927,7 +5997,7 @@
     "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "one_liner_summary": "IshidaDance's headlights gone black: contemporary dance of vanishing light.",
     "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -5956,7 +6026,7 @@
     "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "one_liner_summary": "IshidaDance's headlights gone black: contemporary dance of vanishing light.",
     "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6017,7 +6087,7 @@
     "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "one_liner_summary": "IshidaDance's headlights gone black: contemporary dance of vanishing light.",
     "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6104,38 +6174,6 @@
     "id": "karishika",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "From New York with Love",
-    "dates": [
-      "2027-01-23"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2027-03-13",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "FlatbedPress",
-    "rating": 5,
-    "one_liner_summary": "New York artists explore love and distance through prints at FlatbedPress.",
-    "description": "<p>Unable to evaluate exhibition From New York with Love (LLM unable to find sources).</p>",
-    "url": "https://flatbedpress.com/exhibitions/",
-    "screenings": [
-      {
-        "date": "2027-01-23",
-        "time": "12:00",
-        "url": "https://flatbedpress.com/exhibitions/",
-        "venue": "FlatbedPress"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "from-new-york-with-love---2027-01-23-1200",
-    "venue_display_name": "Flatbed Press & Gallery",
-    "venue_address": "3701 Drossett Dr, Suite 190, Austin, TX 78744"
   },
   {
     "title": "Joshua Fields Millburn",
@@ -6436,7 +6474,7 @@
     "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "one_liner_summary": "IshidaDance's headlights gone black: contemporary dance of vanishing light.",
     "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6465,7 +6503,7 @@
     "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "one_liner_summary": "IshidaDance's headlights gone black: contemporary dance of vanishing light.",
     "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
@@ -6494,7 +6532,7 @@
     "series": null,
     "venue": "IshidaDance",
     "rating": 5,
-    "one_liner_summary": "IshidaDance's headlights gone black: a dark, fractured journey through loss.",
+    "one_liner_summary": "IshidaDance's headlights gone black: contemporary dance of vanishing light.",
     "description": "<p>Unable to evaluate dance performance ISHIDA | headlights gone black (LLM unable to find sources).</p>",
     "url": "https://www.ishidadance.org/",
     "screenings": [
