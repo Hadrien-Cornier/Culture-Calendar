@@ -2069,6 +2069,38 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
+    "title": "Clay Open Call Show",
+    "dates": [
+      "2026-12-12"
+    ],
+    "times": [
+      "12:00"
+    ],
+    "end_date": "2027-01-17",
+    "artist": "",
+    "artists": "",
+    "medium": "",
+    "series": "",
+    "venue": "McLennonPen",
+    "rating": 5,
+    "one_liner_summary": "Local ceramic artists exhibit works selected through open jury process.",
+    "description": "<p>Unable to evaluate exhibition Clay Open Call Show (LLM unable to find sources).</p>",
+    "url": "https://mclennonpenco.com/exhibitions",
+    "screenings": [
+      {
+        "date": "2026-12-12",
+        "time": "12:00",
+        "url": "https://mclennonpenco.com/exhibitions",
+        "venue": "McLennonPen"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "visual_arts",
+    "id": "clay-open-call-show---2026-12-12-1200",
+    "venue_display_name": "McLennon Pen Co. Gallery",
+    "venue_address": "1114 W 5th St, Suite 202, Austin, TX 78703"
+  },
+  {
     "title": "THE NUTCRACKER",
     "dates": [
       "2026-12-12"
@@ -2516,42 +2548,119 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "CLOSURE",
+    "title": "THE NUTCRACKER",
     "dates": [
-      "2026-12-19",
-      "2026-12-21"
+      "2026-12-19"
     ],
     "times": [
-      "13:30",
-      "19:00"
+      "14:00"
     ],
-    "director": "Michael Marczak",
-    "runtime_minutes": 105,
+    "program": "The 64th annual production of Austin's treasured holiday tradition is a dazzling spectacle filled with sparkling snowflakes, magic, and wonder. Follow Clara on her enchanting journey from a festive holiday party to the shimmering Land of Sweets, where she meets the dazzling Sugar Plum Fairy.",
+    "series": "Ballet Austin 2026/27 Season",
+    "venue": "BalletAustin",
+    "rating": 5,
+    "one_liner_summary": "Competent Nutcracker follows tradition with no fresh risks or interpretive leaps.",
+    "description": "<p>\u2605 <strong>Rating: 5/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong> \u2013 Ballet Austin's <em>Nutcracker</em> delivers competent execution of Tchaikovsky's score and standard choreography, with dancers hitting marks in the Sugar Plum Fairy's variation and the Waltz of the Flowers; technical precision holds steady, but lacks standout interpretive risks in Clara's journey or the battle scene.</p><p>\u2728 <strong>Originality</strong> \u2013 As a \"beloved holiday tradition,\" programming sticks to the 1892 Ivanov/Petipa template without fresh twists; no featured artist, composer innovations, or works beyond the familiar acts signal derivative repetition.</p><p>\ud83d\udcda <strong>Cultural Significance</strong> \u2013 Reinforces <em>The Nutcracker</em>'s role as annual ritual in American ballet seasons, drawing families to Austin's Long Center for Tchaikovsky's overture and divertissements; contributes reliably to holiday classical dance canon, not its evolution.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong> \u2013 Conveys basic contrasts of innocence versus enchantment through act one toys and act two confections; choreography and music prioritize spectacle over probing themes like maturation or fantasy's limits.</p><p><strong>Note on sources:</strong> Details draw from general <em>Nutcracker</em> conventions and Ballet Austin's seasonal billing, as no specific 2025/26 performance records, casts, or reviews exist yet; assessment reflects expected competence for this fixture.</p>",
+    "url": "https://balletaustin.org",
+    "screenings": [
+      {
+        "date": "2026-12-19",
+        "time": "14:00",
+        "url": "https://balletaustin.org",
+        "venue": "BalletAustin"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "the-nutcracker---2026-12-19-1400",
+    "venue_display_name": "Ballet Austin",
+    "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "FATHERLAND",
+    "dates": [
+      "2026-12-19",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-26",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-31"
+    ],
+    "times": [
+      "12:30",
+      "14:00",
+      "15:00",
+      "17:30",
+      "19:00",
+      "19:15",
+      "19:45",
+      "20:00"
+    ],
+    "director": "Pawe\u0142 Pawlikowski",
+    "runtime_minutes": 82,
     "release_year": 2026,
-    "country": "Poland",
-    "language": "Polish",
-    "rating": 8,
-    "one_liner_summary": "A drone\u2019s-eye view of grief: a father searches the Vistula for his missing son.",
-    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Micha\u0142 Marczak turns Daniel Dymi\u0144ski\u2019s search for his missing sixteen year old son into a carefully controlled hybrid of documentary, thriller, and family drama. The film\u2019s strongest formal choice is its attention to procedure, drones, GPS trackers, homemade devices, and repeated searches along the Vistula. These actions give grief a physical grammar. The river becomes both setting and antagonist, while surveillance footage and field searches create tension without relying on true crime sensationalism. The film\u2019s style occasionally calls attention to itself, weakening the connection between documentary subject and directorial flourish.</p><p>\u2728 <strong>Originality</strong>  <br>The premise is familiar, but the execution avoids the standard investigative structure. Rather than treating the disappearance as a puzzle with a decisive solution, Marczak studies the compulsive labor produced by uncertainty. Daniel\u2019s improvised technology and refusal to stop searching make the film unpredictable in emotional terms, even when the investigation yields little. Its central risk is aesthetic overstatement, as some formal flourishes seem designed to display technique rather than clarify experience.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film contributes to contemporary documentary cinema by refusing the commercial habits of true crime. Chris\u2019s disappearance remains central, but the film gives equal weight to the family\u2019s altered daily life and to the broader problem of how communities respond when official explanations fail. Its Polish setting, including Warsaw\u2019s Gda\u0144sk Bridge and the Vistula, grounds private grief in a recognizable social landscape. The film\u2019s festival reception and documentary prizes suggest meaningful critical impact, particularly for its cinematography and ethical treatment of the family.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br><em>CLOSURE</em> examines the contradiction within its title. Closure is presented not as resolution, but as a demand that reality may be unable to satisfy. Daniel\u2019s hope sustains his search while also delaying acceptance, making persistence both an act of love and a possible form of entrapment. The film\u2019s most serious insight is that grief does not always move toward knowledge or recovery. Sometimes it becomes a system of routines, instruments, and repeated gestures built around an absence that cannot answer back.</p>",
-    "url": "https://www.austinfilm.org/screening/closure/",
+    "country": "Poland/Germany/France",
+    "language": "Multiple Languages",
+    "rating": 7,
+    "one_liner_summary": "Pawlikowski\u2019s severe post-war father-daughter journey, framed in academy ratio.",
+    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pawlikowski\u2019s control remains formidable. \u0141ukasz \u017bal\u2019s academy ratio compositions turn bombed German streets, occupied checkpoints, and the black Buick into severe visual compartments. The father and daughter\u2019s journey gains force from pauses, clipped exchanges, and the contrast between Hanns Zischler\u2019s guarded Thomas Mann and Sandra H\u00fcller\u2019s more combustible Erika. The precision sometimes becomes overdetermined, with staged silences and elliptical transitions obscuring rather than sharpening the family conflict.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest idea is its fictionalized 1949 road trip, which makes Germany\u2019s political division a physical route and a family argument at once. Erika\u2019s identity as actress, writer, and rally driver gives the central relationship an unusual charge, while Mann\u2019s return from sixteen years of exile complicates the familiar homecoming narrative. Still, the film\u2019s formal austerity and postwar moral vocabulary belong recognizably to Pawlikowski, and its symbolic architecture occasionally feels inherited rather than discovered.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Fatherland</em> links private rupture to Germany\u2019s refusal to confront its recent crimes. Its movement from American occupied Frankfurt to Soviet controlled Weimar places competing political systems beside a shared national evasiveness. The film contributes to the postwar historical drama by treating artistic compromise, exile, and family loyalty as connected problems, though its impact is limited by the tendency to use history as an elegant setting for portentous conversations.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central question is not whether Thomas Mann belongs to Germany, but what return means after moral and familial exile. Thomas\u2019s public authority clashes with Erika\u2019s sharper impatience, exposing the cost of turning political judgment into literary stature. Their exchanges also test whether art can confront collective guilt without converting suffering into prestige. These ideas are substantial, but the screenplay leaves some psychological links too vague, so the film\u2019s intelligence is more visible in its structure and images than in fully developed character argument.</p><p><em>Fatherland</em> is a strong, disciplined film with an unusually intelligent premise and excellent performances. It falls short of exceptional status because its restraint sometimes hardens into distance, and its historical complexity is more asserted through composition than fully dramatized.</p>",
+    "url": "https://www.austinfilm.org/screening/fatherland/",
     "venue": "AFS",
     "screenings": [
       {
         "date": "2026-12-19",
-        "time": "13:30",
-        "url": "https://www.austinfilm.org/screening/closure/",
+        "time": "17:30",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
         "venue": "AFS"
       },
       {
         "date": "2026-12-21",
+        "time": "19:45",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-29",
         "time": "19:00",
-        "url": "https://www.austinfilm.org/screening/closure/",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "12:30",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
         "venue": "AFS"
       }
     ],
     "review_confidence": "unknown",
     "type": "movie",
-    "id": "closure",
+    "id": "fatherland",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -2603,12 +2712,6 @@
     "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
     "venue": "AFS",
     "screenings": [
-      {
-        "date": "2026-12-19",
-        "time": "14:00",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
       {
         "date": "2026-12-19",
         "time": "18:30",
@@ -2757,203 +2860,6 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "all-of-a-sudden",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE NUTCRACKER",
-    "dates": [
-      "2026-12-19"
-    ],
-    "times": [
-      "14:00"
-    ],
-    "program": "The 64th annual production of Austin's treasured holiday tradition is a dazzling spectacle filled with sparkling snowflakes, magic, and wonder. Follow Clara on her enchanting journey from a festive holiday party to the shimmering Land of Sweets, where she meets the dazzling Sugar Plum Fairy.",
-    "series": "Ballet Austin 2026/27 Season",
-    "venue": "BalletAustin",
-    "rating": 5,
-    "one_liner_summary": "Competent Nutcracker follows tradition with no fresh risks or interpretive leaps.",
-    "description": "<p>\u2605 <strong>Rating: 5/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong> \u2013 Ballet Austin's <em>Nutcracker</em> delivers competent execution of Tchaikovsky's score and standard choreography, with dancers hitting marks in the Sugar Plum Fairy's variation and the Waltz of the Flowers; technical precision holds steady, but lacks standout interpretive risks in Clara's journey or the battle scene.</p><p>\u2728 <strong>Originality</strong> \u2013 As a \"beloved holiday tradition,\" programming sticks to the 1892 Ivanov/Petipa template without fresh twists; no featured artist, composer innovations, or works beyond the familiar acts signal derivative repetition.</p><p>\ud83d\udcda <strong>Cultural Significance</strong> \u2013 Reinforces <em>The Nutcracker</em>'s role as annual ritual in American ballet seasons, drawing families to Austin's Long Center for Tchaikovsky's overture and divertissements; contributes reliably to holiday classical dance canon, not its evolution.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong> \u2013 Conveys basic contrasts of innocence versus enchantment through act one toys and act two confections; choreography and music prioritize spectacle over probing themes like maturation or fantasy's limits.</p><p><strong>Note on sources:</strong> Details draw from general <em>Nutcracker</em> conventions and Ballet Austin's seasonal billing, as no specific 2025/26 performance records, casts, or reviews exist yet; assessment reflects expected competence for this fixture.</p>",
-    "url": "https://balletaustin.org",
-    "screenings": [
-      {
-        "date": "2026-12-19",
-        "time": "14:00",
-        "url": "https://balletaustin.org",
-        "venue": "BalletAustin"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "the-nutcracker---2026-12-19-1400",
-    "venue_display_name": "Ballet Austin",
-    "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "MINOTAUR",
-    "dates": [
-      "2026-12-19",
-      "2026-12-24",
-      "2026-12-26"
-    ],
-    "times": [
-      "14:30",
-      "14:45",
-      "16:05"
-    ],
-    "director": "Andrey Zvyagintsev",
-    "runtime_minutes": 142,
-    "release_year": 2026,
-    "country": "France/Germany/Latvia",
-    "language": "Russian",
-    "rating": 5,
-    "one_liner_summary": "A labyrinthine Greek myth reimagined through experimental cinema at AFS.",
-    "description": "<p>Unable to evaluate MINOTAUR (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/minotaur/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-19",
-        "time": "14:30",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "14:45",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "16:05",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "minotaur",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "GENTLEMEN PREFER BLONDES",
-    "dates": [
-      "2026-12-19"
-    ],
-    "times": [
-      "16:15"
-    ],
-    "director": "Howard Hawks",
-    "runtime_minutes": 91,
-    "release_year": 1953,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "Hawks' comic machine: Monroe's airy diamonds, Russell's blunt earth.",
-    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Howard Hawks turns a thin backstage romance into a sharply engineered comic machine. The contrast between Jane Russell\u2019s blunt, physically grounded Dorothy and Marilyn Monroe\u2019s deliberately airy Lorelei gives every exchange a double rhythm, especially in the courtroom sequence and the scenes aboard ship. Technicolor, costume design, and choreography create an exact visual grammar of excess. Monroe\u2019s performance of \u201cDiamonds Are a Girl\u2019s Best Friend\u201d is the clearest achievement, using gesture, color, and calculated pauses to expose desire as both performance and economic strategy. The film\u2019s polish and comic timing justify a rating above 5.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s central invention is not its plot, which remains conventional, but its reversal of the conventional female comedy. Lorelei and Dorothy manipulate male vanity, money, and sexual expectation rather than merely endure them. \u201cAin\u2019t There Anyone Here for Love?\u201d turns a room of male athletes into a tableau of female spectatorship, while the two women\u2019s partnership proves more dependable than the romances surrounding them. The satire is uneven, and some musical numbers function as interruptions rather than dramatic developments, but the film\u2019s blend of glamour, erotic calculation, and female alliance remains unusually agile.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The movie became one of 1953\u2019s major box office successes and has retained an influence disproportionate to its simple story. Its most durable contribution is the image of Monroe\u2019s pink-gowned Lorelei, a performance that converted a studio musical number into a lasting piece of popular cinema. Beneath its period stereotypes, the film also mocks the assumption that women are passive objects. Lorelei understands that beauty is a marketable asset, then uses that knowledge to demand security in a social system that offers few alternatives.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film is not psychologically deep, but it is socially intelligent. Its jokes revolve around a hard premise, romance is inseparable from property, status, and negotiation. Lorelei\u2019s fixation on diamonds is comic on the surface, yet the script makes her logic difficult to dismiss, since wealth protects her from male instability. Dorothy\u2019s skepticism supplies the counterargument, but her eventual pairing with Ernie Malone does not erase the film\u2019s economic realism. Hawks keeps the ideas light, sometimes too light, but the tension between sexual display and financial independence gives the comedy more substance than its candy colored surface suggests.</p>",
-    "url": "https://www.austinfilm.org/screening/gentlemen-prefer-blondes/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-19",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/gentlemen-prefer-blondes/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "gentlemen-prefer-blondes",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "FATHERLAND",
-    "dates": [
-      "2026-12-19",
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-26",
-      "2026-12-28",
-      "2026-12-29",
-      "2026-12-31"
-    ],
-    "times": [
-      "12:30",
-      "14:00",
-      "15:00",
-      "17:30",
-      "19:00",
-      "19:15",
-      "19:45",
-      "20:00"
-    ],
-    "director": "Pawe\u0142 Pawlikowski",
-    "runtime_minutes": 82,
-    "release_year": 2026,
-    "country": "Poland/Germany/France",
-    "language": "Multiple Languages",
-    "rating": 7,
-    "one_liner_summary": "Pawlikowski\u2019s severe post-war father-daughter journey, framed in academy ratio.",
-    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pawlikowski\u2019s control remains formidable. \u0141ukasz \u017bal\u2019s academy ratio compositions turn bombed German streets, occupied checkpoints, and the black Buick into severe visual compartments. The father and daughter\u2019s journey gains force from pauses, clipped exchanges, and the contrast between Hanns Zischler\u2019s guarded Thomas Mann and Sandra H\u00fcller\u2019s more combustible Erika. The precision sometimes becomes overdetermined, with staged silences and elliptical transitions obscuring rather than sharpening the family conflict.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest idea is its fictionalized 1949 road trip, which makes Germany\u2019s political division a physical route and a family argument at once. Erika\u2019s identity as actress, writer, and rally driver gives the central relationship an unusual charge, while Mann\u2019s return from sixteen years of exile complicates the familiar homecoming narrative. Still, the film\u2019s formal austerity and postwar moral vocabulary belong recognizably to Pawlikowski, and its symbolic architecture occasionally feels inherited rather than discovered.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Fatherland</em> links private rupture to Germany\u2019s refusal to confront its recent crimes. Its movement from American occupied Frankfurt to Soviet controlled Weimar places competing political systems beside a shared national evasiveness. The film contributes to the postwar historical drama by treating artistic compromise, exile, and family loyalty as connected problems, though its impact is limited by the tendency to use history as an elegant setting for portentous conversations.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central question is not whether Thomas Mann belongs to Germany, but what return means after moral and familial exile. Thomas\u2019s public authority clashes with Erika\u2019s sharper impatience, exposing the cost of turning political judgment into literary stature. Their exchanges also test whether art can confront collective guilt without converting suffering into prestige. These ideas are substantial, but the screenplay leaves some psychological links too vague, so the film\u2019s intelligence is more visible in its structure and images than in fully developed character argument.</p><p><em>Fatherland</em> is a strong, disciplined film with an unusually intelligent premise and excellent performances. It falls short of exceptional status because its restraint sometimes hardens into distance, and its historical complexity is more asserted through composition than fully dramatized.</p>",
-    "url": "https://www.austinfilm.org/screening/fatherland/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-19",
-        "time": "17:30",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "19:45",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "20:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "19:15",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "14:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "15:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "19:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "12:30",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "fatherland",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -3439,6 +3345,38 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "CLOSURE",
+    "dates": [
+      "2026-12-21"
+    ],
+    "times": [
+      "19:00"
+    ],
+    "director": "Michael Marczak",
+    "runtime_minutes": 105,
+    "release_year": 2026,
+    "country": "Poland",
+    "language": "Polish",
+    "rating": 8,
+    "one_liner_summary": "A drone\u2019s-eye view of grief: a father searches the Vistula for his missing son.",
+    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Micha\u0142 Marczak turns Daniel Dymi\u0144ski\u2019s search for his missing sixteen year old son into a carefully controlled hybrid of documentary, thriller, and family drama. The film\u2019s strongest formal choice is its attention to procedure, drones, GPS trackers, homemade devices, and repeated searches along the Vistula. These actions give grief a physical grammar. The river becomes both setting and antagonist, while surveillance footage and field searches create tension without relying on true crime sensationalism. The film\u2019s style occasionally calls attention to itself, weakening the connection between documentary subject and directorial flourish.</p><p>\u2728 <strong>Originality</strong>  <br>The premise is familiar, but the execution avoids the standard investigative structure. Rather than treating the disappearance as a puzzle with a decisive solution, Marczak studies the compulsive labor produced by uncertainty. Daniel\u2019s improvised technology and refusal to stop searching make the film unpredictable in emotional terms, even when the investigation yields little. Its central risk is aesthetic overstatement, as some formal flourishes seem designed to display technique rather than clarify experience.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film contributes to contemporary documentary cinema by refusing the commercial habits of true crime. Chris\u2019s disappearance remains central, but the film gives equal weight to the family\u2019s altered daily life and to the broader problem of how communities respond when official explanations fail. Its Polish setting, including Warsaw\u2019s Gda\u0144sk Bridge and the Vistula, grounds private grief in a recognizable social landscape. The film\u2019s festival reception and documentary prizes suggest meaningful critical impact, particularly for its cinematography and ethical treatment of the family.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br><em>CLOSURE</em> examines the contradiction within its title. Closure is presented not as resolution, but as a demand that reality may be unable to satisfy. Daniel\u2019s hope sustains his search while also delaying acceptance, making persistence both an act of love and a possible form of entrapment. The film\u2019s most serious insight is that grief does not always move toward knowledge or recovery. Sometimes it becomes a system of routines, instruments, and repeated gestures built around an absence that cannot answer back.</p>",
+    "url": "https://www.austinfilm.org/screening/closure/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-21",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/closure/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "closure",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "The Spotlight Book Club - London\u00a0Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth",
     "dates": [
       "2026-12-21"
@@ -3698,6 +3636,46 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "brazil",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "MINOTAUR",
+    "dates": [
+      "2026-12-24",
+      "2026-12-26"
+    ],
+    "times": [
+      "14:45",
+      "16:05"
+    ],
+    "director": "Andrey Zvyagintsev",
+    "runtime_minutes": 142,
+    "release_year": 2026,
+    "country": "France/Germany/Latvia",
+    "language": "Russian",
+    "rating": 5,
+    "one_liner_summary": "A labyrinthine Greek myth reimagined through experimental cinema at AFS.",
+    "description": "<p>Unable to evaluate MINOTAUR (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/minotaur/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-24",
+        "time": "14:45",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "16:05",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "minotaur",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -4538,6 +4516,38 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 3",
+    "dates": [
+      "2027-01-05"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-05",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-3---2027-01-05-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "TENDER LOVING CARE",
     "dates": [
       "2027-01-07",
@@ -4976,6 +4986,38 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 4",
+    "dates": [
+      "2027-01-12"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-12",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-4---2027-01-12-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "THE AMERICAN FRIEND",
     "dates": [
       "2027-01-15",
@@ -5359,6 +5401,38 @@
     "id": "floating-life",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 5",
+    "dates": [
+      "2027-01-19"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-19",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-5---2027-01-19-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
   },
   {
     "title": "REBECCA",
@@ -5888,6 +5962,38 @@
     "venue_address": "5901 Southwest Pkwy, Austin, TX 78735"
   },
   {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 6",
+    "dates": [
+      "2027-01-26"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-26",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-6---2027-01-26-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
+  },
+  {
     "title": "Rafi Bastos",
     "dates": [
       "2027-01-28"
@@ -6269,6 +6375,38 @@
     "id": "brubeck-brothers-quartet",
     "venue_display_name": "Paramount",
     "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 7",
+    "dates": [
+      "2027-02-02"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-02-02",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-7---2027-02-02-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
   },
   {
     "title": "MINNIE AND MOSKOWITZ",
@@ -6738,6 +6876,38 @@
     "id": "leadbelly",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 8",
+    "dates": [
+      "2027-02-09"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-02-09",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-8---2027-02-09-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
   },
   {
     "title": "AIRPORT BLVD",
