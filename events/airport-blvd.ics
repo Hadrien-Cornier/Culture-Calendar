@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Per-Event ICS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:All screenings of AIRPORT BLVD
+X-WR-CALNAME:Culture Calendar — AIRPORT BLVD
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[5/10] AIRPORT BLVD
+DTSTART;TZID=America/Chicago:20270210T193000
+DTEND;TZID=America/Chicago:20270210T213000
+DTSTAMP:20261219T155211Z
+UID:airport-blvd-2027-02-10-1930@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA lost soul's nocturnal drive through Austin's
+  forgotten commercial strip.\n\nDetails: https://www.austinfilm.org/screen
+ ing/airport-blvd/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/airport-blvd/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] AIRPORT BLVD
+DTSTART;TZID=America/Chicago:20270211T190000
+DTEND;TZID=America/Chicago:20270211T210000
+DTSTAMP:20261219T155211Z
+UID:airport-blvd-2027-02-11-1900@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA lost soul's nocturnal drive through Austin's
+  forgotten commercial strip.\n\nDetails: https://www.austinfilm.org/screen
+ ing/airport-blvd/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/airport-blvd/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] AIRPORT BLVD
+DTSTART;TZID=America/Chicago:20270212T190000
+DTEND;TZID=America/Chicago:20270212T210000
+DTSTAMP:20261219T155211Z
+UID:airport-blvd-2027-02-12-1900@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA lost soul's nocturnal drive through Austin's
+  forgotten commercial strip.\n\nDetails: https://www.austinfilm.org/screen
+ ing/airport-blvd/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/airport-blvd/
+END:VEVENT
+END:VCALENDAR

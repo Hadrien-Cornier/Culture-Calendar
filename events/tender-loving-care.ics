@@ -1,0 +1,260 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Per-Event ICS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:All screenings of TENDER LOVING CARE
+X-WR-CALNAME:Culture Calendar — TENDER LOVING CARE
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270107T160000
+DTEND;TZID=America/Chicago:20270107T180000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-07-1600@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270107T183000
+DTEND;TZID=America/Chicago:20270107T203000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-07-1830@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270108T150000
+DTEND;TZID=America/Chicago:20270108T170000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-08-1500@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270108T173000
+DTEND;TZID=America/Chicago:20270108T193000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-08-1730@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270108T200000
+DTEND;TZID=America/Chicago:20270108T220000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-08-2000@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270109T150000
+DTEND;TZID=America/Chicago:20270109T170000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-09-1500@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270109T173000
+DTEND;TZID=America/Chicago:20270109T193000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-09-1730@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270109T200000
+DTEND;TZID=America/Chicago:20270109T220000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-09-2000@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270110T140000
+DTEND;TZID=America/Chicago:20270110T160000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-10-1400@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270110T163000
+DTEND;TZID=America/Chicago:20270110T183000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-10-1630@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270111T163000
+DTEND;TZID=America/Chicago:20270111T183000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-11-1630@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270111T191500
+DTEND;TZID=America/Chicago:20270111T211500
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-11-1915@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270112T170000
+DTEND;TZID=America/Chicago:20270112T190000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-12-1700@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270112T194500
+DTEND;TZID=America/Chicago:20270112T214500
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-12-1945@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270113T163000
+DTEND;TZID=America/Chicago:20270113T183000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-13-1630@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270113T191500
+DTEND;TZID=America/Chicago:20270113T211500
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-13-1915@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270114T171500
+DTEND;TZID=America/Chicago:20270114T191500
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-14-1715@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] TENDER LOVING CARE
+DTSTART;TZID=America/Chicago:20270114T193000
+DTEND;TZID=America/Chicago:20270114T213000
+DTSTAMP:20261219T155211Z
+UID:tender-loving-care-2027-01-14-1930@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nAn intimate look at the bonds formed through t
+ ender care.\n\nDetails: https://www.austinfilm.org/screening/tender-loving
+ -care/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/tender-loving-care/
+END:VEVENT
+END:VCALENDAR

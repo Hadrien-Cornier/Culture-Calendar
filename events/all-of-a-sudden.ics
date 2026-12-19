@@ -1,0 +1,351 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Per-Event ICS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:All screenings of ALL OF A SUDDEN
+X-WR-CALNAME:Culture Calendar — ALL OF A SUDDEN
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261219T140000
+DTEND;TZID=America/Chicago:20261219T160000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-19-1400@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261219T183000
+DTEND;TZID=America/Chicago:20261219T203000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-19-1830@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261220T131500
+DTEND;TZID=America/Chicago:20261220T151500
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-20-1315@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261220T161500
+DTEND;TZID=America/Chicago:20261220T181500
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-20-1615@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261221T154000
+DTEND;TZID=America/Chicago:20261221T174000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-21-1540@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261221T180000
+DTEND;TZID=America/Chicago:20261221T200000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-21-1800@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261222T160000
+DTEND;TZID=America/Chicago:20261222T180000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-22-1600@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261222T180000
+DTEND;TZID=America/Chicago:20261222T200000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-22-1800@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261223T150000
+DTEND;TZID=America/Chicago:20261223T170000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-23-1500@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261223T171500
+DTEND;TZID=America/Chicago:20261223T191500
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-23-1715@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261224T124500
+DTEND;TZID=America/Chicago:20261224T144500
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-24-1245@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261224T164500
+DTEND;TZID=America/Chicago:20261224T184500
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-24-1645@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261225T140000
+DTEND;TZID=America/Chicago:20261225T160000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-25-1400@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261226T133000
+DTEND;TZID=America/Chicago:20261226T153000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-26-1330@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261226T173000
+DTEND;TZID=America/Chicago:20261226T193000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-26-1730@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261227T121000
+DTEND;TZID=America/Chicago:20261227T141000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-27-1210@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261227T163000
+DTEND;TZID=America/Chicago:20261227T183000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-27-1630@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261228T144500
+DTEND;TZID=America/Chicago:20261228T164500
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-28-1445@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261228T171500
+DTEND;TZID=America/Chicago:20261228T191500
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-28-1715@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261229T150000
+DTEND;TZID=America/Chicago:20261229T170000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-29-1500@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261229T171500
+DTEND;TZID=America/Chicago:20261229T191500
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-29-1715@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261230T140000
+DTEND;TZID=America/Chicago:20261230T160000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-30-1400@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261230T174500
+DTEND;TZID=America/Chicago:20261230T194500
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-30-1745@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261231T113000
+DTEND;TZID=America/Chicago:20261231T133000
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-31-1130@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[5/10] ALL OF A SUDDEN
+DTSTART;TZID=America/Chicago:20261231T144500
+DTEND;TZID=America/Chicago:20261231T164500
+DTSTAMP:20261219T155211Z
+UID:all-of-a-sudden-2026-12-31-1445@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 5/10\n\nA sudden inheritance tears a family apart in t
+ his tense Thai drama.\n\nDetails: https://www.austinfilm.org/screening/all
+ -of-a-sudden/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/all-of-a-sudden/
+END:VEVENT
+END:VCALENDAR
