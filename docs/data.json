@@ -2069,38 +2069,6 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "Clay Open Call Show",
-    "dates": [
-      "2026-12-12"
-    ],
-    "times": [
-      "12:00"
-    ],
-    "end_date": "2027-01-17",
-    "artist": "",
-    "artists": "",
-    "medium": "",
-    "series": "",
-    "venue": "McLennonPen",
-    "rating": 5,
-    "one_liner_summary": "McLennonPen's Clay Open Call Show: raw clay, community vision.",
-    "description": "<p>Unable to evaluate exhibition Clay Open Call Show (LLM unable to find sources).</p>",
-    "url": "https://mclennonpenco.com/exhibitions",
-    "screenings": [
-      {
-        "date": "2026-12-12",
-        "time": "12:00",
-        "url": "https://mclennonpenco.com/exhibitions",
-        "venue": "McLennonPen"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "visual_arts",
-    "id": "clay-open-call-show---2026-12-12-1200",
-    "venue_display_name": "McLennon Pen Co. Gallery",
-    "venue_address": "1114 W 5th St, Suite 202, Austin, TX 78703"
-  },
-  {
     "title": "THE NUTCRACKER",
     "dates": [
       "2026-12-12"
@@ -2516,104 +2484,80 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "PAPER TIGER",
+    "title": "WIZARD PEOPLE, DEAR READER",
     "dates": [
       "2026-12-18"
     ],
     "times": [
-      "15:15"
+      "19:30"
     ],
-    "director": "James Gray",
-    "runtime_minutes": 115,
-    "release_year": 2026,
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
     "country": "USA",
     "language": "English",
     "rating": 5,
-    "one_liner_summary": "A documentary exploring AI's limits through an unfinished film about memory.",
-    "description": "<p>Unable to evaluate PAPER TIGER (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/paper-tiger/",
-    "venue": "AFS",
+    "one_liner_summary": "An unassessed wizard film whose mystery is its only known quality.",
+    "description": "<p>Unable to evaluate WIZARD PEOPLE, DEAR READER (LLM unable to find sources).</p>",
+    "url": "https://hyperrealfilm.club/events/12-18/wizard-people-dear-reader-movie-screening",
+    "venue": "Hyperreal",
     "screenings": [
       {
         "date": "2026-12-18",
-        "time": "15:15",
-        "url": "https://www.austinfilm.org/screening/paper-tiger/",
-        "venue": "AFS"
+        "time": "19:30",
+        "url": "https://hyperrealfilm.club/events/12-18/wizard-people-dear-reader-movie-screening",
+        "venue": "Hyperreal"
       }
     ],
     "review_confidence": "unknown",
     "type": "movie",
-    "id": "paper-tiger",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+    "id": "wizard-people-dear-reader",
+    "venue_display_name": "Hyperreal",
+    "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "LA BOLA NEGRA",
+    "title": "CLOSURE",
     "dates": [
-      "2026-12-18",
       "2026-12-19",
-      "2026-12-23",
-      "2026-12-27",
-      "2026-12-30"
+      "2026-12-21"
     ],
     "times": [
-      "11:45",
-      "14:30",
-      "15:45",
-      "19:45"
+      "13:30",
+      "19:00"
     ],
-    "director": "Javier Calvo and Javier Ambrossi",
-    "runtime_minutes": 159,
+    "director": "Michael Marczak",
+    "runtime_minutes": 105,
     "release_year": 2026,
-    "country": "Spain/France",
-    "language": "Spanish",
+    "country": "Poland",
+    "language": "Polish",
     "rating": 8,
-    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
-    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+    "one_liner_summary": "A drone\u2019s-eye view of grief: a father searches the Vistula for his missing son.",
+    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Micha\u0142 Marczak turns Daniel Dymi\u0144ski\u2019s search for his missing sixteen year old son into a carefully controlled hybrid of documentary, thriller, and family drama. The film\u2019s strongest formal choice is its attention to procedure, drones, GPS trackers, homemade devices, and repeated searches along the Vistula. These actions give grief a physical grammar. The river becomes both setting and antagonist, while surveillance footage and field searches create tension without relying on true crime sensationalism. The film\u2019s style occasionally calls attention to itself, weakening the connection between documentary subject and directorial flourish.</p><p>\u2728 <strong>Originality</strong>  <br>The premise is familiar, but the execution avoids the standard investigative structure. Rather than treating the disappearance as a puzzle with a decisive solution, Marczak studies the compulsive labor produced by uncertainty. Daniel\u2019s improvised technology and refusal to stop searching make the film unpredictable in emotional terms, even when the investigation yields little. Its central risk is aesthetic overstatement, as some formal flourishes seem designed to display technique rather than clarify experience.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film contributes to contemporary documentary cinema by refusing the commercial habits of true crime. Chris\u2019s disappearance remains central, but the film gives equal weight to the family\u2019s altered daily life and to the broader problem of how communities respond when official explanations fail. Its Polish setting, including Warsaw\u2019s Gda\u0144sk Bridge and the Vistula, grounds private grief in a recognizable social landscape. The film\u2019s festival reception and documentary prizes suggest meaningful critical impact, particularly for its cinematography and ethical treatment of the family.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br><em>CLOSURE</em> examines the contradiction within its title. Closure is presented not as resolution, but as a demand that reality may be unable to satisfy. Daniel\u2019s hope sustains his search while also delaying acceptance, making persistence both an act of love and a possible form of entrapment. The film\u2019s most serious insight is that grief does not always move toward knowledge or recovery. Sometimes it becomes a system of routines, instruments, and repeated gestures built around an absence that cannot answer back.</p>",
+    "url": "https://www.austinfilm.org/screening/closure/",
     "venue": "AFS",
     "screenings": [
       {
-        "date": "2026-12-18",
-        "time": "15:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
         "date": "2026-12-19",
-        "time": "19:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "time": "13:30",
+        "url": "https://www.austinfilm.org/screening/closure/",
         "venue": "AFS"
       },
       {
-        "date": "2026-12-23",
-        "time": "14:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "11:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "14:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "date": "2026-12-21",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/closure/",
         "venue": "AFS"
       }
     ],
     "review_confidence": "unknown",
     "type": "movie",
-    "id": "la-bola-negra",
+    "id": "closure",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "ALL OF A SUDDEN",
     "dates": [
-      "2026-12-18",
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
@@ -2646,8 +2590,7 @@
       "17:30",
       "17:45",
       "18:00",
-      "18:30",
-      "19:15"
+      "18:30"
     ],
     "director": "Ryusuke Hamaguchi",
     "runtime_minutes": 197,
@@ -2660,18 +2603,6 @@
     "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
     "venue": "AFS",
     "screenings": [
-      {
-        "date": "2026-12-18",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-18",
-        "time": "19:15",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
       {
         "date": "2026-12-19",
         "time": "14:00",
@@ -2826,221 +2757,6 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "all-of-a-sudden",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE UNBEARABLE LIGHTNESS OF BEING",
-    "dates": [
-      "2026-12-18"
-    ],
-    "times": [
-      "18:00"
-    ],
-    "director": "Philip Kaufman",
-    "runtime_minutes": 171,
-    "release_year": 1988,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "Kaufman\u2019s adaptation turns Kundera\u2019s ideas into tactile, unstable beauty and precise intimacy.",
-    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Philip Kaufman turns Milan Kundera\u2019s supposedly unfilmable novel into a substantial, carefully controlled drama. Sven Nykvist\u2019s cinematography gives Prague a tactile, unstable beauty, especially during the Soviet invasion, when staged action and documentary footage collide. The camera treats sex as behavior rather than display. The nude photography session between Sabina and Tereza becomes a precise choreography of curiosity, embarrassment, and trust. Daniel Day-Lewis, Juliette Binoche, and Lena Olin create distinct emotional systems, not interchangeable points in a love triangle. The film\u2019s weakness is its length and occasional overstatement, especially when philosophical material becomes explanatory dialogue.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest invention is its collision of erotic comedy, political catastrophe, and philosophical speculation. Tomas\u2019s serial infidelity is not presented as a conventional rake\u2019s romantic adventure, while Tereza\u2019s vulnerability gradually exposes the limits of his freedom. Kaufman also makes unusual use of historical images. The invasion footage does not merely establish period, it fractures the lovers\u2019 private world and turns their bodies into evidence of political pressure. Some secondary material, including the broader comic treatment of officials and rural life, feels flatter and more conventional than the central triangle.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film remains a major example of literary adaptation that refuses to reduce its source to plot. It places private desire beside the Prague Spring and the repression that followed, showing how political power enters bedrooms, photographs, professions, and speech. Its critical standing was substantial, including the National Society of Film Critics award for best film of 1988 and Oscar nominations for adapted screenplay and cinematography. Its influence lies less in political instruction than in demonstrating that an adult erotic drama can carry historical and philosophical weight without abandoning sensual detail.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film builds its argument around the conflict between lightness and weight. Tomas treats attachment as a threat to freedom, Sabina treats betrayal and movement as forms of independence, while Tereza seeks fidelity as a condition of identity. The film does not resolve these positions. Instead, it tests them through repetition, jealousy, exile, artistic compromise, and the gradual narrowing of political and personal choices. Its final movement, which rearranges time through a sequence of joy, revelation, and loss, gives the earlier sexual and political episodes a darker structure. The ideas are sometimes stated too plainly, but the performances and visual design make them felt as lived contradictions rather than abstract propositions.</p>",
-    "url": "https://www.austinfilm.org/screening/the-unbearable-lightness-of-being/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-18",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/the-unbearable-lightness-of-being/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-unbearable-lightness-of-being",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "WIZARD PEOPLE, DEAR READER",
-    "dates": [
-      "2026-12-18"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "An unassessed wizard film whose mystery is its only known quality.",
-    "description": "<p>Unable to evaluate WIZARD PEOPLE, DEAR READER (LLM unable to find sources).</p>",
-    "url": "https://hyperrealfilm.club/events/12-18/wizard-people-dear-reader-movie-screening",
-    "venue": "Hyperreal",
-    "screenings": [
-      {
-        "date": "2026-12-18",
-        "time": "19:30",
-        "url": "https://hyperrealfilm.club/events/12-18/wizard-people-dear-reader-movie-screening",
-        "venue": "Hyperreal"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "wizard-people-dear-reader",
-    "venue_display_name": "Hyperreal",
-    "venue_address": "301 Chicon St, Austin, TX 78702"
-  },
-  {
-    "title": "Kat Edmonson",
-    "dates": [
-      "2026-12-18",
-      "2026-12-19"
-    ],
-    "times": [
-      "20:00"
-    ],
-    "director": "",
-    "runtime_minutes": "",
-    "release_year": "",
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "Kat Edmonson's polished screen persona elevates a middling cinematic effort.",
-    "description": "<p>\u2605 Rating: 5/10</p><p>\ud83c\udfad Artistic Merit, The work, as identified by the available information, appears to center on Kat Edmonson as a performer, especially her appearances in <em>Caf\u00e9 Society</em> and related screen work. That suggests solid musical presence and a polished screen persona, but the evidence here is too thin to claim strong cinematic invention or a fully realized dramatic shape. The likely high point is performance, not directorial command.</p><p>\u2728 Originality, The material seems rooted in retro jazz style and period performance, which gives it color, but also places it near well-traveled territory. Without fuller details on scenes, structure, or formal choices, it reads as competent and polished more than genuinely surprising.</p><p>\ud83d\udcda Cultural Significance, Kat Edmonson has visibility as a singer who crossed into film and television, which gives the work a modest place in the larger crossover between jazz performance and screen acting. Still, there is no clear evidence here of a major impact on the medium or a lasting cultural shift.</p><p>\ud83d\udca1 Intellectual Depth, The available record points toward themes of performance, nostalgia, and artistic identity, but not to a deeply elaborated conceptual project. There is enough to suggest craft and persona, not enough to argue for layered argument or broad philosophical ambition.</p><p>Brief note, the sources available are thin and mostly identify Kat Edmonson as a singer and occasional film performer, not a clearly documented movie with full production details. That limits how far this review can go, so the judgment stays measured at competent but unremarkable.</p>",
-    "url": "https://tickets.austintheatre.org/14189/14190",
-    "venue": "Paramount",
-    "screenings": [
-      {
-        "date": "2026-12-18",
-        "time": "20:00",
-        "url": "https://tickets.austintheatre.org/14189/14190",
-        "venue": "Paramount"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "20:00",
-        "url": "https://tickets.austintheatre.org/14189/14191",
-        "venue": "Paramount"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "kat-edmonson",
-    "venue_display_name": "Paramount",
-    "venue_address": "713 Congress Ave, Austin, TX 78701"
-  },
-  {
-    "title": "TO LIVE AND DIE IN L.A.",
-    "dates": [
-      "2026-12-18"
-    ],
-    "times": [
-      "20:15"
-    ],
-    "director": "William Friedkin",
-    "runtime_minutes": 116,
-    "release_year": 1985,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "Friedkin\u2019s L.A. burns with speed, paper, ink, and controlled brutality.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit. Friedkin builds the film from speed, surfaces, and controlled brutality. Robby M\u00fcller\u2019s location photography turns Los Angeles into a bleaching, unstable grid, where pastel daylight, industrial lots, freeway concrete, and cheap interiors carry as much dramatic weight as dialogue. The counterfeit money sequences give the film a rare tactile focus, especially the close attention to paper, ink, heat, and chemical process. The freeway pursuit, moving through truck yards, the Los Angeles River, and oncoming traffic, remains a major achievement in action staging because geography stays legible while panic escalates. Wang Chung\u2019s electronic score pushes the film toward music video form, sometimes at the expense of character, but it gives the picture a distinct pulse.</p><p>\u2728 Originality. The film\u2019s strongest invention is its collision of police thriller, neo noir, and feverish eighties commercial imagery. Richard Chance is not a stable hero but a man whose professional identity has become appetite, and his pursuit of Eric Masters gradually makes them look like variations of the same criminal intelligence. The plot uses familiar undercover machinery, yet the film repeatedly rejects moral reassurance, particularly in its abrupt violence and its willingness to destroy the audience\u2019s investment in conventional justice. Its style is occasionally excessive, but that excess is the point. The movie treats Los Angeles as a system of surfaces that can be forged, bought, or abruptly shattered.</p><p>\ud83d\udcda Cultural Significance. The film helped define the hard, polished strain of American neo noir that treated the city as an economic and psychological environment rather than a backdrop. Its location shooting, pastel palette, aggressive editing, and Wang Chung soundtrack made it a key example of the period\u2019s fusion between crime cinema and music video aesthetics. Its initial commercial performance was modest, but later reassessment established it as an overlooked eighties action film with lasting influence on discussions of urban style, professional corruption, and cinematic car chases.</p><p>\ud83d\udca1 Intellectual Depth. The film is most compelling when it links identity to imitation. Masters forges money, Chance performs righteousness, and the police bureaucracy converts violence into procedure. Everyone operates through copies, disguises, transactions, and rehearsed roles. The film\u2019s coldness is both limitation and argument. It offers little emotional interiority, but that absence suits a world where desire has been reduced to acquisition and performance. The ending\u2019s reversal does not redeem Chance or punish Masters in a simple moral scheme. It leaves a corrupt system intact, with individuals replaced as efficiently as counterfeit bills. The film sacrifices psychological richness for velocity and visual control, but its ideas survive because its form enacts them.</p>",
-    "url": "https://www.austinfilm.org/screening/to-live-and-die-in-l-a/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-18",
-        "time": "20:15",
-        "url": "https://www.austinfilm.org/screening/to-live-and-die-in-l-a/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "to-live-and-die-in-l.a.",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "NOIR ET BLANC",
-    "dates": [
-      "2026-12-18",
-      "2026-12-19"
-    ],
-    "times": [
-      "21:15",
-      "21:30"
-    ],
-    "director": "Claire Devers",
-    "runtime_minutes": 80,
-    "release_year": 1986,
-    "country": "France",
-    "language": "French",
-    "rating": 7,
-    "one_liner_summary": "Severe black-and-white debut turns gym rituals into escalating graphic violence.",
-    "description": "<p>\u2605 Rating: 7/10</p><p>\ud83c\udfad Artistic Merit  <br>Claire Devers gives this 80 minute debut a severe visual logic. The black and white photography turns Antoine\u2019s pale body and Dominique\u2019s dark, muscular presence into an unnerving graphic contrast, while the gym, hospital, cheap hotel, and industrial machinery become stages in a ritual of escalating violence. The direction is strongest when it withholds explanation, especially during the massage scenes, where routine gestures gradually become punishment. The sparse dialogue and controlled performances create a cold, exact atmosphere, though the characters remain deliberately thin. The final machinery sequence is striking, but its symbolism is more forceful than its emotional development. The film won the Camera d\u2019Or for best first feature at Cannes in 1986.</p><p>\u2728 Originality  <br>The film rejects the usual grammar of erotic discovery. Antoine does not pursue romance or conventional adultery. He discovers pleasure through injury, secrecy, and submission, then turns that discovery into a demand for annihilation. The progression from massage to beating, hospitalization, abduction, and industrial execution is sharply unpredictable. Devers also avoids presenting the relationship as either sentimental liberation or simple pathology. Still, the racial contrast between the white accountant and Black masseur risks becoming an overdetermined visual and symbolic device, and the adaptation\u2019s controlled distance can make its shock feel schematic.</p><p>\ud83d\udcda Cultural Significance  <br><em>Noir et Blanc</em> contributes to French cinema\u2019s tradition of treating sexuality, alienation, and bodily discipline through abstraction rather than explicit exposition. Adapted from Tennessee Williams\u2019s \u201cDesire and the Black Masseur,\u201d it places interracial sadomasochistic desire inside an ordinary world of office work, marriage, and health-club routine. Its significance lies less in broad social representation than in its refusal to make desire legible through respectable categories. The film\u2019s treatment of race and sexuality is also limited by its allegorical design, which makes Dominique more an embodiment of force than a fully developed person.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central idea is precise. Antoine does not simply want pain, he wants an experience that overrides the dull systems organizing his life, including marriage, employment, social manners, and his own fear of death. His broken arm exposes the cost of that desire, but the hospital does not restore him to ordinary life. Instead, he returns to Dominique and asks for a final escalation. The film therefore treats self destruction as both surrender and self knowledge. Its weakness is that Antoine\u2019s interior life remains mostly inferred, while Dominique\u2019s motives are nearly absent. The result is intellectually provocative, but not fully complex.</p>",
-    "url": "https://www.austinfilm.org/screening/noir-et-blanc/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-18",
-        "time": "21:30",
-        "url": "https://www.austinfilm.org/screening/noir-et-blanc/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-19",
-        "time": "21:15",
-        "url": "https://www.austinfilm.org/screening/noir-et-blanc/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "noir-et-blanc",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "CLOSURE",
-    "dates": [
-      "2026-12-19",
-      "2026-12-21"
-    ],
-    "times": [
-      "13:30",
-      "19:00"
-    ],
-    "director": "Michael Marczak",
-    "runtime_minutes": 105,
-    "release_year": 2026,
-    "country": "Poland",
-    "language": "Polish",
-    "rating": 8,
-    "one_liner_summary": "A drone\u2019s-eye view of grief: a father searches the Vistula for his missing son.",
-    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Micha\u0142 Marczak turns Daniel Dymi\u0144ski\u2019s search for his missing sixteen year old son into a carefully controlled hybrid of documentary, thriller, and family drama. The film\u2019s strongest formal choice is its attention to procedure, drones, GPS trackers, homemade devices, and repeated searches along the Vistula. These actions give grief a physical grammar. The river becomes both setting and antagonist, while surveillance footage and field searches create tension without relying on true crime sensationalism. The film\u2019s style occasionally calls attention to itself, weakening the connection between documentary subject and directorial flourish.</p><p>\u2728 <strong>Originality</strong>  <br>The premise is familiar, but the execution avoids the standard investigative structure. Rather than treating the disappearance as a puzzle with a decisive solution, Marczak studies the compulsive labor produced by uncertainty. Daniel\u2019s improvised technology and refusal to stop searching make the film unpredictable in emotional terms, even when the investigation yields little. Its central risk is aesthetic overstatement, as some formal flourishes seem designed to display technique rather than clarify experience.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film contributes to contemporary documentary cinema by refusing the commercial habits of true crime. Chris\u2019s disappearance remains central, but the film gives equal weight to the family\u2019s altered daily life and to the broader problem of how communities respond when official explanations fail. Its Polish setting, including Warsaw\u2019s Gda\u0144sk Bridge and the Vistula, grounds private grief in a recognizable social landscape. The film\u2019s festival reception and documentary prizes suggest meaningful critical impact, particularly for its cinematography and ethical treatment of the family.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br><em>CLOSURE</em> examines the contradiction within its title. Closure is presented not as resolution, but as a demand that reality may be unable to satisfy. Daniel\u2019s hope sustains his search while also delaying acceptance, making persistence both an act of love and a possible form of entrapment. The film\u2019s most serious insight is that grief does not always move toward knowledge or recovery. Sometimes it becomes a system of routines, instruments, and repeated gestures built around an absence that cannot answer back.</p>",
-    "url": "https://www.austinfilm.org/screening/closure/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-19",
-        "time": "13:30",
-        "url": "https://www.austinfilm.org/screening/closure/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "19:00",
-        "url": "https://www.austinfilm.org/screening/closure/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "closure",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -3341,6 +3057,125 @@
     "id": "the-nutcracker---2026-12-19-1930",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "LA BOLA NEGRA",
+    "dates": [
+      "2026-12-19",
+      "2026-12-23",
+      "2026-12-27",
+      "2026-12-30"
+    ],
+    "times": [
+      "11:45",
+      "14:30",
+      "19:45"
+    ],
+    "director": "Javier Calvo and Javier Ambrossi",
+    "runtime_minutes": 159,
+    "release_year": 2026,
+    "country": "Spain/France",
+    "language": "Spanish",
+    "rating": 8,
+    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
+    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
+    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-19",
+        "time": "19:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "14:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "11:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "14:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "la-bola-negra",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "Kat Edmonson",
+    "dates": [
+      "2026-12-19"
+    ],
+    "times": [
+      "20:00"
+    ],
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Kat Edmonson's refined jazz singing carries a modest, performance-driven film.",
+    "description": "<p>\u2605 Rating: 5/10</p><p>\ud83c\udfad Artistic Merit, The work, as identified by the available information, appears to center on Kat Edmonson as a performer, especially her appearances in <em>Caf\u00e9 Society</em> and related screen work. That suggests solid musical presence and a polished screen persona, but the evidence here is too thin to claim strong cinematic invention or a fully realized dramatic shape. The likely high point is performance, not directorial command.</p><p>\u2728 Originality, The material seems rooted in retro jazz style and period performance, which gives it color, but also places it near well-traveled territory. Without fuller details on scenes, structure, or formal choices, it reads as competent and polished more than genuinely surprising.</p><p>\ud83d\udcda Cultural Significance, Kat Edmonson has visibility as a singer who crossed into film and television, which gives the work a modest place in the larger crossover between jazz performance and screen acting. Still, there is no clear evidence here of a major impact on the medium or a lasting cultural shift.</p><p>\ud83d\udca1 Intellectual Depth, The available record points toward themes of performance, nostalgia, and artistic identity, but not to a deeply elaborated conceptual project. There is enough to suggest craft and persona, not enough to argue for layered argument or broad philosophical ambition.</p><p>Brief note, the sources available are thin and mostly identify Kat Edmonson as a singer and occasional film performer, not a clearly documented movie with full production details. That limits how far this review can go, so the judgment stays measured at competent but unremarkable.</p>",
+    "url": "https://tickets.austintheatre.org/14189/14191",
+    "venue": "Paramount",
+    "screenings": [
+      {
+        "date": "2026-12-19",
+        "time": "20:00",
+        "url": "https://tickets.austintheatre.org/14189/14191",
+        "venue": "Paramount"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "kat-edmonson",
+    "venue_display_name": "Paramount",
+    "venue_address": "713 Congress Ave, Austin, TX 78701"
+  },
+  {
+    "title": "NOIR ET BLANC",
+    "dates": [
+      "2026-12-19"
+    ],
+    "times": [
+      "21:15"
+    ],
+    "director": "Claire Devers",
+    "runtime_minutes": 80,
+    "release_year": 1986,
+    "country": "France",
+    "language": "French",
+    "rating": 7,
+    "one_liner_summary": "Severe black-and-white debut turns gym rituals into escalating graphic violence.",
+    "description": "<p>\u2605 Rating: 7/10</p><p>\ud83c\udfad Artistic Merit  <br>Claire Devers gives this 80 minute debut a severe visual logic. The black and white photography turns Antoine\u2019s pale body and Dominique\u2019s dark, muscular presence into an unnerving graphic contrast, while the gym, hospital, cheap hotel, and industrial machinery become stages in a ritual of escalating violence. The direction is strongest when it withholds explanation, especially during the massage scenes, where routine gestures gradually become punishment. The sparse dialogue and controlled performances create a cold, exact atmosphere, though the characters remain deliberately thin. The final machinery sequence is striking, but its symbolism is more forceful than its emotional development. The film won the Camera d\u2019Or for best first feature at Cannes in 1986.</p><p>\u2728 Originality  <br>The film rejects the usual grammar of erotic discovery. Antoine does not pursue romance or conventional adultery. He discovers pleasure through injury, secrecy, and submission, then turns that discovery into a demand for annihilation. The progression from massage to beating, hospitalization, abduction, and industrial execution is sharply unpredictable. Devers also avoids presenting the relationship as either sentimental liberation or simple pathology. Still, the racial contrast between the white accountant and Black masseur risks becoming an overdetermined visual and symbolic device, and the adaptation\u2019s controlled distance can make its shock feel schematic.</p><p>\ud83d\udcda Cultural Significance  <br><em>Noir et Blanc</em> contributes to French cinema\u2019s tradition of treating sexuality, alienation, and bodily discipline through abstraction rather than explicit exposition. Adapted from Tennessee Williams\u2019s \u201cDesire and the Black Masseur,\u201d it places interracial sadomasochistic desire inside an ordinary world of office work, marriage, and health-club routine. Its significance lies less in broad social representation than in its refusal to make desire legible through respectable categories. The film\u2019s treatment of race and sexuality is also limited by its allegorical design, which makes Dominique more an embodiment of force than a fully developed person.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central idea is precise. Antoine does not simply want pain, he wants an experience that overrides the dull systems organizing his life, including marriage, employment, social manners, and his own fear of death. His broken arm exposes the cost of that desire, but the hospital does not restore him to ordinary life. Instead, he returns to Dominique and asks for a final escalation. The film therefore treats self destruction as both surrender and self knowledge. Its weakness is that Antoine\u2019s interior life remains mostly inferred, while Dominique\u2019s motives are nearly absent. The result is intellectually provocative, but not fully complex.</p>",
+    "url": "https://www.austinfilm.org/screening/noir-et-blanc/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-19",
+        "time": "21:15",
+        "url": "https://www.austinfilm.org/screening/noir-et-blanc/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "noir-et-blanc",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD",
@@ -4329,6 +4164,7 @@
       "14:00",
       "15:00",
       "16:00",
+      "17:00",
       "17:45",
       "18:15",
       "20:00",
@@ -4348,6 +4184,12 @@
       {
         "date": "2026-12-30",
         "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "17:00",
         "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
         "venue": "AFS"
       },
@@ -5712,7 +5554,7 @@
     "series": "",
     "venue": "FlatbedPress",
     "rating": 5,
-    "one_liner_summary": "New York printmakers send love letters to Austin through bold, intimate works.",
+    "one_liner_summary": "New York artists explore love and distance through prints at FlatbedPress.",
     "description": "<p>Unable to evaluate exhibition From New York with Love (LLM unable to find sources).</p>",
     "url": "https://flatbedpress.com/exhibitions/",
     "screenings": [
