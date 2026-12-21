@@ -2606,57 +2606,69 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD",
+    "title": "THE NUTCRACKER",
     "dates": [
-      "2026-12-20",
-      "2026-12-22",
-      "2026-12-24"
+      "2026-12-20"
     ],
     "times": [
-      "12:30",
-      "13:00",
-      "15:30"
+      "14:00"
     ],
-    "director": "Sasha Waters",
-    "runtime_minutes": 91,
+    "program": "The 64th annual production of Austin's treasured holiday tradition is a dazzling spectacle filled with sparkling snowflakes, magic, and wonder. Follow Clara on her enchanting journey from a festive holiday party to the shimmering Land of Sweets, where she meets the dazzling Sugar Plum Fairy.",
+    "series": "Ballet Austin 2026/27 Season",
+    "venue": "BalletAustin",
+    "rating": 5,
+    "one_liner_summary": "Competent Nutcracker follows tradition with no fresh risks or interpretive leaps.",
+    "description": "<p>\u2605 <strong>Rating: 5/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong> \u2013 Ballet Austin's <em>Nutcracker</em> delivers competent execution of Tchaikovsky's score and standard choreography, with dancers hitting marks in the Sugar Plum Fairy's variation and the Waltz of the Flowers; technical precision holds steady, but lacks standout interpretive risks in Clara's journey or the battle scene.</p><p>\u2728 <strong>Originality</strong> \u2013 As a \"beloved holiday tradition,\" programming sticks to the 1892 Ivanov/Petipa template without fresh twists; no featured artist, composer innovations, or works beyond the familiar acts signal derivative repetition.</p><p>\ud83d\udcda <strong>Cultural Significance</strong> \u2013 Reinforces <em>The Nutcracker</em>'s role as annual ritual in American ballet seasons, drawing families to Austin's Long Center for Tchaikovsky's overture and divertissements; contributes reliably to holiday classical dance canon, not its evolution.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong> \u2013 Conveys basic contrasts of innocence versus enchantment through act one toys and act two confections; choreography and music prioritize spectacle over probing themes like maturation or fantasy's limits.</p><p><strong>Note on sources:</strong> Details draw from general <em>Nutcracker</em> conventions and Ballet Austin's seasonal billing, as no specific 2025/26 performance records, casts, or reviews exist yet; assessment reflects expected competence for this fixture.</p>",
+    "url": "https://balletaustin.org",
+    "screenings": [
+      {
+        "date": "2026-12-20",
+        "time": "14:00",
+        "url": "https://balletaustin.org",
+        "venue": "BalletAustin"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "the-nutcracker---2026-12-20-1400",
+    "venue_display_name": "Ballet Austin",
+    "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "THE HISTORY OF CONCRETE",
+    "dates": [
+      "2026-12-21"
+    ],
+    "times": [
+      "15:15"
+    ],
+    "director": "John Wilson",
+    "runtime_minutes": 100,
     "release_year": 2026,
     "country": "USA",
     "language": "English",
     "rating": 5,
-    "one_liner_summary": "A poet's life measured in encounters with the natural world.",
-    "description": "<p>Unable to evaluate MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
+    "one_liner_summary": "A documentary about concrete's hidden role in shaping modern civilization.",
+    "description": "<p>Unable to evaluate THE HISTORY OF CONCRETE (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
     "venue": "AFS",
     "screenings": [
       {
-        "date": "2026-12-20",
-        "time": "13:00",
-        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "15:30",
-        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "12:30",
-        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
+        "date": "2026-12-21",
+        "time": "15:15",
+        "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
         "venue": "AFS"
       }
     ],
     "review_confidence": "unknown",
     "type": "movie",
-    "id": "mary-oliver-saved-by-the-beauty-of-the-world",
+    "id": "the-history-of-concrete",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "ALL OF A SUDDEN",
     "dates": [
-      "2026-12-20",
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
@@ -2673,14 +2685,12 @@
       "11:30",
       "12:10",
       "12:45",
-      "13:15",
       "13:30",
       "14:00",
       "14:45",
       "15:00",
       "15:40",
       "16:00",
-      "16:15",
       "16:30",
       "16:45",
       "17:15",
@@ -2699,18 +2709,6 @@
     "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
     "venue": "AFS",
     "screenings": [
-      {
-        "date": "2026-12-20",
-        "time": "13:15",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-20",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
       {
         "date": "2026-12-21",
         "time": "15:40",
@@ -2841,211 +2839,6 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "all-of-a-sudden",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "FANTASTIC MR. FOX",
-    "dates": [
-      "2026-12-20"
-    ],
-    "times": [
-      "14:00"
-    ],
-    "director": "Wes Anderson",
-    "runtime_minutes": 87,
-    "release_year": 2009,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "Autumnal stop-motion heist comedy of wild family manners.",
-    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong> \u2013 Anderson\u2019s stop motion is exacting without becoming sterile. The miniature sets, autumnal oranges, indigos, visible fur, and deliberately jerky movement give the film a tactile identity that ordinary digital animation could not supply. The underground raid sequences, especially the thefts from Boggis, Bunce, and Bean, convert domestic spaces into sharply organized comic machines. The voice cast, led by George Clooney\u2019s vain, conversational Mr. Fox and Jason Schwartzman\u2019s tense Ash, supplies timing as precise as the editing. The film\u2019s 29 sets and roughly 56,000 images testify to its extraordinary physical construction. Its weakness is dramatic, not technical. The quieter family scenes sometimes reduce moral conflict to tidy lessons, a limitation also noted by contemporary criticism.</p><p>\u2728 <strong>Originality</strong> \u2013 The film\u2019s strongest invention is its collision of Dahl\u2019s fable with Anderson\u2019s social world of anxious professionals, brittle families, competitive friends, and carefully managed interiors. Mr. Fox is not simply a lovable rogue. He is a middle aged narcissist whose need to perform danger repeatedly endangers his wife, son, neighbors, and community. The film makes that selfishness funny, then forces it into public consequence. Its use of animal behavior is unusually intelligent. Characters speak with cultivated human politeness, but they still snarl, hunt, bite, and eat with unapologetic animal force. That tension gives the adaptation more unpredictability than its symmetrical compositions initially suggest.</p><p>\ud83d\udcda <strong>Cultural Significance</strong> \u2013 <em>Fantastic Mr. Fox</em> helped establish stop motion as a serious vehicle for an established auteur rather than merely a children\u2019s format. It also expanded Anderson\u2019s formal vocabulary while preserving his interest in failed families and artificial social rituals. The film received widespread critical acclaim, earned Academy Award nominations for animated feature and original score, and was later named among the top animated films by <em>Time</em> critic Richard Corliss. Its contribution is substantial, though not revolutionary. It belongs to the lineage of Dahl adaptations and classic television stop motion, while giving that tradition a distinctly American, literary, and self-conscious comic voice.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong> \u2013 The film\u2019s central idea is sharper than its cheerful surface. Mr. Fox wants the freedom of instinct and the status of respectability, but those desires cannot coexist without cost. His thefts expose a culture built on property, appetite, and competitive accumulation, yet the animals\u2019 improvised communal life is hardly innocent. The final feast beneath the town turns survival into a social contract, but it also lets Mr. Fox retain the admiration generated by the damage he caused. Ash\u2019s struggle with his father adds the film\u2019s most serious dimension. He does not merely seek approval. He wants a form of identity that is not inherited from his father\u2019s performance of cleverness. The resolution is satisfying, but somewhat too neat. Even so, the film earns its score through disciplined craft, formal invention, and a genuinely complex treatment of appetite, vanity, family, and community.</p>",
-    "url": "https://www.austinfilm.org/screening/fantastic-mr-fox/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-20",
-        "time": "14:00",
-        "url": "https://www.austinfilm.org/screening/fantastic-mr-fox/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "fantastic-mr.-fox",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE NUTCRACKER",
-    "dates": [
-      "2026-12-20"
-    ],
-    "times": [
-      "14:00"
-    ],
-    "program": "The 64th annual production of Austin's treasured holiday tradition is a dazzling spectacle filled with sparkling snowflakes, magic, and wonder. Follow Clara on her enchanting journey from a festive holiday party to the shimmering Land of Sweets, where she meets the dazzling Sugar Plum Fairy.",
-    "series": "Ballet Austin 2026/27 Season",
-    "venue": "BalletAustin",
-    "rating": 5,
-    "one_liner_summary": "Competent Nutcracker follows tradition with no fresh risks or interpretive leaps.",
-    "description": "<p>\u2605 <strong>Rating: 5/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong> \u2013 Ballet Austin's <em>Nutcracker</em> delivers competent execution of Tchaikovsky's score and standard choreography, with dancers hitting marks in the Sugar Plum Fairy's variation and the Waltz of the Flowers; technical precision holds steady, but lacks standout interpretive risks in Clara's journey or the battle scene.</p><p>\u2728 <strong>Originality</strong> \u2013 As a \"beloved holiday tradition,\" programming sticks to the 1892 Ivanov/Petipa template without fresh twists; no featured artist, composer innovations, or works beyond the familiar acts signal derivative repetition.</p><p>\ud83d\udcda <strong>Cultural Significance</strong> \u2013 Reinforces <em>The Nutcracker</em>'s role as annual ritual in American ballet seasons, drawing families to Austin's Long Center for Tchaikovsky's overture and divertissements; contributes reliably to holiday classical dance canon, not its evolution.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong> \u2013 Conveys basic contrasts of innocence versus enchantment through act one toys and act two confections; choreography and music prioritize spectacle over probing themes like maturation or fantasy's limits.</p><p><strong>Note on sources:</strong> Details draw from general <em>Nutcracker</em> conventions and Ballet Austin's seasonal billing, as no specific 2025/26 performance records, casts, or reviews exist yet; assessment reflects expected competence for this fixture.</p>",
-    "url": "https://balletaustin.org",
-    "screenings": [
-      {
-        "date": "2026-12-20",
-        "time": "14:00",
-        "url": "https://balletaustin.org",
-        "venue": "BalletAustin"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "the-nutcracker---2026-12-20-1400",
-    "venue_display_name": "Ballet Austin",
-    "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "IN WHICH ANNIE GIVES IT THOSE ONES",
-    "dates": [
-      "2026-12-20",
-      "2026-12-23"
-    ],
-    "times": [
-      "15:15",
-      "18:00"
-    ],
-    "director": "Pradip Krishen",
-    "runtime_minutes": 114,
-    "release_year": 1989,
-    "country": "India",
-    "language": null,
-    "rating": 8,
-    "one_liner_summary": "A loose Indian campus comedy where students rebel against an architecture school's rigid rules.",
-    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pradip Krishen directs the film with the looseness of a home movie and the timing of a sharp campus comedy. That rough visual texture suits the students\u2019 improvised lives, while Roshan Seth gives the institutional antagonist, Y. D. Billimoria, an inflated theatrical authority. The ensemble scenes are strongest, especially the students\u2019 thesis crisis, hostel banter, and confrontations with the architecture school\u2019s rules. The film occasionally lets its episodic energy outrun its structure, but its performances and conversational rhythm remain precise enough to carry it.</p><p>\u2728 <strong>Originality</strong>  <br>The film avoids the polished romance and inspirational formulas common to student stories. Its protagonist, Anand Grover, is not a gifted rebel destined for victory, but a repeat student whose mockery of the principal has trapped him in a fourth attempt at the fifth year. Architecture becomes both subject and joke, a discipline promising social change while reproducing hierarchy. The mixture of mock documentary looseness, theatrical caricature, political satire, and student farce gives the film an unusual, unstable shape.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>Set in a Delhi architecture institute in 1974, the film records a generation caught between idealism, institutional discipline, low incomes, and postcolonial authority. Its student group is unusually diverse, including characters such as Kasozi and Mankind, while its satire targets the prestige attached to elite education. The film also has lasting historical value as an early screen appearance for Arundhati Roy, Shah Rukh Khan, and Manoj Bajpayee. Its later reputation as a cult film confirms its importance within Indian English-language television cinema.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central conflict is not simply student versus dean. Annie\u2019s rebellion is funny, self-defeating, and politically limited, while the institution\u2019s demand for conformity exposes the gap between architectural idealism and actual power. The thesis struggle gives that conflict a concrete form, students must imagine a better society while depending on the approval of the authority they ridicule. The film is less interested in resolution than in showing how friendship, arrogance, exhaustion, and political hope coexist. Its ideas are clearest when comedy turns against both sides, the students are not heroes, and the institution is not merely foolish.</p>",
-    "url": "https://www.austinfilm.org/screening/in-which-annie-gives-it-those-ones/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-20",
-        "time": "15:15",
-        "url": "https://www.austinfilm.org/screening/in-which-annie-gives-it-those-ones/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/in-which-annie-gives-it-those-ones/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "in-which-annie-gives-it-those-ones",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "ONCE UPON A TIME IN HARLEM",
-    "dates": [
-      "2026-12-20",
-      "2026-12-23"
-    ],
-    "times": [
-      "14:45",
-      "17:15"
-    ],
-    "director": "William Greaves and David Greaves",
-    "runtime_minutes": 100,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "A gritty crime saga set in 1980s Harlem, where loyalty and betrayal collide.",
-    "description": "<p>Unable to evaluate ONCE UPON A TIME IN HARLEM (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-20",
-        "time": "17:15",
-        "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "14:45",
-        "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "once-upon-a-time-in-harlem",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "MY FATHER IS COMING",
-    "dates": [
-      "2026-12-20"
-    ],
-    "times": [
-      "18:00"
-    ],
-    "director": "Monika Treut",
-    "runtime_minutes": 82,
-    "release_year": 1991,
-    "country": "USA",
-    "language": "English",
-    "rating": 6,
-    "one_liner_summary": "East Village sex farce meets awkward father-daughter comedy in Treut's film.",
-    "description": "<p>\u2605 Rating: <strong>6/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Monika Treut\u2019s 82 minute comedy has a clear visual and social identity, built from East Village interiors, improvised encounters, sexual performance, and an intentionally unstable mixture of farce and autobiography. Shelley K\u00e4stner gives Vicky a convincing nervous energy, while Alfred Edel\u2019s awkward, flirtatious Hans supplies the film\u2019s best comic contrast. Annie Sprinkle, playing a version of herself, brings an unusually relaxed authority to the sexual material. The screenplay and direction remain uneven, however. The plot lurches between Vicky\u2019s failed acting career, her invented marriage, her lesbian relationship, and Hans\u2019s adventures with Sprinkle, without giving those strands enough structural pressure. Contemporary criticism also noted the weak script, inconsistent acting, and rough cinematography.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest achievement is its refusal to treat sexuality as a problem requiring punishment, revelation, or conventional romantic closure. A conservative Bavarian father enters a world of lesbians, gay men, performers, erotic entrepreneurs, and gender outsiders, then becomes more adaptable than his daughter expects. The deception plot is familiar, but Treut complicates it by making Vicky\u2019s supposedly respectable life the false performance, while the sexual subculture becomes the setting for candor. The result is inventive in premise and casting, though not consistently inventive in scene construction.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film captures an early 1990s East Village culture in which queer life, pornography, performance art, and immigrant experience occupy the same social space. Its use of Sprinkle and Fakir Musafar connects the comedy to sex-positive performance cultures rarely granted central screen space. Its contribution is therefore more historical and representational than formally influential. The film offers a generous alternative to moralistic treatments of sexual difference, but its loose execution limited its broader impact.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>Treut\u2019s central idea is sharp. Vicky fabricates success, marriage, and professional legitimacy for her father, yet Hans finds genuine freedom once he enters the supposedly disreputable world she hides. The comedy exposes respectability as another kind of sexual theater. Still, the film does not develop this insight with enough discipline. Vicky\u2019s bisexual and lesbian identities, immigrant anxieties, class insecurity, and artistic frustration are introduced as volatile possibilities, then dispersed across episodes. Its ideas are more generous than fully worked through.</p><p><strong>Overall, My Father Is Coming is a lively, unusually open minded sex comedy with a distinctive cultural setting and several memorable performers. Its formal looseness and underwritten characters keep it from becoming exceptional, but its refusal of conventional sexual morality earns it a solid 6.</strong></p>",
-    "url": "https://www.austinfilm.org/screening/my-father-is-coming/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-20",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/my-father-is-coming/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "my-father-is-coming",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE HISTORY OF CONCRETE",
-    "dates": [
-      "2026-12-21"
-    ],
-    "times": [
-      "15:15"
-    ],
-    "director": "John Wilson",
-    "runtime_minutes": 100,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "A documentary about concrete's hidden role in shaping modern civilization.",
-    "description": "<p>Unable to evaluate THE HISTORY OF CONCRETE (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-21",
-        "time": "15:15",
-        "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-history-of-concrete",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -3263,6 +3056,46 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
+    "title": "MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD",
+    "dates": [
+      "2026-12-22",
+      "2026-12-24"
+    ],
+    "times": [
+      "12:30",
+      "15:30"
+    ],
+    "director": "Sasha Waters",
+    "runtime_minutes": 91,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A poet's life measured in encounters with the natural world.",
+    "description": "<p>Unable to evaluate MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-22",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-24",
+        "time": "12:30",
+        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "mary-oliver-saved-by-the-beauty-of-the-world",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "AN AMERICAN IN PARIS",
     "dates": [
       "2026-12-22",
@@ -3452,6 +3285,70 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "la-bola-negra",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "ONCE UPON A TIME IN HARLEM",
+    "dates": [
+      "2026-12-23"
+    ],
+    "times": [
+      "14:45"
+    ],
+    "director": "William Greaves and David Greaves",
+    "runtime_minutes": 100,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A gritty crime saga set in 1980s Harlem, where loyalty and betrayal collide.",
+    "description": "<p>Unable to evaluate ONCE UPON A TIME IN HARLEM (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-23",
+        "time": "14:45",
+        "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "once-upon-a-time-in-harlem",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "IN WHICH ANNIE GIVES IT THOSE ONES",
+    "dates": [
+      "2026-12-23"
+    ],
+    "times": [
+      "18:00"
+    ],
+    "director": "Pradip Krishen",
+    "runtime_minutes": 114,
+    "release_year": 1989,
+    "country": "India",
+    "language": null,
+    "rating": 8,
+    "one_liner_summary": "A loose Indian campus comedy where students rebel against an architecture school's rigid rules.",
+    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pradip Krishen directs the film with the looseness of a home movie and the timing of a sharp campus comedy. That rough visual texture suits the students\u2019 improvised lives, while Roshan Seth gives the institutional antagonist, Y. D. Billimoria, an inflated theatrical authority. The ensemble scenes are strongest, especially the students\u2019 thesis crisis, hostel banter, and confrontations with the architecture school\u2019s rules. The film occasionally lets its episodic energy outrun its structure, but its performances and conversational rhythm remain precise enough to carry it.</p><p>\u2728 <strong>Originality</strong>  <br>The film avoids the polished romance and inspirational formulas common to student stories. Its protagonist, Anand Grover, is not a gifted rebel destined for victory, but a repeat student whose mockery of the principal has trapped him in a fourth attempt at the fifth year. Architecture becomes both subject and joke, a discipline promising social change while reproducing hierarchy. The mixture of mock documentary looseness, theatrical caricature, political satire, and student farce gives the film an unusual, unstable shape.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>Set in a Delhi architecture institute in 1974, the film records a generation caught between idealism, institutional discipline, low incomes, and postcolonial authority. Its student group is unusually diverse, including characters such as Kasozi and Mankind, while its satire targets the prestige attached to elite education. The film also has lasting historical value as an early screen appearance for Arundhati Roy, Shah Rukh Khan, and Manoj Bajpayee. Its later reputation as a cult film confirms its importance within Indian English-language television cinema.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central conflict is not simply student versus dean. Annie\u2019s rebellion is funny, self-defeating, and politically limited, while the institution\u2019s demand for conformity exposes the gap between architectural idealism and actual power. The thesis struggle gives that conflict a concrete form, students must imagine a better society while depending on the approval of the authority they ridicule. The film is less interested in resolution than in showing how friendship, arrogance, exhaustion, and political hope coexist. Its ideas are clearest when comedy turns against both sides, the students are not heroes, and the institution is not merely foolish.</p>",
+    "url": "https://www.austinfilm.org/screening/in-which-annie-gives-it-those-ones/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-23",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/in-which-annie-gives-it-those-ones/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "in-which-annie-gives-it-those-ones",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -5173,13 +5070,13 @@
       "14:45",
       "19:30"
     ],
-    "director": null,
-    "runtime_minutes": null,
-    "release_year": null,
-    "country": "Essential Cinema: Here and There: Three Films by Clara Law",
-    "language": null,
+    "director": "Clara Law",
+    "runtime_minutes": 95,
+    "release_year": 1996,
+    "country": "Australia",
+    "language": "English, German, Cantonese",
     "rating": 5,
-    "one_liner_summary": "A Hong Kong family's displacement unfolds through quiet, everyday moments of loss.",
+    "one_liner_summary": "Chinese family drifts across continents, searching for belonging and home.",
     "description": "<p>Unable to evaluate FLOATING LIFE (LLM unable to find sources).</p>",
     "url": "https://www.austinfilm.org/screening/floating-life/",
     "venue": "AFS",
