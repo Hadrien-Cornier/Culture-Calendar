@@ -2635,41 +2635,77 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "THE HISTORY OF CONCRETE",
+    "title": "THE NUTCRACKER",
     "dates": [
-      "2026-12-21"
+      "2026-12-22"
     ],
     "times": [
-      "15:15"
+      "14:00"
     ],
-    "director": "John Wilson",
-    "runtime_minutes": 100,
+    "program": "The 64th annual production of Austin's treasured holiday tradition is a dazzling spectacle filled with sparkling snowflakes, magic, and wonder. Follow Clara on her enchanting journey from a festive holiday party to the shimmering Land of Sweets, where she meets the dazzling Sugar Plum Fairy.",
+    "series": "Ballet Austin 2026/27 Season",
+    "venue": "BalletAustin",
+    "rating": 5,
+    "one_liner_summary": "Competent Nutcracker follows tradition with no fresh risks or interpretive leaps.",
+    "description": "<p>\u2605 <strong>Rating: 5/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong> \u2013 Ballet Austin's <em>Nutcracker</em> delivers competent execution of Tchaikovsky's score and standard choreography, with dancers hitting marks in the Sugar Plum Fairy's variation and the Waltz of the Flowers; technical precision holds steady, but lacks standout interpretive risks in Clara's journey or the battle scene.</p><p>\u2728 <strong>Originality</strong> \u2013 As a \"beloved holiday tradition,\" programming sticks to the 1892 Ivanov/Petipa template without fresh twists; no featured artist, composer innovations, or works beyond the familiar acts signal derivative repetition.</p><p>\ud83d\udcda <strong>Cultural Significance</strong> \u2013 Reinforces <em>The Nutcracker</em>'s role as annual ritual in American ballet seasons, drawing families to Austin's Long Center for Tchaikovsky's overture and divertissements; contributes reliably to holiday classical dance canon, not its evolution.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong> \u2013 Conveys basic contrasts of innocence versus enchantment through act one toys and act two confections; choreography and music prioritize spectacle over probing themes like maturation or fantasy's limits.</p><p><strong>Note on sources:</strong> Details draw from general <em>Nutcracker</em> conventions and Ballet Austin's seasonal billing, as no specific 2025/26 performance records, casts, or reviews exist yet; assessment reflects expected competence for this fixture.</p>",
+    "url": "https://balletaustin.org",
+    "screenings": [
+      {
+        "date": "2026-12-22",
+        "time": "14:00",
+        "url": "https://balletaustin.org",
+        "venue": "BalletAustin"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "the-nutcracker---2026-12-22-1400",
+    "venue_display_name": "Ballet Austin",
+    "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD",
+    "dates": [
+      "2026-12-22",
+      "2026-12-24"
+    ],
+    "times": [
+      "12:30",
+      "15:30"
+    ],
+    "director": "Sasha Waters",
+    "runtime_minutes": 91,
     "release_year": 2026,
     "country": "USA",
     "language": "English",
     "rating": 5,
-    "one_liner_summary": "A documentary about concrete's hidden role in shaping modern civilization.",
-    "description": "<p>Unable to evaluate THE HISTORY OF CONCRETE (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
+    "one_liner_summary": "A poet's life measured in encounters with the natural world.",
+    "description": "<p>Unable to evaluate MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
     "venue": "AFS",
     "screenings": [
       {
-        "date": "2026-12-21",
-        "time": "15:15",
-        "url": "https://www.austinfilm.org/screening/the-history-of-concrete/",
+        "date": "2026-12-22",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-24",
+        "time": "12:30",
+        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
         "venue": "AFS"
       }
     ],
     "review_confidence": "unknown",
     "type": "movie",
-    "id": "the-history-of-concrete",
+    "id": "mary-oliver-saved-by-the-beauty-of-the-world",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "ALL OF A SUDDEN",
     "dates": [
-      "2026-12-21",
       "2026-12-22",
       "2026-12-23",
       "2026-12-24",
@@ -2679,7 +2715,14 @@
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06",
+      "2027-01-07"
     ],
     "times": [
       "11:30",
@@ -2689,7 +2732,8 @@
       "14:00",
       "14:45",
       "15:00",
-      "15:40",
+      "15:30",
+      "15:45",
       "16:00",
       "16:30",
       "16:45",
@@ -2709,18 +2753,6 @@
     "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
     "venue": "AFS",
     "screenings": [
-      {
-        "date": "2026-12-21",
-        "time": "15:40",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-21",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
       {
         "date": "2026-12-22",
         "time": "16:00",
@@ -2834,6 +2866,66 @@
         "time": "14:45",
         "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
         "venue": "AFS"
+      },
+      {
+        "date": "2027-01-01",
+        "time": "13:30",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-01",
+        "time": "17:30",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "17:15",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "12:45",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "15:45",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "17:45",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "17:45",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-07",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
+        "venue": "AFS"
       }
     ],
     "review_confidence": "unknown",
@@ -2845,11 +2937,9 @@
   {
     "title": "CINEMA PARADISO",
     "dates": [
-      "2026-12-21",
       "2026-12-22"
     ],
     "times": [
-      "16:00",
       "16:30"
     ],
     "director": "Giuseppe Tornatore",
@@ -2864,12 +2954,6 @@
     "venue": "AFS",
     "screenings": [
       {
-        "date": "2026-12-21",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
-        "venue": "AFS"
-      },
-      {
         "date": "2026-12-22",
         "time": "16:30",
         "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
@@ -2879,219 +2963,6 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "cinema-paradiso",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "CLOSURE",
-    "dates": [
-      "2026-12-21"
-    ],
-    "times": [
-      "19:00"
-    ],
-    "director": "Michael Marczak",
-    "runtime_minutes": 105,
-    "release_year": 2026,
-    "country": "Poland",
-    "language": "Polish",
-    "rating": 8,
-    "one_liner_summary": "A drone\u2019s-eye view of grief: a father searches the Vistula for his missing son.",
-    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Micha\u0142 Marczak turns Daniel Dymi\u0144ski\u2019s search for his missing sixteen year old son into a carefully controlled hybrid of documentary, thriller, and family drama. The film\u2019s strongest formal choice is its attention to procedure, drones, GPS trackers, homemade devices, and repeated searches along the Vistula. These actions give grief a physical grammar. The river becomes both setting and antagonist, while surveillance footage and field searches create tension without relying on true crime sensationalism. The film\u2019s style occasionally calls attention to itself, weakening the connection between documentary subject and directorial flourish.</p><p>\u2728 <strong>Originality</strong>  <br>The premise is familiar, but the execution avoids the standard investigative structure. Rather than treating the disappearance as a puzzle with a decisive solution, Marczak studies the compulsive labor produced by uncertainty. Daniel\u2019s improvised technology and refusal to stop searching make the film unpredictable in emotional terms, even when the investigation yields little. Its central risk is aesthetic overstatement, as some formal flourishes seem designed to display technique rather than clarify experience.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film contributes to contemporary documentary cinema by refusing the commercial habits of true crime. Chris\u2019s disappearance remains central, but the film gives equal weight to the family\u2019s altered daily life and to the broader problem of how communities respond when official explanations fail. Its Polish setting, including Warsaw\u2019s Gda\u0144sk Bridge and the Vistula, grounds private grief in a recognizable social landscape. The film\u2019s festival reception and documentary prizes suggest meaningful critical impact, particularly for its cinematography and ethical treatment of the family.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br><em>CLOSURE</em> examines the contradiction within its title. Closure is presented not as resolution, but as a demand that reality may be unable to satisfy. Daniel\u2019s hope sustains his search while also delaying acceptance, making persistence both an act of love and a possible form of entrapment. The film\u2019s most serious insight is that grief does not always move toward knowledge or recovery. Sometimes it becomes a system of routines, instruments, and repeated gestures built around an absence that cannot answer back.</p>",
-    "url": "https://www.austinfilm.org/screening/closure/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-21",
-        "time": "19:00",
-        "url": "https://www.austinfilm.org/screening/closure/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "closure",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "The Spotlight Book Club - London\u00a0Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth",
-    "dates": [
-      "2026-12-21"
-    ],
-    "times": [
-      "19:00"
-    ],
-    "book": "London\u00a0Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth",
-    "author": "Patrick Radden Keefe",
-    "publication_year": "",
-    "series": "The Spotlight Book Club",
-    "host": null,
-    "rating": 7,
-    "one_liner_summary": "Keefe investigates a gilded London death and a family's search for truth.",
-    "description": "<p>London Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth</p><p><strong>\u2605 Rating: 7/10</strong></p><p>I believe there may be some confusion here\u2014Patrick Radden Keefe has not published a book titled \"London Falling.\" However, this description closely matches his 2019 New Yorker article \"A Loaded Gun,\" which investigated the mysterious death of Melissa Caddick in London, or perhaps conflates elements from his investigative work. Keefe is best known for books like <em>Say Nothing</em> (2019) and <em>Empire of Pain</em> (2021), both masterful works of narrative nonfiction. If this is indeed a lesser-known or forthcoming work, or if we're evaluating the concept based on Keefe's established methodology applied to this premise, the assessment would be as follows:</p><p><strong>\ud83c\udfad Artistic Merit</strong><br>Keefe's signature strength lies in his ability to transform investigative journalism into gripping narrative. His prose style\u2014meticulous yet propulsive\u2014elevates true crime beyond sensationalism into literature. He excels at weaving together multiple timelines and perspectives, creating psychological depth while maintaining journalistic rigor. If applied to a story about a mysterious death in London's gilded circles, his approach would likely illuminate class dynamics and institutional failures with surgical precision. His work consistently demonstrates that the \"how\" of storytelling matters as much as the \"what.\"</p><p><strong>\u2728 Originality | \ud83d\udcda Cultural Significance</strong><br>While mysterious deaths among the wealthy are well-trodden territory, Keefe's treatment would distinguish itself through his focus on systems rather than individuals. His work typically exposes how institutions\u2014whether the Sackler family's pharmaceutical empire or the Troubles in Northern Ireland\u2014protect themselves at human cost. A story about London's elite would presumably interrogate Britain's class system, the Metropolitan Police's handling of sensitive cases, and how wealth insulates from scrutiny. The cultural significance would depend on whether the case reveals broader truths about justice, privilege, and accountability in contemporary Britain.</p><p><strong>\ud83d\udca1 Intellectual Depth</strong><br>Keefe's intellectual contribution lies in his patient accumulation of detail that builds toward devastating conclusions. He trusts readers to draw connections, rarely editorializing but arranging facts so their implications become inescapable. His work raises questions about complicity, memory, and institutional rot. However, at a 7/10, this hypothetical work might suffer from constraints inherent to the subject matter\u2014if the case remains truly mysterious, even Keefe's investigative prowess has limits. His best work (<em>Say Nothing</em>) benefits from historical distance and extensive documentation; a more recent case might resist the definitive treatment that makes his writing so satisfying.</p><p>The rating reflects Keefe's consistent excellence as a craftsman while acknowledging that not every story, however skillfully told, carries equal weight. If this book exists or emerges, it would be essential reading for Keefe devotees and true crime enthusiasts, though perhaps not the career-defining work that <em>Say Nothing</em> represents.</p>",
-    "url": "https://www.firstlightaustin.com/book-club",
-    "venue": "FirstLight",
-    "screenings": [
-      {
-        "date": "2026-12-21",
-        "time": "19:00",
-        "url": "https://www.firstlightaustin.com/book-club",
-        "venue": "FirstLight"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-spotlight-book-club---london\u00a0falling-a-mysterious-death-in-a-gilded-city-and-a-familys-search-for-truth---2026-12-21-1900",
-    "venue_display_name": "First Light (Book Clubs)",
-    "venue_address": "606 W 12th St, Austin, TX 78701"
-  },
-  {
-    "title": "FATHERLAND",
-    "dates": [
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-26",
-      "2026-12-28",
-      "2026-12-29",
-      "2026-12-31"
-    ],
-    "times": [
-      "12:30",
-      "14:00",
-      "15:00",
-      "19:00",
-      "19:15",
-      "19:45",
-      "20:00"
-    ],
-    "director": "Pawe\u0142 Pawlikowski",
-    "runtime_minutes": 82,
-    "release_year": 2026,
-    "country": "Poland/Germany/France",
-    "language": "Multiple Languages",
-    "rating": 7,
-    "one_liner_summary": "Pawlikowski\u2019s severe post-war father-daughter journey, framed in academy ratio.",
-    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pawlikowski\u2019s control remains formidable. \u0141ukasz \u017bal\u2019s academy ratio compositions turn bombed German streets, occupied checkpoints, and the black Buick into severe visual compartments. The father and daughter\u2019s journey gains force from pauses, clipped exchanges, and the contrast between Hanns Zischler\u2019s guarded Thomas Mann and Sandra H\u00fcller\u2019s more combustible Erika. The precision sometimes becomes overdetermined, with staged silences and elliptical transitions obscuring rather than sharpening the family conflict.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest idea is its fictionalized 1949 road trip, which makes Germany\u2019s political division a physical route and a family argument at once. Erika\u2019s identity as actress, writer, and rally driver gives the central relationship an unusual charge, while Mann\u2019s return from sixteen years of exile complicates the familiar homecoming narrative. Still, the film\u2019s formal austerity and postwar moral vocabulary belong recognizably to Pawlikowski, and its symbolic architecture occasionally feels inherited rather than discovered.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Fatherland</em> links private rupture to Germany\u2019s refusal to confront its recent crimes. Its movement from American occupied Frankfurt to Soviet controlled Weimar places competing political systems beside a shared national evasiveness. The film contributes to the postwar historical drama by treating artistic compromise, exile, and family loyalty as connected problems, though its impact is limited by the tendency to use history as an elegant setting for portentous conversations.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central question is not whether Thomas Mann belongs to Germany, but what return means after moral and familial exile. Thomas\u2019s public authority clashes with Erika\u2019s sharper impatience, exposing the cost of turning political judgment into literary stature. Their exchanges also test whether art can confront collective guilt without converting suffering into prestige. These ideas are substantial, but the screenplay leaves some psychological links too vague, so the film\u2019s intelligence is more visible in its structure and images than in fully developed character argument.</p><p><em>Fatherland</em> is a strong, disciplined film with an unusually intelligent premise and excellent performances. It falls short of exceptional status because its restraint sometimes hardens into distance, and its historical complexity is more asserted through composition than fully dramatized.</p>",
-    "url": "https://www.austinfilm.org/screening/fatherland/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-21",
-        "time": "19:45",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "20:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-23",
-        "time": "19:15",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "14:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "15:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "19:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "12:30",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "fatherland",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE NUTCRACKER",
-    "dates": [
-      "2026-12-22"
-    ],
-    "times": [
-      "14:00"
-    ],
-    "program": "The 64th annual production of Austin's treasured holiday tradition is a dazzling spectacle filled with sparkling snowflakes, magic, and wonder. Follow Clara on her enchanting journey from a festive holiday party to the shimmering Land of Sweets, where she meets the dazzling Sugar Plum Fairy.",
-    "series": "Ballet Austin 2026/27 Season",
-    "venue": "BalletAustin",
-    "rating": 5,
-    "one_liner_summary": "Competent Nutcracker follows tradition with no fresh risks or interpretive leaps.",
-    "description": "<p>\u2605 <strong>Rating: 5/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong> \u2013 Ballet Austin's <em>Nutcracker</em> delivers competent execution of Tchaikovsky's score and standard choreography, with dancers hitting marks in the Sugar Plum Fairy's variation and the Waltz of the Flowers; technical precision holds steady, but lacks standout interpretive risks in Clara's journey or the battle scene.</p><p>\u2728 <strong>Originality</strong> \u2013 As a \"beloved holiday tradition,\" programming sticks to the 1892 Ivanov/Petipa template without fresh twists; no featured artist, composer innovations, or works beyond the familiar acts signal derivative repetition.</p><p>\ud83d\udcda <strong>Cultural Significance</strong> \u2013 Reinforces <em>The Nutcracker</em>'s role as annual ritual in American ballet seasons, drawing families to Austin's Long Center for Tchaikovsky's overture and divertissements; contributes reliably to holiday classical dance canon, not its evolution.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong> \u2013 Conveys basic contrasts of innocence versus enchantment through act one toys and act two confections; choreography and music prioritize spectacle over probing themes like maturation or fantasy's limits.</p><p><strong>Note on sources:</strong> Details draw from general <em>Nutcracker</em> conventions and Ballet Austin's seasonal billing, as no specific 2025/26 performance records, casts, or reviews exist yet; assessment reflects expected competence for this fixture.</p>",
-    "url": "https://balletaustin.org",
-    "screenings": [
-      {
-        "date": "2026-12-22",
-        "time": "14:00",
-        "url": "https://balletaustin.org",
-        "venue": "BalletAustin"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "the-nutcracker---2026-12-22-1400",
-    "venue_display_name": "Ballet Austin",
-    "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD",
-    "dates": [
-      "2026-12-22",
-      "2026-12-24"
-    ],
-    "times": [
-      "12:30",
-      "15:30"
-    ],
-    "director": "Sasha Waters",
-    "runtime_minutes": 91,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "A poet's life measured in encounters with the natural world.",
-    "description": "<p>Unable to evaluate MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-22",
-        "time": "15:30",
-        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "12:30",
-        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "mary-oliver-saved-by-the-beauty-of-the-world",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -3181,6 +3052,109 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
+    "title": "FATHERLAND",
+    "dates": [
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-26",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-31",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-06"
+    ],
+    "times": [
+      "12:30",
+      "13:30",
+      "14:00",
+      "15:00",
+      "15:30",
+      "16:30",
+      "19:00",
+      "19:15",
+      "20:00"
+    ],
+    "director": "Pawe\u0142 Pawlikowski",
+    "runtime_minutes": 82,
+    "release_year": 2026,
+    "country": "Poland/Germany/France",
+    "language": "Multiple Languages",
+    "rating": 7,
+    "one_liner_summary": "Pawlikowski\u2019s severe post-war father-daughter journey, framed in academy ratio.",
+    "description": "<p>\u2605 <strong>Rating: 7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pawlikowski\u2019s control remains formidable. \u0141ukasz \u017bal\u2019s academy ratio compositions turn bombed German streets, occupied checkpoints, and the black Buick into severe visual compartments. The father and daughter\u2019s journey gains force from pauses, clipped exchanges, and the contrast between Hanns Zischler\u2019s guarded Thomas Mann and Sandra H\u00fcller\u2019s more combustible Erika. The precision sometimes becomes overdetermined, with staged silences and elliptical transitions obscuring rather than sharpening the family conflict.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest idea is its fictionalized 1949 road trip, which makes Germany\u2019s political division a physical route and a family argument at once. Erika\u2019s identity as actress, writer, and rally driver gives the central relationship an unusual charge, while Mann\u2019s return from sixteen years of exile complicates the familiar homecoming narrative. Still, the film\u2019s formal austerity and postwar moral vocabulary belong recognizably to Pawlikowski, and its symbolic architecture occasionally feels inherited rather than discovered.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Fatherland</em> links private rupture to Germany\u2019s refusal to confront its recent crimes. Its movement from American occupied Frankfurt to Soviet controlled Weimar places competing political systems beside a shared national evasiveness. The film contributes to the postwar historical drama by treating artistic compromise, exile, and family loyalty as connected problems, though its impact is limited by the tendency to use history as an elegant setting for portentous conversations.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central question is not whether Thomas Mann belongs to Germany, but what return means after moral and familial exile. Thomas\u2019s public authority clashes with Erika\u2019s sharper impatience, exposing the cost of turning political judgment into literary stature. Their exchanges also test whether art can confront collective guilt without converting suffering into prestige. These ideas are substantial, but the screenplay leaves some psychological links too vague, so the film\u2019s intelligence is more visible in its structure and images than in fully developed character argument.</p><p><em>Fatherland</em> is a strong, disciplined film with an unusually intelligent premise and excellent performances. It falls short of exceptional status because its restraint sometimes hardens into distance, and its historical complexity is more asserted through composition than fully dramatized.</p>",
+    "url": "https://www.austinfilm.org/screening/fatherland/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-22",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-26",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-28",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "12:30",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "14:00",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "13:30",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "16:30",
+        "url": "https://www.austinfilm.org/screening/fatherland/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "fatherland",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - This Week's Story",
     "dates": [
       "2026-12-22"
@@ -3246,11 +3220,20 @@
     "dates": [
       "2026-12-23",
       "2026-12-27",
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-05",
+      "2027-01-07"
     ],
     "times": [
       "11:45",
-      "14:30"
+      "12:45",
+      "14:30",
+      "15:45",
+      "16:00",
+      "16:45"
     ],
     "director": "Javier Calvo and Javier Ambrossi",
     "runtime_minutes": 159,
@@ -3278,6 +3261,36 @@
       {
         "date": "2026-12-30",
         "time": "14:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-01",
+        "time": "12:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "16:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-07",
+        "time": "15:45",
         "url": "https://www.austinfilm.org/screening/la-bola-negra/",
         "venue": "AFS"
       }
@@ -3501,12 +3514,17 @@
     "dates": [
       "2026-12-24",
       "2026-12-28",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-04"
     ],
     "times": [
       "15:30",
+      "16:15",
       "18:00",
-      "18:45"
+      "18:45",
+      "19:15"
     ],
     "director": "Ken Russell",
     "runtime_minutes": 114,
@@ -3534,6 +3552,24 @@
       {
         "date": "2026-12-31",
         "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-01",
+        "time": "18:45",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "16:15",
         "url": "https://www.austinfilm.org/screening/the-devils/",
         "venue": "AFS"
       }
@@ -3599,11 +3635,14 @@
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01",
+      "2027-01-05"
     ],
     "times": [
       "14:30",
       "15:30",
+      "16:00",
       "18:15",
       "18:35",
       "19:15"
@@ -3646,6 +3685,18 @@
       {
         "date": "2026-12-30",
         "time": "18:15",
+        "url": "https://www.austinfilm.org/screening/rex-a-dinosaurs-story/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-01",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/rex-a-dinosaurs-story/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "19:15",
         "url": "https://www.austinfilm.org/screening/rex-a-dinosaurs-story/",
         "venue": "AFS"
       }
@@ -3903,16 +3954,22 @@
       "2026-12-31",
       "2027-01-01",
       "2027-01-02",
-      "2027-01-03"
+      "2027-01-03",
+      "2027-01-05",
+      "2027-01-06",
+      "2027-01-07"
     ],
     "times": [
       "12:00",
       "13:00",
       "14:00",
       "15:00",
+      "15:30",
       "16:00",
       "17:45",
       "18:15",
+      "19:30",
+      "19:45",
       "20:00",
       "20:15"
     ],
@@ -3977,6 +4034,12 @@
       },
       {
         "date": "2027-01-02",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-02",
         "time": "18:15",
         "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
         "venue": "AFS"
@@ -3996,6 +4059,24 @@
       {
         "date": "2027-01-03",
         "time": "17:45",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "19:45",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "20:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-07",
+        "time": "19:30",
         "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
         "venue": "AFS"
       }
@@ -4075,7 +4156,9 @@
     "dates": [
       "2027-01-01",
       "2027-01-03",
-      "2027-01-04"
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06"
     ],
     "times": [
       "15:00",
@@ -4108,6 +4191,18 @@
       {
         "date": "2027-01-04",
         "time": "19:00",
+        "url": "https://www.austinfilm.org/screening/volver/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "17:00",
+        "url": "https://www.austinfilm.org/screening/volver/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-06",
+        "time": "17:00",
         "url": "https://www.austinfilm.org/screening/volver/",
         "venue": "AFS"
       }
@@ -4303,13 +4398,13 @@
       "19:45",
       "20:00"
     ],
-    "director": null,
-    "runtime_minutes": null,
-    "release_year": null,
-    "country": "New Releases",
-    "language": null,
+    "director": "Mike Leigh",
+    "runtime_minutes": 108,
+    "release_year": 2026,
+    "country": "UK",
+    "language": "English",
     "rating": 5,
-    "one_liner_summary": "An intimate look at the bonds formed through tender care.",
+    "one_liner_summary": "Unable to locate reliable sources on this film; cannot generate a responsible summary.",
     "description": "<p>Unable to evaluate TENDER LOVING CARE (LLM unable to find sources).</p>",
     "url": "https://www.austinfilm.org/screening/tender-loving-care/",
     "venue": "AFS",
@@ -5059,6 +5154,38 @@
     "id": "end-of-the-century-the-story-of-the-ramones",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "The Spotlight Book Club - The Disappearers",
+    "dates": [
+      "2027-01-18"
+    ],
+    "times": [
+      "19:00"
+    ],
+    "book": "The Disappearers",
+    "author": "Marlon James",
+    "publication_year": "",
+    "series": "The Spotlight Book Club",
+    "host": null,
+    "rating": 5,
+    "one_liner_summary": "",
+    "description": "<p>Unable to evaluate The Disappearers (LLM unable to find sources).</p>",
+    "url": "https://www.firstlightaustin.com/book-club",
+    "venue": "FirstLight",
+    "screenings": [
+      {
+        "date": "2027-01-18",
+        "time": "19:00",
+        "url": "https://www.firstlightaustin.com/book-club",
+        "venue": "FirstLight"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-spotlight-book-club---the-disappearers---2027-01-18-1900",
+    "venue_display_name": "First Light (Book Clubs)",
+    "venue_address": "606 W 12th St, Austin, TX 78701"
   },
   {
     "title": "FLOATING LIFE",
@@ -7983,6 +8110,38 @@
     "id": "roses-for-the-last-dance---2027-03-21-1500",
     "venue_display_name": "Ballet Austin",
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "The Jayhawks",
+    "dates": [
+      "2027-03-22"
+    ],
+    "times": [
+      "20:00"
+    ],
+    "director": "",
+    "runtime_minutes": "",
+    "release_year": "",
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "I cannot write a confident one-line summary without reliable information about this film. The Jayhawks may refer to a 1959 Western or\u2026",
+    "description": "<p>Unable to evaluate The Jayhawks (LLM unable to find sources).</p>",
+    "url": "https://tickets.austintheatre.org/14480/14481",
+    "venue": "Paramount",
+    "screenings": [
+      {
+        "date": "2027-03-22",
+        "time": "20:00",
+        "url": "https://tickets.austintheatre.org/14480/14481",
+        "venue": "Paramount"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-jayhawks",
+    "venue_display_name": "Paramount",
+    "venue_address": "713 Congress Ave, Austin, TX 78701"
   },
   {
     "title": "Jurassic Park in Concert",
