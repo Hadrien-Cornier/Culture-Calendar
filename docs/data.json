@@ -2664,49 +2664,184 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD",
+    "title": "THE NUTCRACKER",
     "dates": [
-      "2026-12-22",
-      "2026-12-24"
+      "2026-12-22"
     ],
     "times": [
-      "12:30",
-      "15:30"
+      "19:30"
     ],
-    "director": "Sasha Waters",
-    "runtime_minutes": 91,
-    "release_year": 2026,
-    "country": "USA",
-    "language": "English",
+    "program": "The 64th annual production of Austin's treasured holiday tradition is a dazzling spectacle filled with sparkling snowflakes, magic, and wonder. Follow Clara on her enchanting journey from a festive holiday party to the shimmering Land of Sweets, where she meets the dazzling Sugar Plum Fairy.",
+    "series": "Ballet Austin 2026/27 Season",
+    "venue": "BalletAustin",
     "rating": 5,
-    "one_liner_summary": "A poet's life measured in encounters with the natural world.",
-    "description": "<p>Unable to evaluate MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
-    "venue": "AFS",
+    "one_liner_summary": "Competent Nutcracker follows tradition with no fresh risks or interpretive leaps.",
+    "description": "<p>\u2605 <strong>Rating: 5/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong> \u2013 Ballet Austin's <em>Nutcracker</em> delivers competent execution of Tchaikovsky's score and standard choreography, with dancers hitting marks in the Sugar Plum Fairy's variation and the Waltz of the Flowers; technical precision holds steady, but lacks standout interpretive risks in Clara's journey or the battle scene.</p><p>\u2728 <strong>Originality</strong> \u2013 As a \"beloved holiday tradition,\" programming sticks to the 1892 Ivanov/Petipa template without fresh twists; no featured artist, composer innovations, or works beyond the familiar acts signal derivative repetition.</p><p>\ud83d\udcda <strong>Cultural Significance</strong> \u2013 Reinforces <em>The Nutcracker</em>'s role as annual ritual in American ballet seasons, drawing families to Austin's Long Center for Tchaikovsky's overture and divertissements; contributes reliably to holiday classical dance canon, not its evolution.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong> \u2013 Conveys basic contrasts of innocence versus enchantment through act one toys and act two confections; choreography and music prioritize spectacle over probing themes like maturation or fantasy's limits.</p><p><strong>Note on sources:</strong> Details draw from general <em>Nutcracker</em> conventions and Ballet Austin's seasonal billing, as no specific 2025/26 performance records, casts, or reviews exist yet; assessment reflects expected competence for this fixture.</p>",
+    "url": "https://balletaustin.org",
     "screenings": [
       {
         "date": "2026-12-22",
-        "time": "15:30",
-        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
+        "time": "19:30",
+        "url": "https://balletaustin.org",
+        "venue": "BalletAustin"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "the-nutcracker---2026-12-22-1930",
+    "venue_display_name": "Ballet Austin",
+    "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "THE NUTCRACKER",
+    "dates": [
+      "2026-12-23"
+    ],
+    "times": [
+      "14:00"
+    ],
+    "program": "The 64th annual production of Austin's treasured holiday tradition is a dazzling spectacle filled with sparkling snowflakes, magic, and wonder. Follow Clara on her enchanting journey from a festive holiday party to the shimmering Land of Sweets, where she meets the dazzling Sugar Plum Fairy.",
+    "series": "Ballet Austin 2026/27 Season",
+    "venue": "BalletAustin",
+    "rating": 5,
+    "one_liner_summary": "Competent Nutcracker follows tradition with no fresh risks or interpretive leaps.",
+    "description": "<p>\u2605 <strong>Rating: 5/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong> \u2013 Ballet Austin's <em>Nutcracker</em> delivers competent execution of Tchaikovsky's score and standard choreography, with dancers hitting marks in the Sugar Plum Fairy's variation and the Waltz of the Flowers; technical precision holds steady, but lacks standout interpretive risks in Clara's journey or the battle scene.</p><p>\u2728 <strong>Originality</strong> \u2013 As a \"beloved holiday tradition,\" programming sticks to the 1892 Ivanov/Petipa template without fresh twists; no featured artist, composer innovations, or works beyond the familiar acts signal derivative repetition.</p><p>\ud83d\udcda <strong>Cultural Significance</strong> \u2013 Reinforces <em>The Nutcracker</em>'s role as annual ritual in American ballet seasons, drawing families to Austin's Long Center for Tchaikovsky's overture and divertissements; contributes reliably to holiday classical dance canon, not its evolution.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong> \u2013 Conveys basic contrasts of innocence versus enchantment through act one toys and act two confections; choreography and music prioritize spectacle over probing themes like maturation or fantasy's limits.</p><p><strong>Note on sources:</strong> Details draw from general <em>Nutcracker</em> conventions and Ballet Austin's seasonal billing, as no specific 2025/26 performance records, casts, or reviews exist yet; assessment reflects expected competence for this fixture.</p>",
+    "url": "https://balletaustin.org",
+    "screenings": [
+      {
+        "date": "2026-12-23",
+        "time": "14:00",
+        "url": "https://balletaustin.org",
+        "venue": "BalletAustin"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "dance",
+    "id": "the-nutcracker---2026-12-23-1400",
+    "venue_display_name": "Ballet Austin",
+    "venue_address": "701 W Riverside Dr, Austin, TX 78704"
+  },
+  {
+    "title": "LA BOLA NEGRA",
+    "dates": [
+      "2026-12-23",
+      "2026-12-27",
+      "2026-12-30",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-05",
+      "2027-01-07"
+    ],
+    "times": [
+      "11:45",
+      "12:45",
+      "14:30",
+      "15:45",
+      "16:00",
+      "16:45"
+    ],
+    "director": "Javier Calvo and Javier Ambrossi",
+    "runtime_minutes": 159,
+    "release_year": 2026,
+    "country": "Spain/France",
+    "language": "Spanish",
+    "rating": 8,
+    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
+    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
+    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-23",
+        "time": "14:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
         "venue": "AFS"
       },
       {
-        "date": "2026-12-24",
-        "time": "12:30",
-        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
+        "date": "2026-12-27",
+        "time": "11:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "14:30",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-01",
+        "time": "12:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-03",
+        "time": "16:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-05",
+        "time": "16:00",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-07",
+        "time": "15:45",
+        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
         "venue": "AFS"
       }
     ],
     "review_confidence": "unknown",
     "type": "movie",
-    "id": "mary-oliver-saved-by-the-beauty-of-the-world",
+    "id": "la-bola-negra",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "ONCE UPON A TIME IN HARLEM",
+    "dates": [
+      "2026-12-23"
+    ],
+    "times": [
+      "14:45"
+    ],
+    "director": "William Greaves and David Greaves",
+    "runtime_minutes": 100,
+    "release_year": 2026,
+    "country": "USA",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "A gritty crime saga set in 1980s Harlem, where loyalty and betrayal collide.",
+    "description": "<p>Unable to evaluate ONCE UPON A TIME IN HARLEM (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-23",
+        "time": "14:45",
+        "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "once-upon-a-time-in-harlem",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "ALL OF A SUDDEN",
     "dates": [
-      "2026-12-22",
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
@@ -2734,13 +2869,11 @@
       "15:00",
       "15:30",
       "15:45",
-      "16:00",
       "16:30",
       "16:45",
       "17:15",
       "17:30",
-      "17:45",
-      "18:00"
+      "17:45"
     ],
     "director": "Ryusuke Hamaguchi",
     "runtime_minutes": 197,
@@ -2753,18 +2886,6 @@
     "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
     "venue": "AFS",
     "screenings": [
-      {
-        "date": "2026-12-22",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-22",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
       {
         "date": "2026-12-23",
         "time": "15:00",
@@ -2935,126 +3056,40 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "CINEMA PARADISO",
+    "title": "IN WHICH ANNIE GIVES IT THOSE ONES",
     "dates": [
-      "2026-12-22"
+      "2026-12-23"
     ],
     "times": [
-      "16:30"
+      "18:00"
     ],
-    "director": "Giuseppe Tornatore",
-    "runtime_minutes": 124,
-    "release_year": 1988,
-    "country": "Italy",
-    "language": "Italian",
+    "director": "Pradip Krishen",
+    "runtime_minutes": 114,
+    "release_year": 1989,
+    "country": "India",
+    "language": null,
     "rating": 8,
-    "one_liner_summary": "A nostalgic ode to cinema\u2019s power to shape memory and identity.",
-    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Tornatore builds the film around a clean visual and emotional structure, moving from Salvatore\u2019s adult life in Rome back through his childhood in Giancaldo. The projection booth, the village square, and the packed auditorium become precise social spaces, not mere backdrops. Ennio Morricone\u2019s score gives the film its emotional architecture, while the editing links fragments of film history to Salvatore\u2019s private memory. The 155 minute version also exposes the film\u2019s weakness, its middle sections repeat familiar emotional beats and occasionally overstates their importance.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s strongest invention is its use of censorship as narrative material. The priest\u2019s bell announces each cut, turning suppressed kisses into a visual archive that later returns in Alfredo\u2019s reel. The final montage converts those discarded fragments into a private inheritance, an unusually direct image of cinema recovering what institutions erase. The larger story, however, follows recognizable patterns, the gifted child, the wise mentor, the lost love, and the artist who must leave home. Its achievement lies less in plot innovation than in joining these conventions to the material life of projection, celluloid, and communal spectatorship.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br><em>Cinema Paradiso</em> helped establish the modern popular film about loving movies, presenting cinema as a village institution, a place for flirtation, gossip, class mixing, escape, and shared fantasy. Its international success, including the Academy Award for Best Foreign Language Film and the Cannes Grand Prix, made Tornatore a major international director and helped renew global interest in Italian cinema. The film\u2019s influence is clearest in the familiar image of the cinema as a disappearing civic space, and in the widespread imitation of its kissing montage finale.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film treats memory as both preservation and distortion. Adult Salvatore remembers the theater as a communal sanctuary, yet the story also shows poverty, censorship, war damage, religious authority, and the loneliness produced by ambition. Alfredo\u2019s command that Salvatore leave Giancaldo is generous but severe, since artistic freedom requires abandoning the people and places that formed him. The final reel offers release without restoring the past. Its images survive only because they were cut away, making the film\u2019s central argument concrete, cinema preserves experience by transforming it, not by returning it intact.</p>",
-    "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
+    "one_liner_summary": "A loose Indian campus comedy where students rebel against an architecture school's rigid rules.",
+    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pradip Krishen directs the film with the looseness of a home movie and the timing of a sharp campus comedy. That rough visual texture suits the students\u2019 improvised lives, while Roshan Seth gives the institutional antagonist, Y. D. Billimoria, an inflated theatrical authority. The ensemble scenes are strongest, especially the students\u2019 thesis crisis, hostel banter, and confrontations with the architecture school\u2019s rules. The film occasionally lets its episodic energy outrun its structure, but its performances and conversational rhythm remain precise enough to carry it.</p><p>\u2728 <strong>Originality</strong>  <br>The film avoids the polished romance and inspirational formulas common to student stories. Its protagonist, Anand Grover, is not a gifted rebel destined for victory, but a repeat student whose mockery of the principal has trapped him in a fourth attempt at the fifth year. Architecture becomes both subject and joke, a discipline promising social change while reproducing hierarchy. The mixture of mock documentary looseness, theatrical caricature, political satire, and student farce gives the film an unusual, unstable shape.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>Set in a Delhi architecture institute in 1974, the film records a generation caught between idealism, institutional discipline, low incomes, and postcolonial authority. Its student group is unusually diverse, including characters such as Kasozi and Mankind, while its satire targets the prestige attached to elite education. The film also has lasting historical value as an early screen appearance for Arundhati Roy, Shah Rukh Khan, and Manoj Bajpayee. Its later reputation as a cult film confirms its importance within Indian English-language television cinema.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central conflict is not simply student versus dean. Annie\u2019s rebellion is funny, self-defeating, and politically limited, while the institution\u2019s demand for conformity exposes the gap between architectural idealism and actual power. The thesis struggle gives that conflict a concrete form, students must imagine a better society while depending on the approval of the authority they ridicule. The film is less interested in resolution than in showing how friendship, arrogance, exhaustion, and political hope coexist. Its ideas are clearest when comedy turns against both sides, the students are not heroes, and the institution is not merely foolish.</p>",
+    "url": "https://www.austinfilm.org/screening/in-which-annie-gives-it-those-ones/",
     "venue": "AFS",
     "screenings": [
       {
-        "date": "2026-12-22",
-        "time": "16:30",
-        "url": "https://www.austinfilm.org/screening/cinema-paradiso/",
+        "date": "2026-12-23",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/in-which-annie-gives-it-those-ones/",
         "venue": "AFS"
       }
     ],
     "review_confidence": "unknown",
     "type": "movie",
-    "id": "cinema-paradiso",
+    "id": "in-which-annie-gives-it-those-ones",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "AN AMERICAN IN PARIS",
-    "dates": [
-      "2026-12-22",
-      "2026-12-26",
-      "2026-12-27",
-      "2026-12-29"
-    ],
-    "times": [
-      "14:30",
-      "15:00",
-      "18:45",
-      "19:30"
-    ],
-    "director": "Vincent Minnelli",
-    "runtime_minutes": 115,
-    "release_year": 1951,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "Minnelli\u2019s ballet finale turns Gershwin\u2019s Paris into a painterly, emotional whirlwind.",
-    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Minnelli\u2019s direction turns the film into a meeting point between musical comedy, ballet, painting, and European street romance. The closing seventeen minute ballet, built around Gershwin\u2019s symphonic poem, is the decisive achievement. Its shifting color schemes, studio constructions, and choreographic motifs translate Jerry\u2019s paintings and emotional confusion into movement rather than dialogue. Gene Kelly gives the film its physical intelligence, while Leslie Caron brings awkwardness and delicacy to Lise, especially in their dance scenes. The middle section drags, and the romantic plot is mechanically assembled around familiar songs, but the visual and choreographic control remains exceptional.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s boldest choice is its refusal to treat dance as decoration. The final ballet expands a simple love story into an abstract sequence of memory, jealousy, fantasy, and reconciliation. Each stage of the dance adopts a distinct painterly atmosphere, while recurring figures and the red flower provide visual continuity. The concept was not entirely unprecedented, but its scale and integration of Gershwin\u2019s music with cinematic space pushed the Hollywood musical toward a more self-conscious art form. The ordinary plot limits the film\u2019s unpredictability, yet the ending earns its extravagance.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film helped establish the large scale ballet finale as a legitimate form of cinematic storytelling, demonstrating that a musical could sustain an extended dance sequence without reducing it to spectacle. Its six Academy Awards included Best Picture and major technical honors, and it later ranked among the American Film Institute\u2019s leading films and musicals. Kelly\u2019s choreography also became a model for later screen dancers and filmmakers, including the creative lineage behind <em>La La Land</em>. Its cultural importance rests less on its romance than on its argument that popular cinema could absorb modernist painting, concert music, and ballet.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film has limited psychological complexity in its dialogue and screenplay. Its central conflict, an artist choosing between ambition, loyalty, and love, often collapses into sentimental convention, and the Gershwin songs are arranged as a polished framework for that formula. The ballet supplies the deeper thinking. It presents art as Jerry\u2019s method of converting private experience into stylized images, with Paris functioning not as a realistic city but as a mental and artistic landscape. That distinction gives the finale genuine conceptual force. The film is strongest when it stops explaining love and shows how memory reshapes it into art.</p>",
-    "url": "https://www.austinfilm.org/screening/an-american-in-paris/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-22",
-        "time": "19:30",
-        "url": "https://www.austinfilm.org/screening/an-american-in-paris/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "18:45",
-        "url": "https://www.austinfilm.org/screening/an-american-in-paris/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "15:00",
-        "url": "https://www.austinfilm.org/screening/an-american-in-paris/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "14:30",
-        "url": "https://www.austinfilm.org/screening/an-american-in-paris/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "an-american-in-paris",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE NUTCRACKER",
-    "dates": [
-      "2026-12-22"
-    ],
-    "times": [
-      "19:30"
-    ],
-    "program": "The 64th annual production of Austin's treasured holiday tradition is a dazzling spectacle filled with sparkling snowflakes, magic, and wonder. Follow Clara on her enchanting journey from a festive holiday party to the shimmering Land of Sweets, where she meets the dazzling Sugar Plum Fairy.",
-    "series": "Ballet Austin 2026/27 Season",
-    "venue": "BalletAustin",
-    "rating": 5,
-    "one_liner_summary": "Competent Nutcracker follows tradition with no fresh risks or interpretive leaps.",
-    "description": "<p>\u2605 <strong>Rating: 5/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong> \u2013 Ballet Austin's <em>Nutcracker</em> delivers competent execution of Tchaikovsky's score and standard choreography, with dancers hitting marks in the Sugar Plum Fairy's variation and the Waltz of the Flowers; technical precision holds steady, but lacks standout interpretive risks in Clara's journey or the battle scene.</p><p>\u2728 <strong>Originality</strong> \u2013 As a \"beloved holiday tradition,\" programming sticks to the 1892 Ivanov/Petipa template without fresh twists; no featured artist, composer innovations, or works beyond the familiar acts signal derivative repetition.</p><p>\ud83d\udcda <strong>Cultural Significance</strong> \u2013 Reinforces <em>The Nutcracker</em>'s role as annual ritual in American ballet seasons, drawing families to Austin's Long Center for Tchaikovsky's overture and divertissements; contributes reliably to holiday classical dance canon, not its evolution.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong> \u2013 Conveys basic contrasts of innocence versus enchantment through act one toys and act two confections; choreography and music prioritize spectacle over probing themes like maturation or fantasy's limits.</p><p><strong>Note on sources:</strong> Details draw from general <em>Nutcracker</em> conventions and Ballet Austin's seasonal billing, as no specific 2025/26 performance records, casts, or reviews exist yet; assessment reflects expected competence for this fixture.</p>",
-    "url": "https://balletaustin.org",
-    "screenings": [
-      {
-        "date": "2026-12-22",
-        "time": "19:30",
-        "url": "https://balletaustin.org",
-        "venue": "BalletAustin"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "the-nutcracker---2026-12-22-1930",
-    "venue_display_name": "Ballet Austin",
-    "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
     "title": "FATHERLAND",
     "dates": [
-      "2026-12-22",
       "2026-12-23",
       "2026-12-26",
       "2026-12-28",
@@ -3073,8 +3108,7 @@
       "15:30",
       "16:30",
       "19:00",
-      "19:15",
-      "20:00"
+      "19:15"
     ],
     "director": "Pawe\u0142 Pawlikowski",
     "runtime_minutes": 82,
@@ -3087,12 +3121,6 @@
     "url": "https://www.austinfilm.org/screening/fatherland/",
     "venue": "AFS",
     "screenings": [
-      {
-        "date": "2026-12-22",
-        "time": "20:00",
-        "url": "https://www.austinfilm.org/screening/fatherland/",
-        "venue": "AFS"
-      },
       {
         "date": "2026-12-23",
         "time": "19:15",
@@ -3155,213 +3183,34 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - This Week's Story",
+    "title": "MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD",
     "dates": [
-      "2026-12-22"
+      "2026-12-24"
     ],
     "times": [
-      "7:00 PM"
+      "12:30"
     ],
-    "book": "",
-    "author": "",
-    "publication_year": "",
-    "series": "The New Yorker Weekly Short Story Club",
-    "host": "Nabeel K. and others",
-    "rating": 8,
-    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
-    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
-    "url": "https://www.meetup.com/atxstories/",
-    "venue": "NewYorkerMeetup",
-    "screenings": [
-      {
-        "date": "2026-12-22",
-        "time": "7:00 PM",
-        "url": "https://www.meetup.com/atxstories/",
-        "venue": "NewYorkerMeetup"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---this-weeks-story---2026-12-22-700-pm",
-    "venue_display_name": "NewYorkerMeetup",
-    "venue_address": ""
-  },
-  {
-    "title": "THE NUTCRACKER",
-    "dates": [
-      "2026-12-23"
-    ],
-    "times": [
-      "14:00"
-    ],
-    "program": "The 64th annual production of Austin's treasured holiday tradition is a dazzling spectacle filled with sparkling snowflakes, magic, and wonder. Follow Clara on her enchanting journey from a festive holiday party to the shimmering Land of Sweets, where she meets the dazzling Sugar Plum Fairy.",
-    "series": "Ballet Austin 2026/27 Season",
-    "venue": "BalletAustin",
-    "rating": 5,
-    "one_liner_summary": "Competent Nutcracker follows tradition with no fresh risks or interpretive leaps.",
-    "description": "<p>\u2605 <strong>Rating: 5/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong> \u2013 Ballet Austin's <em>Nutcracker</em> delivers competent execution of Tchaikovsky's score and standard choreography, with dancers hitting marks in the Sugar Plum Fairy's variation and the Waltz of the Flowers; technical precision holds steady, but lacks standout interpretive risks in Clara's journey or the battle scene.</p><p>\u2728 <strong>Originality</strong> \u2013 As a \"beloved holiday tradition,\" programming sticks to the 1892 Ivanov/Petipa template without fresh twists; no featured artist, composer innovations, or works beyond the familiar acts signal derivative repetition.</p><p>\ud83d\udcda <strong>Cultural Significance</strong> \u2013 Reinforces <em>The Nutcracker</em>'s role as annual ritual in American ballet seasons, drawing families to Austin's Long Center for Tchaikovsky's overture and divertissements; contributes reliably to holiday classical dance canon, not its evolution.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong> \u2013 Conveys basic contrasts of innocence versus enchantment through act one toys and act two confections; choreography and music prioritize spectacle over probing themes like maturation or fantasy's limits.</p><p><strong>Note on sources:</strong> Details draw from general <em>Nutcracker</em> conventions and Ballet Austin's seasonal billing, as no specific 2025/26 performance records, casts, or reviews exist yet; assessment reflects expected competence for this fixture.</p>",
-    "url": "https://balletaustin.org",
-    "screenings": [
-      {
-        "date": "2026-12-23",
-        "time": "14:00",
-        "url": "https://balletaustin.org",
-        "venue": "BalletAustin"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "dance",
-    "id": "the-nutcracker---2026-12-23-1400",
-    "venue_display_name": "Ballet Austin",
-    "venue_address": "701 W Riverside Dr, Austin, TX 78704"
-  },
-  {
-    "title": "LA BOLA NEGRA",
-    "dates": [
-      "2026-12-23",
-      "2026-12-27",
-      "2026-12-30",
-      "2027-01-01",
-      "2027-01-02",
-      "2027-01-03",
-      "2027-01-05",
-      "2027-01-07"
-    ],
-    "times": [
-      "11:45",
-      "12:45",
-      "14:30",
-      "15:45",
-      "16:00",
-      "16:45"
-    ],
-    "director": "Javier Calvo and Javier Ambrossi",
-    "runtime_minutes": 159,
-    "release_year": 2026,
-    "country": "Spain/France",
-    "language": "Spanish",
-    "rating": 8,
-    "one_liner_summary": "Three generations, one black ball: desire, violence, and family secrets collide.",
-    "description": "<p>\u2605 Rating: 8/10</p><p>\ud83c\udfad Artistic Merit  <br>Calvo and Ambrossi build a demanding three-part structure across 1932, 1937, and 2017, linking private desire to political violence and family inheritance. The black-ball voting ritual at Carlos\u2019s elite club gives the film a strong visual emblem, while Sebasti\u00e1n\u2019s wartime story turns repression into immediate physical danger. The contemporary plot, centered on Alberto\u2019s investigation and his conflict with his mother, supplies the connective tissue. At 159 minutes, the film occasionally overstates its emotions, but its scale, ensemble casting, and movement between theatricality and historical drama show substantial control.</p><p>\u2728 Originality  <br>The film\u2019s best idea is not simply to adapt Federico Garc\u00eda Lorca\u2019s unfinished play, but to treat its absence as a structural problem. Three gay men, separated by decades, become fragments of a missing history, and the narrative gradually reconstructs meaning through echoes rather than direct explanation. That design avoids a standard chronological account of queer persecution. The result is ambitious and often unpredictable, though the film\u2019s maximalist gestures sometimes announce their symbolism too clearly.</p><p>\ud83d\udcda Cultural Significance  <br>La bola negra places queer Spanish experience inside the country\u2019s overlapping histories of class privilege, civil war, dictatorship, family silence, and public memory. Its connection to Lorca gives the project unusual literary weight, while the presence of first-time performers and musicians, including Guitarricadelafuente, broadens its sense of cultural inheritance. The film contributes to Spanish cinema by presenting homosexuality not as a single struggle for acceptance, but as a historical continuity shaped by concealment, violence, art, and survival.</p><p>\ud83d\udca1 Intellectual Depth  <br>The film\u2019s central question concerns what later generations owe to lives that could not speak openly. Carlos\u2019s exclusion from the club, Sebasti\u00e1n\u2019s wartime displacement, and Alberto\u2019s attempt to decipher his grandfather\u2019s legacy form an argument about memory as reconstruction rather than recovery. Sexual identity, desire, and inheritance remain inseparable from institutions that classify people as acceptable or disposable. The film is strongest when it lets those ideas emerge through objects, rituals, and family disputes. It is weaker when dialogue explains what the structure has already made clear. Even so, the three timelines produce genuine complexity, and the film earns its score above 5 through formal ambition, historical reach, and sustained thematic connection.</p>",
-    "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-23",
-        "time": "14:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "11:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "14:30",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-01",
-        "time": "12:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-03",
-        "time": "16:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-05",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-07",
-        "time": "15:45",
-        "url": "https://www.austinfilm.org/screening/la-bola-negra/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "la-bola-negra",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "ONCE UPON A TIME IN HARLEM",
-    "dates": [
-      "2026-12-23"
-    ],
-    "times": [
-      "14:45"
-    ],
-    "director": "William Greaves and David Greaves",
-    "runtime_minutes": 100,
+    "director": "Sasha Waters",
+    "runtime_minutes": 91,
     "release_year": 2026,
     "country": "USA",
     "language": "English",
     "rating": 5,
-    "one_liner_summary": "A gritty crime saga set in 1980s Harlem, where loyalty and betrayal collide.",
-    "description": "<p>Unable to evaluate ONCE UPON A TIME IN HARLEM (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
+    "one_liner_summary": "A poet's life measured in encounters with the natural world.",
+    "description": "<p>Unable to evaluate MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
     "venue": "AFS",
     "screenings": [
       {
-        "date": "2026-12-23",
-        "time": "14:45",
-        "url": "https://www.austinfilm.org/screening/once-upon-a-time-in-harlem/",
+        "date": "2026-12-24",
+        "time": "12:30",
+        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
         "venue": "AFS"
       }
     ],
     "review_confidence": "unknown",
     "type": "movie",
-    "id": "once-upon-a-time-in-harlem",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "IN WHICH ANNIE GIVES IT THOSE ONES",
-    "dates": [
-      "2026-12-23"
-    ],
-    "times": [
-      "18:00"
-    ],
-    "director": "Pradip Krishen",
-    "runtime_minutes": 114,
-    "release_year": 1989,
-    "country": "India",
-    "language": null,
-    "rating": 8,
-    "one_liner_summary": "A loose Indian campus comedy where students rebel against an architecture school's rigid rules.",
-    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Pradip Krishen directs the film with the looseness of a home movie and the timing of a sharp campus comedy. That rough visual texture suits the students\u2019 improvised lives, while Roshan Seth gives the institutional antagonist, Y. D. Billimoria, an inflated theatrical authority. The ensemble scenes are strongest, especially the students\u2019 thesis crisis, hostel banter, and confrontations with the architecture school\u2019s rules. The film occasionally lets its episodic energy outrun its structure, but its performances and conversational rhythm remain precise enough to carry it.</p><p>\u2728 <strong>Originality</strong>  <br>The film avoids the polished romance and inspirational formulas common to student stories. Its protagonist, Anand Grover, is not a gifted rebel destined for victory, but a repeat student whose mockery of the principal has trapped him in a fourth attempt at the fifth year. Architecture becomes both subject and joke, a discipline promising social change while reproducing hierarchy. The mixture of mock documentary looseness, theatrical caricature, political satire, and student farce gives the film an unusual, unstable shape.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>Set in a Delhi architecture institute in 1974, the film records a generation caught between idealism, institutional discipline, low incomes, and postcolonial authority. Its student group is unusually diverse, including characters such as Kasozi and Mankind, while its satire targets the prestige attached to elite education. The film also has lasting historical value as an early screen appearance for Arundhati Roy, Shah Rukh Khan, and Manoj Bajpayee. Its later reputation as a cult film confirms its importance within Indian English-language television cinema.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film\u2019s central conflict is not simply student versus dean. Annie\u2019s rebellion is funny, self-defeating, and politically limited, while the institution\u2019s demand for conformity exposes the gap between architectural idealism and actual power. The thesis struggle gives that conflict a concrete form, students must imagine a better society while depending on the approval of the authority they ridicule. The film is less interested in resolution than in showing how friendship, arrogance, exhaustion, and political hope coexist. Its ideas are clearest when comedy turns against both sides, the students are not heroes, and the institution is not merely foolish.</p>",
-    "url": "https://www.austinfilm.org/screening/in-which-annie-gives-it-those-ones/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-23",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/in-which-annie-gives-it-those-ones/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "in-which-annie-gives-it-those-ones",
+    "id": "mary-oliver-saved-by-the-beauty-of-the-world",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -3788,6 +3637,54 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "AN AMERICAN IN PARIS",
+    "dates": [
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-29"
+    ],
+    "times": [
+      "14:30",
+      "15:00",
+      "18:45"
+    ],
+    "director": "Vincent Minnelli",
+    "runtime_minutes": 115,
+    "release_year": 1951,
+    "country": "USA",
+    "language": "English",
+    "rating": 8,
+    "one_liner_summary": "Minnelli\u2019s ballet finale turns Gershwin\u2019s Paris into a painterly, emotional whirlwind.",
+    "description": "<p>\u2605 <strong>Rating: 8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Minnelli\u2019s direction turns the film into a meeting point between musical comedy, ballet, painting, and European street romance. The closing seventeen minute ballet, built around Gershwin\u2019s symphonic poem, is the decisive achievement. Its shifting color schemes, studio constructions, and choreographic motifs translate Jerry\u2019s paintings and emotional confusion into movement rather than dialogue. Gene Kelly gives the film its physical intelligence, while Leslie Caron brings awkwardness and delicacy to Lise, especially in their dance scenes. The middle section drags, and the romantic plot is mechanically assembled around familiar songs, but the visual and choreographic control remains exceptional.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s boldest choice is its refusal to treat dance as decoration. The final ballet expands a simple love story into an abstract sequence of memory, jealousy, fantasy, and reconciliation. Each stage of the dance adopts a distinct painterly atmosphere, while recurring figures and the red flower provide visual continuity. The concept was not entirely unprecedented, but its scale and integration of Gershwin\u2019s music with cinematic space pushed the Hollywood musical toward a more self-conscious art form. The ordinary plot limits the film\u2019s unpredictability, yet the ending earns its extravagance.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>The film helped establish the large scale ballet finale as a legitimate form of cinematic storytelling, demonstrating that a musical could sustain an extended dance sequence without reducing it to spectacle. Its six Academy Awards included Best Picture and major technical honors, and it later ranked among the American Film Institute\u2019s leading films and musicals. Kelly\u2019s choreography also became a model for later screen dancers and filmmakers, including the creative lineage behind <em>La La Land</em>. Its cultural importance rests less on its romance than on its argument that popular cinema could absorb modernist painting, concert music, and ballet.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film has limited psychological complexity in its dialogue and screenplay. Its central conflict, an artist choosing between ambition, loyalty, and love, often collapses into sentimental convention, and the Gershwin songs are arranged as a polished framework for that formula. The ballet supplies the deeper thinking. It presents art as Jerry\u2019s method of converting private experience into stylized images, with Paris functioning not as a realistic city but as a mental and artistic landscape. That distinction gives the finale genuine conceptual force. The film is strongest when it stops explaining love and shows how memory reshapes it into art.</p>",
+    "url": "https://www.austinfilm.org/screening/an-american-in-paris/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-26",
+        "time": "18:45",
+        "url": "https://www.austinfilm.org/screening/an-american-in-paris/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/an-american-in-paris/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "14:30",
+        "url": "https://www.austinfilm.org/screening/an-american-in-paris/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "an-american-in-paris",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "Tiny Words - The Lonesome Bodybuilder",
     "dates": [
       "2026-12-28"
@@ -3916,7 +3813,7 @@
     "venue_address": "301 Chicon St, Austin, TX 78702"
   },
   {
-    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 2",
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - This Week's Story",
     "dates": [
       "2026-12-29"
     ],
@@ -3943,7 +3840,7 @@
     ],
     "review_confidence": "unknown",
     "type": "book_club",
-    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-2---2026-12-29-700-pm",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---this-weeks-story---2026-12-29-700-pm",
     "venue_display_name": "NewYorkerMeetup",
     "venue_address": ""
   },
@@ -3966,6 +3863,7 @@
       "15:00",
       "15:30",
       "16:00",
+      "17:00",
       "17:45",
       "18:15",
       "19:30",
@@ -3987,6 +3885,12 @@
       {
         "date": "2026-12-30",
         "time": "15:00",
+        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-30",
+        "time": "17:00",
         "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
         "venue": "AFS"
       },
@@ -4371,6 +4275,38 @@
     "id": "farewell-china",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "The New Yorker Weekly Short Story Club (Free Copies, First Hour for Reading) - Week 2",
+    "dates": [
+      "2027-01-05"
+    ],
+    "times": [
+      "7:00 PM"
+    ],
+    "book": "",
+    "author": "",
+    "publication_year": "",
+    "series": "The New Yorker Weekly Short Story Club",
+    "host": "Nabeel K. and others",
+    "rating": 8,
+    "one_liner_summary": "Calling all literary fiction lovers of the greater Austin Area! Join our weekly ",
+    "description": "<p>Weekly short story discussion group at Central Market. Free copies of the current New Yorker fiction piece, first hour for reading, then open discussion. A welcoming community for literary fiction lovers.</p>",
+    "url": "https://www.meetup.com/atxstories/",
+    "venue": "NewYorkerMeetup",
+    "screenings": [
+      {
+        "date": "2027-01-05",
+        "time": "7:00 PM",
+        "url": "https://www.meetup.com/atxstories/",
+        "venue": "NewYorkerMeetup"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "book_club",
+    "id": "the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-reading)---week-2---2027-01-05-700-pm",
+    "venue_display_name": "NewYorkerMeetup",
+    "venue_address": ""
   },
   {
     "title": "TENDER LOVING CARE",
@@ -8125,7 +8061,7 @@
     "country": "USA",
     "language": "English",
     "rating": 5,
-    "one_liner_summary": "I cannot write a confident one-line summary without reliable information about this film. The Jayhawks may refer to a 1959 Western or\u2026",
+    "one_liner_summary": "I cannot write a confident one-line summary without reliable information about this film. The sources are unavailable to me, so I cannot\u2026",
     "description": "<p>Unable to evaluate The Jayhawks (LLM unable to find sources).</p>",
     "url": "https://tickets.austintheatre.org/14480/14481",
     "venue": "Paramount",
