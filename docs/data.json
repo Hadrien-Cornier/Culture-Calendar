@@ -2722,41 +2722,56 @@
     "venue_address": "701 W Riverside Dr, Austin, TX 78704"
   },
   {
-    "title": "MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD",
+    "title": "BRAZIL",
     "dates": [
-      "2026-12-24"
+      "2026-12-25",
+      "2026-12-27",
+      "2026-12-29"
     ],
     "times": [
-      "12:30"
+      "13:15",
+      "15:20",
+      "18:00"
     ],
-    "director": "Sasha Waters",
-    "runtime_minutes": 91,
-    "release_year": 2026,
-    "country": "USA",
+    "director": "Terry Gilliam",
+    "runtime_minutes": 142,
+    "release_year": 1985,
+    "country": "UK",
     "language": "English",
-    "rating": 5,
-    "one_liner_summary": "A poet's life measured in encounters with the natural world.",
-    "description": "<p>Unable to evaluate MARY OLIVER: SAVED BY THE BEAUTY OF THE WORLD (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
+    "rating": 9,
+    "one_liner_summary": "Gilliam's operatic dreamscapes clash with a crushing bureaucratic nightmare.",
+    "description": "<p>\u2605 Rating: 9/10</p><p>\ud83c\udfad Artistic Merit. Gilliam turns bureaucracy into physical spectacle. The Ministry of Information is a maze of pneumatic tubes, cramped desks, obsolete computers, and cavernous offices, while Sam Lowry\u2019s flying dreams cut through that oppressive geometry with stark, operatic force. Jonathan Pryce gives the film its necessary center, making Sam\u2019s passivity, panic, and late defiance believable. The editing, production design, lighting, sound, and effects operate as one system. The film occasionally overextends its visual gags, but its sustained control and formal invention are exceptional. The 142 minute final cut is widely regarded as the film\u2019s fullest version.</p><p>\u2728 Originality. <em>Brazil</em> borrows openly from Orwell, Kafka, Fellini, German Expressionism, and film noir, yet its combination is unmistakable. Its retro-future, where paper forms govern advanced machinery and state violence hides behind cheerful advertising, remains a brilliantly unstable setting. The duct repair scene, the mistaken arrest of Archibald Buttle, and Sam\u2019s transformation into a winged rescuer turn administrative error into surreal adventure without separating comedy from terror. Gilliam does not merely decorate dystopia, he makes absurdity its operating principle.</p><p>\ud83d\udcda Cultural Significance. The film became a defining work of modern dystopian cinema, and its influence extends through later stories about bureaucratic states, alternate realities, and compromised resistance. Its production history also matters artistically. Gilliam fought studio attempts to shorten and reshape the film, while the uncut version gained major critical recognition, including the Los Angeles Film Critics Association\u2019s 1985 awards for best picture, director, and screenplay. Its satire of surveillance, paperwork, consumer distraction, and institutional self-protection has retained unusual force.</p><p>\ud83d\udca1 Intellectual Depth. <em>Brazil</em> asks whether fantasy is an escape from political reality or the only space where resistance can begin. Sam\u2019s dreams promise freedom, but they also expose his inability to act until the system reaches his own family and desire. The film\u2019s bleak final movement, in which inner freedom survives only through mental withdrawal, rejects the easy consolations of heroic rebellion. Its central insight is severe, institutions do not need coherent villains when ordinary employees perform cruelty through procedure. The film\u2019s ideas sometimes arrive through excess rather than disciplined argument, but its contradictions give the satire lasting complexity.</p>",
+    "url": "https://www.austinfilm.org/screening/brazil/",
     "venue": "AFS",
     "screenings": [
       {
-        "date": "2026-12-24",
-        "time": "12:30",
-        "url": "https://www.austinfilm.org/screening/mary-oliver-saved-by-the-beauty-of-the-world/",
+        "date": "2026-12-25",
+        "time": "13:15",
+        "url": "https://www.austinfilm.org/screening/brazil/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "15:20",
+        "url": "https://www.austinfilm.org/screening/brazil/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "18:00",
+        "url": "https://www.austinfilm.org/screening/brazil/",
         "venue": "AFS"
       }
     ],
     "review_confidence": "unknown",
     "type": "movie",
-    "id": "mary-oliver-saved-by-the-beauty-of-the-world",
+    "id": "brazil",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
     "title": "ALL OF A SUDDEN",
     "dates": [
-      "2026-12-24",
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
@@ -2783,7 +2798,6 @@
       "15:30",
       "15:45",
       "16:30",
-      "16:45",
       "17:15",
       "17:30",
       "17:45"
@@ -2799,18 +2813,6 @@
     "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
     "venue": "AFS",
     "screenings": [
-      {
-        "date": "2026-12-24",
-        "time": "12:45",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-24",
-        "time": "16:45",
-        "url": "https://www.austinfilm.org/screening/all-of-a-sudden/",
-        "venue": "AFS"
-      },
       {
         "date": "2026-12-25",
         "time": "14:00",
@@ -2957,269 +2959,6 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
-    "title": "BRAZIL",
-    "dates": [
-      "2026-12-24",
-      "2026-12-25",
-      "2026-12-27",
-      "2026-12-29"
-    ],
-    "times": [
-      "13:00",
-      "13:15",
-      "15:20",
-      "18:00"
-    ],
-    "director": "Terry Gilliam",
-    "runtime_minutes": 142,
-    "release_year": 1985,
-    "country": "UK",
-    "language": "English",
-    "rating": 9,
-    "one_liner_summary": "Gilliam's operatic dreamscapes clash with a crushing bureaucratic nightmare.",
-    "description": "<p>\u2605 Rating: 9/10</p><p>\ud83c\udfad Artistic Merit. Gilliam turns bureaucracy into physical spectacle. The Ministry of Information is a maze of pneumatic tubes, cramped desks, obsolete computers, and cavernous offices, while Sam Lowry\u2019s flying dreams cut through that oppressive geometry with stark, operatic force. Jonathan Pryce gives the film its necessary center, making Sam\u2019s passivity, panic, and late defiance believable. The editing, production design, lighting, sound, and effects operate as one system. The film occasionally overextends its visual gags, but its sustained control and formal invention are exceptional. The 142 minute final cut is widely regarded as the film\u2019s fullest version.</p><p>\u2728 Originality. <em>Brazil</em> borrows openly from Orwell, Kafka, Fellini, German Expressionism, and film noir, yet its combination is unmistakable. Its retro-future, where paper forms govern advanced machinery and state violence hides behind cheerful advertising, remains a brilliantly unstable setting. The duct repair scene, the mistaken arrest of Archibald Buttle, and Sam\u2019s transformation into a winged rescuer turn administrative error into surreal adventure without separating comedy from terror. Gilliam does not merely decorate dystopia, he makes absurdity its operating principle.</p><p>\ud83d\udcda Cultural Significance. The film became a defining work of modern dystopian cinema, and its influence extends through later stories about bureaucratic states, alternate realities, and compromised resistance. Its production history also matters artistically. Gilliam fought studio attempts to shorten and reshape the film, while the uncut version gained major critical recognition, including the Los Angeles Film Critics Association\u2019s 1985 awards for best picture, director, and screenplay. Its satire of surveillance, paperwork, consumer distraction, and institutional self-protection has retained unusual force.</p><p>\ud83d\udca1 Intellectual Depth. <em>Brazil</em> asks whether fantasy is an escape from political reality or the only space where resistance can begin. Sam\u2019s dreams promise freedom, but they also expose his inability to act until the system reaches his own family and desire. The film\u2019s bleak final movement, in which inner freedom survives only through mental withdrawal, rejects the easy consolations of heroic rebellion. Its central insight is severe, institutions do not need coherent villains when ordinary employees perform cruelty through procedure. The film\u2019s ideas sometimes arrive through excess rather than disciplined argument, but its contradictions give the satire lasting complexity.</p>",
-    "url": "https://www.austinfilm.org/screening/brazil/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-24",
-        "time": "13:00",
-        "url": "https://www.austinfilm.org/screening/brazil/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-25",
-        "time": "13:15",
-        "url": "https://www.austinfilm.org/screening/brazil/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "15:20",
-        "url": "https://www.austinfilm.org/screening/brazil/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/brazil/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "brazil",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "MINOTAUR",
-    "dates": [
-      "2026-12-24",
-      "2026-12-26"
-    ],
-    "times": [
-      "14:45",
-      "16:05"
-    ],
-    "director": "Andrey Zvyagintsev",
-    "runtime_minutes": 142,
-    "release_year": 2026,
-    "country": "France/Germany/Latvia",
-    "language": "Russian",
-    "rating": 5,
-    "one_liner_summary": "A labyrinthine Greek myth reimagined through experimental cinema at AFS.",
-    "description": "<p>Unable to evaluate MINOTAUR (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/minotaur/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-24",
-        "time": "14:45",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "16:05",
-        "url": "https://www.austinfilm.org/screening/minotaur/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "minotaur",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "BELL, BOOK AND CANDLE",
-    "dates": [
-      "2026-12-24",
-      "2026-12-26",
-      "2026-12-29"
-    ],
-    "times": [
-      "13:00",
-      "15:30",
-      "16:00"
-    ],
-    "director": "Richard Quine",
-    "runtime_minutes": 106,
-    "release_year": 1958,
-    "country": "USA",
-    "language": "English",
-    "rating": 7,
-    "one_liner_summary": "Kim Novak's cool witch bewitches James Stewart in polished Technicolor fantasy.",
-    "description": "<p>\u2605 Rating: <strong>7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Richard Quine gives the film a polished studio surface, with James Wong Howe\u2019s Technicolor photography turning Greenwich Village into a controlled fantasy of colored storefronts, shadowed interiors, and Christmas lights. Kim Novak\u2019s cool, self-possessed Gillian anchors the film, while James Stewart\u2019s nervous, awkward manner supplies an effective counterpoint. Jack Lemmon\u2019s bongo playing warlock and Ernie Kovacs\u2019s vain novelist add comic texture, though the supporting performances sometimes push the film toward sketch comedy. George Duning\u2019s score, built around bongos and strings, gives the supernatural premise a distinct sonic identity.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s best idea is sharply simple. A witch can cast a spell on a man, but genuine love would cost her every magical power. That rule turns romance into a conflict between control and vulnerability. Gillian\u2019s initial spell on Shep, motivated partly by rivalry and partly by desire, is more interesting than the conventional courtship that follows. The film loses some of its invention when it retreats into a tidy romantic ending, but its mixture of urban modernity, occult domesticity, beatnik nightlife, and Christmas comedy remains unusual.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>As an adaptation of John Van Druten\u2019s Broadway play, the film helped establish the commercially attractive image of the modern witch as stylish, urban, and socially assimilated rather than gothic or medieval. Its Greenwich Village setting, art shop, jazz club, magical relatives, and talk of witchcraft anticipate later television fantasies such as <em>Bewitched</em>. Its influence is more historical than artistic, since the film\u2019s critical reputation has been limited and its screenplay was often judged thin despite the visual accomplishment.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film has a genuine thematic engine, but it does not fully exploit it. Gillian\u2019s power depends on emotional detachment, while love requires surrendering control, creating a clear allegory about the cost of intimacy. Her decision to hex Sidney Redlitch\u2019s manuscript, followed by guilt and confession, briefly gives the comedy moral consequence. Yet the screenplay treats Shep\u2019s magically induced devotion as a romantic convenience rather than confronting the violation of his agency. The result is an intelligent premise diluted by evasive plotting. Its charm is real, but its ideas remain lighter than its setup promises.</p>",
-    "url": "https://www.austinfilm.org/screening/bell-book-and-candle/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-24",
-        "time": "16:00",
-        "url": "https://www.austinfilm.org/screening/bell-book-and-candle/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-26",
-        "time": "13:00",
-        "url": "https://www.austinfilm.org/screening/bell-book-and-candle/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-29",
-        "time": "15:30",
-        "url": "https://www.austinfilm.org/screening/bell-book-and-candle/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "bell-book-and-candle",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE DEVILS",
-    "dates": [
-      "2026-12-24",
-      "2026-12-28",
-      "2026-12-31",
-      "2027-01-01",
-      "2027-01-02",
-      "2027-01-04"
-    ],
-    "times": [
-      "15:30",
-      "16:15",
-      "18:00",
-      "18:45",
-      "19:15"
-    ],
-    "director": "Ken Russell",
-    "runtime_minutes": 114,
-    "release_year": 1971,
-    "country": "UK",
-    "language": "English",
-    "rating": 5,
-    "one_liner_summary": "Ken Russell's banned shocker: nuns, orgies, and state-sanctioned hysteria.",
-    "description": "<p>Unable to evaluate THE DEVILS (LLM unable to find sources).</p>",
-    "url": "https://www.austinfilm.org/screening/the-devils/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-24",
-        "time": "18:00",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-28",
-        "time": "18:45",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-31",
-        "time": "15:30",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-01",
-        "time": "18:45",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-02",
-        "time": "19:15",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2027-01-04",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/the-devils/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-devils",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
-    "title": "THE THIN MAN",
-    "dates": [
-      "2026-12-24",
-      "2026-12-25",
-      "2026-12-27"
-    ],
-    "times": [
-      "12:30",
-      "16:15",
-      "18:30"
-    ],
-    "director": "W.S. Van Dyke",
-    "runtime_minutes": 93,
-    "release_year": 1934,
-    "country": "USA",
-    "language": "English",
-    "rating": 8,
-    "one_liner_summary": "Nick and Nora mix murder with martinis and marital farce.",
-    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>W. S. Van Dyke directs with brisk economy, turning a 93 minute murder plot into a tightly controlled collision of investigation, flirtation, and farce. William Powell and Myrna Loy supply the film\u2019s real architecture. Nick\u2019s dry authority and Nora\u2019s delighted appetite for danger make every exchange double as marital intimacy and comic competition. The climactic dinner party, where Nick identifies the murderer before the assembled suspects, converts exposition into performance. The mystery itself is less elegant than the delivery, but the pacing, dialogue, ensemble timing, and polished studio visuals remain exceptionally effective.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s decisive invention is its marriage of detective fiction with romantic comedy. Nick and Nora are not merely partners solving a case, they are wealthy spouses treating murder as an interruption to their private cocktail hour. Their drinking, teasing, and casual physical ease replace the usual detective\u2019s isolation with domestic complicity. The Christmas setting, Asta\u2019s comic interventions, and the deliberately convoluted suspects keep the film from settling into a conventional hardboiled register. Its later imitators confirm the durability of this formula, though the formula now feels familiar because this film established so much of it.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>A major 1930s Hollywood success, <em>The Thin Man</em> created one of American cinema\u2019s most influential detective couples and launched a series of sequels centered on Nick and Nora. It also helped define a hybrid mode in which mystery, romance, and sophisticated comedy share equal weight. The film\u2019s Depression era appeal lies in its fantasy of effortless wealth, but its lasting contribution is tonal. Crime becomes social entertainment, and marriage becomes a source of wit rather than melodramatic conflict. Its influence is greater than its individual mystery.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film is not philosophically ambitious, and its class fantasy limits its social analysis. Its intelligence appears instead in its treatment of marriage, performance, and power. Nick\u2019s professional identity has been softened by wealth, while Nora\u2019s money gives her freedom to pursue danger without the usual restrictions placed on female characters. Their flirtation continues after marriage because neither partner treats intimacy as possession. The suspects, by contrast, use family ties, money, and respectability as disguises for selfishness. The film understands that social charm can conceal violence, but it chooses to expose that idea through jokes, cocktails, and impeccable timing rather than sustained moral inquiry.</p>",
-    "url": "https://www.austinfilm.org/screening/the-thin-man/",
-    "venue": "AFS",
-    "screenings": [
-      {
-        "date": "2026-12-24",
-        "time": "18:30",
-        "url": "https://www.austinfilm.org/screening/the-thin-man/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-25",
-        "time": "16:15",
-        "url": "https://www.austinfilm.org/screening/the-thin-man/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-27",
-        "time": "12:30",
-        "url": "https://www.austinfilm.org/screening/the-thin-man/",
-        "venue": "AFS"
-      }
-    ],
-    "review_confidence": "unknown",
-    "type": "movie",
-    "id": "the-thin-man",
-    "venue_display_name": "Austin Film Society",
-    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
-  },
-  {
     "title": "REX: A DINOSAUR\u2019S STORY",
     "dates": [
       "2026-12-25",
@@ -3299,6 +3038,46 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "THE THIN MAN",
+    "dates": [
+      "2026-12-25",
+      "2026-12-27"
+    ],
+    "times": [
+      "12:30",
+      "16:15"
+    ],
+    "director": "W.S. Van Dyke",
+    "runtime_minutes": 93,
+    "release_year": 1934,
+    "country": "USA",
+    "language": "English",
+    "rating": 8,
+    "one_liner_summary": "Nick and Nora mix murder with martinis and marital farce.",
+    "description": "<p>\u2605 Rating: <strong>8/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>W. S. Van Dyke directs with brisk economy, turning a 93 minute murder plot into a tightly controlled collision of investigation, flirtation, and farce. William Powell and Myrna Loy supply the film\u2019s real architecture. Nick\u2019s dry authority and Nora\u2019s delighted appetite for danger make every exchange double as marital intimacy and comic competition. The climactic dinner party, where Nick identifies the murderer before the assembled suspects, converts exposition into performance. The mystery itself is less elegant than the delivery, but the pacing, dialogue, ensemble timing, and polished studio visuals remain exceptionally effective.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s decisive invention is its marriage of detective fiction with romantic comedy. Nick and Nora are not merely partners solving a case, they are wealthy spouses treating murder as an interruption to their private cocktail hour. Their drinking, teasing, and casual physical ease replace the usual detective\u2019s isolation with domestic complicity. The Christmas setting, Asta\u2019s comic interventions, and the deliberately convoluted suspects keep the film from settling into a conventional hardboiled register. Its later imitators confirm the durability of this formula, though the formula now feels familiar because this film established so much of it.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>A major 1930s Hollywood success, <em>The Thin Man</em> created one of American cinema\u2019s most influential detective couples and launched a series of sequels centered on Nick and Nora. It also helped define a hybrid mode in which mystery, romance, and sophisticated comedy share equal weight. The film\u2019s Depression era appeal lies in its fantasy of effortless wealth, but its lasting contribution is tonal. Crime becomes social entertainment, and marriage becomes a source of wit rather than melodramatic conflict. Its influence is greater than its individual mystery.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film is not philosophically ambitious, and its class fantasy limits its social analysis. Its intelligence appears instead in its treatment of marriage, performance, and power. Nick\u2019s professional identity has been softened by wealth, while Nora\u2019s money gives her freedom to pursue danger without the usual restrictions placed on female characters. Their flirtation continues after marriage because neither partner treats intimacy as possession. The suspects, by contrast, use family ties, money, and respectability as disguises for selfishness. The film understands that social charm can conceal violence, but it chooses to expose that idea through jokes, cocktails, and impeccable timing rather than sustained moral inquiry.</p>",
+    "url": "https://www.austinfilm.org/screening/the-thin-man/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-25",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/the-thin-man/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "12:30",
+        "url": "https://www.austinfilm.org/screening/the-thin-man/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-thin-man",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "A HOLIDAY AFFAIR",
     "dates": [
       "2026-12-25",
@@ -3335,6 +3114,46 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "a-holiday-affair",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "BELL, BOOK AND CANDLE",
+    "dates": [
+      "2026-12-26",
+      "2026-12-29"
+    ],
+    "times": [
+      "13:00",
+      "15:30"
+    ],
+    "director": "Richard Quine",
+    "runtime_minutes": 106,
+    "release_year": 1958,
+    "country": "USA",
+    "language": "English",
+    "rating": 7,
+    "one_liner_summary": "Kim Novak's cool witch bewitches James Stewart in polished Technicolor fantasy.",
+    "description": "<p>\u2605 Rating: <strong>7/10</strong></p><p>\ud83c\udfad <strong>Artistic Merit</strong>  <br>Richard Quine gives the film a polished studio surface, with James Wong Howe\u2019s Technicolor photography turning Greenwich Village into a controlled fantasy of colored storefronts, shadowed interiors, and Christmas lights. Kim Novak\u2019s cool, self-possessed Gillian anchors the film, while James Stewart\u2019s nervous, awkward manner supplies an effective counterpoint. Jack Lemmon\u2019s bongo playing warlock and Ernie Kovacs\u2019s vain novelist add comic texture, though the supporting performances sometimes push the film toward sketch comedy. George Duning\u2019s score, built around bongos and strings, gives the supernatural premise a distinct sonic identity.</p><p>\u2728 <strong>Originality</strong>  <br>The film\u2019s best idea is sharply simple. A witch can cast a spell on a man, but genuine love would cost her every magical power. That rule turns romance into a conflict between control and vulnerability. Gillian\u2019s initial spell on Shep, motivated partly by rivalry and partly by desire, is more interesting than the conventional courtship that follows. The film loses some of its invention when it retreats into a tidy romantic ending, but its mixture of urban modernity, occult domesticity, beatnik nightlife, and Christmas comedy remains unusual.</p><p>\ud83d\udcda <strong>Cultural Significance</strong>  <br>As an adaptation of John Van Druten\u2019s Broadway play, the film helped establish the commercially attractive image of the modern witch as stylish, urban, and socially assimilated rather than gothic or medieval. Its Greenwich Village setting, art shop, jazz club, magical relatives, and talk of witchcraft anticipate later television fantasies such as <em>Bewitched</em>. Its influence is more historical than artistic, since the film\u2019s critical reputation has been limited and its screenplay was often judged thin despite the visual accomplishment.</p><p>\ud83d\udca1 <strong>Intellectual Depth</strong>  <br>The film has a genuine thematic engine, but it does not fully exploit it. Gillian\u2019s power depends on emotional detachment, while love requires surrendering control, creating a clear allegory about the cost of intimacy. Her decision to hex Sidney Redlitch\u2019s manuscript, followed by guilt and confession, briefly gives the comedy moral consequence. Yet the screenplay treats Shep\u2019s magically induced devotion as a romantic convenience rather than confronting the violation of his agency. The result is an intelligent premise diluted by evasive plotting. Its charm is real, but its ideas remain lighter than its setup promises.</p>",
+    "url": "https://www.austinfilm.org/screening/bell-book-and-candle/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-26",
+        "time": "13:00",
+        "url": "https://www.austinfilm.org/screening/bell-book-and-candle/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-29",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/bell-book-and-candle/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "bell-book-and-candle",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -3466,6 +3285,38 @@
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
   {
+    "title": "MINOTAUR",
+    "dates": [
+      "2026-12-26"
+    ],
+    "times": [
+      "16:05"
+    ],
+    "director": "Andrey Zvyagintsev",
+    "runtime_minutes": 142,
+    "release_year": 2026,
+    "country": "France/Germany/Latvia",
+    "language": "Russian",
+    "rating": 5,
+    "one_liner_summary": "A labyrinthine Greek myth reimagined through experimental cinema at AFS.",
+    "description": "<p>Unable to evaluate MINOTAUR (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/minotaur/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-26",
+        "time": "16:05",
+        "url": "https://www.austinfilm.org/screening/minotaur/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "minotaur",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
     "title": "AN AMERICAN IN PARIS",
     "dates": [
       "2026-12-26",
@@ -3589,6 +3440,69 @@
     "review_confidence": "unknown",
     "type": "movie",
     "id": "la-bola-negra",
+    "venue_display_name": "Austin Film Society",
+    "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
+  },
+  {
+    "title": "THE DEVILS",
+    "dates": [
+      "2026-12-28",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-04"
+    ],
+    "times": [
+      "15:30",
+      "16:15",
+      "18:45",
+      "19:15"
+    ],
+    "director": "Ken Russell",
+    "runtime_minutes": 114,
+    "release_year": 1971,
+    "country": "UK",
+    "language": "English",
+    "rating": 5,
+    "one_liner_summary": "Ken Russell's banned shocker: nuns, orgies, and state-sanctioned hysteria.",
+    "description": "<p>Unable to evaluate THE DEVILS (LLM unable to find sources).</p>",
+    "url": "https://www.austinfilm.org/screening/the-devils/",
+    "venue": "AFS",
+    "screenings": [
+      {
+        "date": "2026-12-28",
+        "time": "18:45",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2026-12-31",
+        "time": "15:30",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-01",
+        "time": "18:45",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-02",
+        "time": "19:15",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      },
+      {
+        "date": "2027-01-04",
+        "time": "16:15",
+        "url": "https://www.austinfilm.org/screening/the-devils/",
+        "venue": "AFS"
+      }
+    ],
+    "review_confidence": "unknown",
+    "type": "movie",
+    "id": "the-devils",
     "venue_display_name": "Austin Film Society",
     "venue_address": "6226 Middle Fiskville Rd, Austin, TX 78752"
   },
@@ -3771,7 +3685,6 @@
       "15:00",
       "15:30",
       "16:00",
-      "17:00",
       "17:45",
       "18:15",
       "19:30",
@@ -3793,12 +3706,6 @@
       {
         "date": "2026-12-30",
         "time": "15:00",
-        "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
-        "venue": "AFS"
-      },
-      {
-        "date": "2026-12-30",
-        "time": "17:00",
         "url": "https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/",
         "venue": "AFS"
       },
