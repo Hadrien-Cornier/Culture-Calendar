@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Per-Event ICS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:All screenings of LA BOLA NEGRA
+X-WR-CALNAME:Culture Calendar — LA BOLA NEGRA
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[8/10] LA BOLA NEGRA
+DTSTART;TZID=America/Chicago:20261227T114500
+DTEND;TZID=America/Chicago:20261227T134500
+DTSTAMP:20261226T165443Z
+UID:la-bola-negra-2026-12-27-1145@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nThree generations\, one black ball: desire\, v
+ iolence\, and family secrets collide.\n\nDetails: https://www.austinfilm.o
+ rg/screening/la-bola-negra/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] LA BOLA NEGRA
+DTSTART;TZID=America/Chicago:20261230T143000
+DTEND;TZID=America/Chicago:20261230T163000
+DTSTAMP:20261226T165443Z
+UID:la-bola-negra-2026-12-30-1430@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nThree generations\, one black ball: desire\, v
+ iolence\, and family secrets collide.\n\nDetails: https://www.austinfilm.o
+ rg/screening/la-bola-negra/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] LA BOLA NEGRA
+DTSTART;TZID=America/Chicago:20270101T124500
+DTEND;TZID=America/Chicago:20270101T144500
+DTSTAMP:20261226T165443Z
+UID:la-bola-negra-2027-01-01-1245@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nThree generations\, one black ball: desire\, v
+ iolence\, and family secrets collide.\n\nDetails: https://www.austinfilm.o
+ rg/screening/la-bola-negra/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] LA BOLA NEGRA
+DTSTART;TZID=America/Chicago:20270102T160000
+DTEND;TZID=America/Chicago:20270102T180000
+DTSTAMP:20261226T165443Z
+UID:la-bola-negra-2027-01-02-1600@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nThree generations\, one black ball: desire\, v
+ iolence\, and family secrets collide.\n\nDetails: https://www.austinfilm.o
+ rg/screening/la-bola-negra/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] LA BOLA NEGRA
+DTSTART;TZID=America/Chicago:20270103T164500
+DTEND;TZID=America/Chicago:20270103T184500
+DTSTAMP:20261226T165443Z
+UID:la-bola-negra-2027-01-03-1645@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nThree generations\, one black ball: desire\, v
+ iolence\, and family secrets collide.\n\nDetails: https://www.austinfilm.o
+ rg/screening/la-bola-negra/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] LA BOLA NEGRA
+DTSTART;TZID=America/Chicago:20270105T160000
+DTEND;TZID=America/Chicago:20270105T180000
+DTSTAMP:20261226T165443Z
+UID:la-bola-negra-2027-01-05-1600@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nThree generations\, one black ball: desire\, v
+ iolence\, and family secrets collide.\n\nDetails: https://www.austinfilm.o
+ rg/screening/la-bola-negra/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] LA BOLA NEGRA
+DTSTART;TZID=America/Chicago:20270107T154500
+DTEND;TZID=America/Chicago:20270107T174500
+DTSTAMP:20261226T165443Z
+UID:la-bola-negra-2027-01-07-1545@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nThree generations\, one black ball: desire\, v
+ iolence\, and family secrets collide.\n\nDetails: https://www.austinfilm.o
+ rg/screening/la-bola-negra/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/la-bola-negra/
+END:VEVENT
+END:VCALENDAR

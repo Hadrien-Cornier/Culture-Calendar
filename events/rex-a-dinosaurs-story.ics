@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Per-Event ICS//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:All screenings of REX: A DINOSAUR’S STORY
+X-WR-CALNAME:Culture Calendar — REX: A DINOSAUR’S STORY
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[6/10] REX: A DINOSAUR’S STORY
+DTSTART;TZID=America/Chicago:20261226T191500
+DTEND;TZID=America/Chicago:20261226T211500
+DTSTAMP:20261226T165443Z
+UID:rex-a-dinosaur’s-story-2026-12-26-1915@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 6/10\n\nA dinosaur adventure with uneven heart but imp
+ ressive creature effects and chase scenes.\n\nDetails: https://www.austinf
+ ilm.org/screening/rex-a-dinosaurs-story/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/rex-a-dinosaurs-story/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[6/10] REX: A DINOSAUR’S STORY
+DTSTART;TZID=America/Chicago:20261227T183500
+DTEND;TZID=America/Chicago:20261227T203500
+DTSTAMP:20261226T165443Z
+UID:rex-a-dinosaur’s-story-2026-12-27-1835@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 6/10\n\nA dinosaur adventure with uneven heart but imp
+ ressive creature effects and chase scenes.\n\nDetails: https://www.austinf
+ ilm.org/screening/rex-a-dinosaurs-story/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/rex-a-dinosaurs-story/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[6/10] REX: A DINOSAUR’S STORY
+DTSTART;TZID=America/Chicago:20261228T153000
+DTEND;TZID=America/Chicago:20261228T173000
+DTSTAMP:20261226T165443Z
+UID:rex-a-dinosaur’s-story-2026-12-28-1530@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 6/10\n\nA dinosaur adventure with uneven heart but imp
+ ressive creature effects and chase scenes.\n\nDetails: https://www.austinf
+ ilm.org/screening/rex-a-dinosaurs-story/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/rex-a-dinosaurs-story/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[6/10] REX: A DINOSAUR’S STORY
+DTSTART;TZID=America/Chicago:20261230T181500
+DTEND;TZID=America/Chicago:20261230T201500
+DTSTAMP:20261226T165443Z
+UID:rex-a-dinosaur’s-story-2026-12-30-1815@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 6/10\n\nA dinosaur adventure with uneven heart but imp
+ ressive creature effects and chase scenes.\n\nDetails: https://www.austinf
+ ilm.org/screening/rex-a-dinosaurs-story/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/rex-a-dinosaurs-story/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[6/10] REX: A DINOSAUR’S STORY
+DTSTART;TZID=America/Chicago:20270101T160000
+DTEND;TZID=America/Chicago:20270101T180000
+DTSTAMP:20261226T165443Z
+UID:rex-a-dinosaur’s-story-2027-01-01-1600@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 6/10\n\nA dinosaur adventure with uneven heart but imp
+ ressive creature effects and chase scenes.\n\nDetails: https://www.austinf
+ ilm.org/screening/rex-a-dinosaurs-story/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/rex-a-dinosaurs-story/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[6/10] REX: A DINOSAUR’S STORY
+DTSTART;TZID=America/Chicago:20270105T191500
+DTEND;TZID=America/Chicago:20270105T211500
+DTSTAMP:20261226T165443Z
+UID:rex-a-dinosaur’s-story-2027-01-05-1915@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 6/10\n\nA dinosaur adventure with uneven heart but imp
+ ressive creature effects and chase scenes.\n\nDetails: https://www.austinf
+ ilm.org/screening/rex-a-dinosaurs-story/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/rex-a-dinosaurs-story/
+END:VEVENT
+END:VCALENDAR
