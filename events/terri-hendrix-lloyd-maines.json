@@ -1,0 +1,18 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Terri Hendrix & Lloyd Maines",
+  "description": "Unable to evaluate Terri Hendrix & Lloyd Maines (LLM unable to find sources).",
+  "url": "https://hadrien-cornier.github.io/Culture-Calendar/events/terri-hendrix-lloyd-maines.html",
+  "image": "https://hadrien-cornier.github.io/Culture-Calendar/og/site-default.svg",
+  "startDate": "2027-02-19",
+  "location": {
+    "@type": "Place",
+    "name": "Paramount",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Austin",
+      "addressRegion": "TX"
+    }
+  }
+}

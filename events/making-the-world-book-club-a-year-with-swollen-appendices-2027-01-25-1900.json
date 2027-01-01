@@ -1,0 +1,18 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Making the World Book Club - A Year with Swollen Appendices",
+  "description": "Unable to evaluate A Year with Swollen Appendices (LLM unable to find sources).",
+  "url": "https://hadrien-cornier.github.io/Culture-Calendar/events/making-the-world-book-club-a-year-with-swollen-appendices-2027-01-25-1900.html",
+  "image": "https://hadrien-cornier.github.io/Culture-Calendar/og/site-default.svg",
+  "startDate": "2027-01-25",
+  "location": {
+    "@type": "Place",
+    "name": "FirstLight",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Austin",
+      "addressRegion": "TX"
+    }
+  }
+}

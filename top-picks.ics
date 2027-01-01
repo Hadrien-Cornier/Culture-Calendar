@@ -1,0 +1,628 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Culture Calendar//Austin Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Events rated 7+ of 10 by Culture Calendar
+X-WR-CALNAME:Culture Calendar — Top Picks
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:[8/10] Galvin Cello Quartet
+DTSTART;TZID=America/Chicago:20260725T193000
+DTEND;TZID=America/Chicago:20260725T213000
+DTSTAMP:20270101T201021Z
+UID:galvin-cello-quartet---2026-07-25-1930-2026-07-25-1930@culturecalendar
+ .local
+CATEGORIES:Concert,Music
+DESCRIPTION:Rating: 8/10\n\nFour cellos transform opera into intimate cham
+ ber storytelling.\n\nDetails: https://austinchambermusic.org
+LOCATION:Chamber Music
+URL:https://austinchambermusic.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] Ariel Quartet
+DTSTART;TZID=America/Chicago:20260726T150000
+DTEND;TZID=America/Chicago:20260726T170000
+DTSTAMP:20270101T201021Z
+UID:ariel-quartet---2026-07-26-1500-2026-07-26-1500@culturecalendar.local
+CATEGORIES:Concert,Music
+DESCRIPTION:Rating: 8/10\n\nMendelssohn\, Berg\, Beethoven: A turbulent Ro
+ mantic-to-modernist string quartet arc.\n\nDetails: https://austinchamberm
+ usic.org
+LOCATION:Chamber Music
+URL:https://austinchambermusic.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] Halloween Children's Concert
+DTSTART;TZID=America/Chicago:20261018T150000
+DTEND;TZID=America/Chicago:20261018T170000
+DTSTAMP:20270101T201021Z
+UID:halloween-childrens-concert---2026-10-18-1500-2026-10-18-1500@culturec
+ alendar.local
+CATEGORIES:Concert,Music
+DESCRIPTION:Rating: 8/10\n\nFamily-friendly orchestral concert featuring s
+ pooky classical favorites for Halloween.\n\nDetails: https://austinsymphon
+ y.org
+LOCATION:Symphony
+URL:https://austinsymphony.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] Thaïs
+DTSTART;TZID=America/Chicago:20261113T193000
+DTEND;TZID=America/Chicago:20261113T213000
+DTSTAMP:20270101T201021Z
+UID:thaïs---2026-11-13-1930-2026-11-13-1930@culturecalendar.local
+CATEGORIES:Opera,Music
+DESCRIPTION:Rating: 7/10\n\nA rare Italian Futurist film where avant-garde
+  style battles a conventional melodrama.\n\nDetails: https://austinopera.o
+ rg
+LOCATION:Opera
+URL:https://austinopera.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] Thaïs
+DTSTART;TZID=America/Chicago:20261114T193000
+DTEND;TZID=America/Chicago:20261114T213000
+DTSTAMP:20270101T201021Z
+UID:thaïs---2026-11-14-1930-2026-11-14-1930@culturecalendar.local
+CATEGORIES:Opera,Music
+DESCRIPTION:Rating: 7/10\n\nA rare Italian Futurist film where avant-garde
+  style battles a conventional melodrama.\n\nDetails: https://austinopera.o
+ rg
+LOCATION:Opera
+URL:https://austinopera.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] Thaïs
+DTSTART;TZID=America/Chicago:20261115T140000
+DTEND;TZID=America/Chicago:20261115T160000
+DTSTAMP:20270101T201021Z
+UID:thaïs---2026-11-15-1400-2026-11-15-1400@culturecalendar.local
+CATEGORIES:Opera,Music
+DESCRIPTION:Rating: 7/10\n\nA rare Italian Futurist film where avant-garde
+  style battles a conventional melodrama.\n\nDetails: https://austinopera.o
+ rg
+LOCATION:Opera
+URL:https://austinopera.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] LA BOLA NEGRA
+DTSTART;TZID=America/Chicago:20270101T124500
+DTEND;TZID=America/Chicago:20270101T144500
+DTSTAMP:20270101T201021Z
+UID:la-bola-negra-2027-01-01-1245@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nThree generations\, one black ball: desire\, v
+ iolence\, and family secrets collide.\n\nDetails: https://www.austinfilm.o
+ rg/screening/la-bola-negra/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] LA BOLA NEGRA
+DTSTART;TZID=America/Chicago:20270102T160000
+DTEND;TZID=America/Chicago:20270102T180000
+DTSTAMP:20270101T201021Z
+UID:la-bola-negra-2027-01-02-1600@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nThree generations\, one black ball: desire\, v
+ iolence\, and family secrets collide.\n\nDetails: https://www.austinfilm.o
+ rg/screening/la-bola-negra/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] LA BOLA NEGRA
+DTSTART;TZID=America/Chicago:20270103T164500
+DTEND;TZID=America/Chicago:20270103T184500
+DTSTAMP:20270101T201021Z
+UID:la-bola-negra-2027-01-03-1645@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nThree generations\, one black ball: desire\, v
+ iolence\, and family secrets collide.\n\nDetails: https://www.austinfilm.o
+ rg/screening/la-bola-negra/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] LA BOLA NEGRA
+DTSTART;TZID=America/Chicago:20270105T160000
+DTEND;TZID=America/Chicago:20270105T180000
+DTSTAMP:20270101T201021Z
+UID:la-bola-negra-2027-01-05-1600@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nThree generations\, one black ball: desire\, v
+ iolence\, and family secrets collide.\n\nDetails: https://www.austinfilm.o
+ rg/screening/la-bola-negra/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] LA BOLA NEGRA
+DTSTART;TZID=America/Chicago:20270107T154500
+DTEND;TZID=America/Chicago:20270107T174500
+DTSTAMP:20270101T201021Z
+UID:la-bola-negra-2027-01-07-1545@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nThree generations\, one black ball: desire\, v
+ iolence\, and family secrets collide.\n\nDetails: https://www.austinfilm.o
+ rg/screening/la-bola-negra/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] CAMERON WINTER AT CARNEGIE HALL
+DTSTART;TZID=America/Chicago:20270101T130000
+DTEND;TZID=America/Chicago:20270101T150000
+DTSTAMP:20270101T201021Z
+UID:cameron-winter-at-carnegie-hall-2027-01-01-1300@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nPTA’s 72-minute 35mm portrait of Winter’s 
+ piano\, breath\, and silence.\n\nDetails: https://www.austinfilm.org/scree
+ ning/cameron-winter-at-carnegie-hall/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] CAMERON WINTER AT CARNEGIE HALL
+DTSTART;TZID=America/Chicago:20270101T150000
+DTEND;TZID=America/Chicago:20270101T170000
+DTSTAMP:20270101T201021Z
+UID:cameron-winter-at-carnegie-hall-2027-01-01-1500@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nPTA’s 72-minute 35mm portrait of Winter’s 
+ piano\, breath\, and silence.\n\nDetails: https://www.austinfilm.org/scree
+ ning/cameron-winter-at-carnegie-hall/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] CAMERON WINTER AT CARNEGIE HALL
+DTSTART;TZID=America/Chicago:20270101T200000
+DTEND;TZID=America/Chicago:20270101T220000
+DTSTAMP:20270101T201021Z
+UID:cameron-winter-at-carnegie-hall-2027-01-01-2000@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nPTA’s 72-minute 35mm portrait of Winter’s 
+ piano\, breath\, and silence.\n\nDetails: https://www.austinfilm.org/scree
+ ning/cameron-winter-at-carnegie-hall/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] CAMERON WINTER AT CARNEGIE HALL
+DTSTART;TZID=America/Chicago:20270102T130000
+DTEND;TZID=America/Chicago:20270102T150000
+DTSTAMP:20270101T201021Z
+UID:cameron-winter-at-carnegie-hall-2027-01-02-1300@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nPTA’s 72-minute 35mm portrait of Winter’s 
+ piano\, breath\, and silence.\n\nDetails: https://www.austinfilm.org/scree
+ ning/cameron-winter-at-carnegie-hall/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] CAMERON WINTER AT CARNEGIE HALL
+DTSTART;TZID=America/Chicago:20270102T153000
+DTEND;TZID=America/Chicago:20270102T173000
+DTSTAMP:20270101T201021Z
+UID:cameron-winter-at-carnegie-hall-2027-01-02-1530@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nPTA’s 72-minute 35mm portrait of Winter’s 
+ piano\, breath\, and silence.\n\nDetails: https://www.austinfilm.org/scree
+ ning/cameron-winter-at-carnegie-hall/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] CAMERON WINTER AT CARNEGIE HALL
+DTSTART;TZID=America/Chicago:20270102T181500
+DTEND;TZID=America/Chicago:20270102T201500
+DTSTAMP:20270101T201021Z
+UID:cameron-winter-at-carnegie-hall-2027-01-02-1815@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nPTA’s 72-minute 35mm portrait of Winter’s 
+ piano\, breath\, and silence.\n\nDetails: https://www.austinfilm.org/scree
+ ning/cameron-winter-at-carnegie-hall/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] CAMERON WINTER AT CARNEGIE HALL
+DTSTART;TZID=America/Chicago:20270102T201500
+DTEND;TZID=America/Chicago:20270102T221500
+DTSTAMP:20270101T201021Z
+UID:cameron-winter-at-carnegie-hall-2027-01-02-2015@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nPTA’s 72-minute 35mm portrait of Winter’s 
+ piano\, breath\, and silence.\n\nDetails: https://www.austinfilm.org/scree
+ ning/cameron-winter-at-carnegie-hall/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] CAMERON WINTER AT CARNEGIE HALL
+DTSTART;TZID=America/Chicago:20270103T130000
+DTEND;TZID=America/Chicago:20270103T150000
+DTSTAMP:20270101T201021Z
+UID:cameron-winter-at-carnegie-hall-2027-01-03-1300@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nPTA’s 72-minute 35mm portrait of Winter’s 
+ piano\, breath\, and silence.\n\nDetails: https://www.austinfilm.org/scree
+ ning/cameron-winter-at-carnegie-hall/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] CAMERON WINTER AT CARNEGIE HALL
+DTSTART;TZID=America/Chicago:20270103T174500
+DTEND;TZID=America/Chicago:20270103T194500
+DTSTAMP:20270101T201021Z
+UID:cameron-winter-at-carnegie-hall-2027-01-03-1745@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nPTA’s 72-minute 35mm portrait of Winter’s 
+ piano\, breath\, and silence.\n\nDetails: https://www.austinfilm.org/scree
+ ning/cameron-winter-at-carnegie-hall/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] CAMERON WINTER AT CARNEGIE HALL
+DTSTART;TZID=America/Chicago:20270105T194500
+DTEND;TZID=America/Chicago:20270105T214500
+DTSTAMP:20270101T201021Z
+UID:cameron-winter-at-carnegie-hall-2027-01-05-1945@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nPTA’s 72-minute 35mm portrait of Winter’s 
+ piano\, breath\, and silence.\n\nDetails: https://www.austinfilm.org/scree
+ ning/cameron-winter-at-carnegie-hall/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] CAMERON WINTER AT CARNEGIE HALL
+DTSTART;TZID=America/Chicago:20270106T200000
+DTEND;TZID=America/Chicago:20270106T220000
+DTSTAMP:20270101T201021Z
+UID:cameron-winter-at-carnegie-hall-2027-01-06-2000@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nPTA’s 72-minute 35mm portrait of Winter’s 
+ piano\, breath\, and silence.\n\nDetails: https://www.austinfilm.org/scree
+ ning/cameron-winter-at-carnegie-hall/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] CAMERON WINTER AT CARNEGIE HALL
+DTSTART;TZID=America/Chicago:20270107T193000
+DTEND;TZID=America/Chicago:20270107T213000
+DTSTAMP:20270101T201021Z
+UID:cameron-winter-at-carnegie-hall-2027-01-07-1930@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nPTA’s 72-minute 35mm portrait of Winter’s 
+ piano\, breath\, and silence.\n\nDetails: https://www.austinfilm.org/scree
+ ning/cameron-winter-at-carnegie-hall/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/cameron-winter-at-carnegie-hall/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] FATHERLAND
+DTSTART;TZID=America/Chicago:20270102T140000
+DTEND;TZID=America/Chicago:20270102T160000
+DTSTAMP:20270101T201021Z
+UID:fatherland-2027-01-02-1400@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 7/10\n\nPawlikowski’s severe post-war father-daughte
+ r journey\, framed in academy ratio.\n\nDetails: https://www.austinfilm.or
+ g/screening/fatherland/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/fatherland/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] FATHERLAND
+DTSTART;TZID=America/Chicago:20270103T133000
+DTEND;TZID=America/Chicago:20270103T153000
+DTSTAMP:20270101T201021Z
+UID:fatherland-2027-01-03-1330@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 7/10\n\nPawlikowski’s severe post-war father-daughte
+ r journey\, framed in academy ratio.\n\nDetails: https://www.austinfilm.or
+ g/screening/fatherland/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/fatherland/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] FATHERLAND
+DTSTART;TZID=America/Chicago:20270104T153000
+DTEND;TZID=America/Chicago:20270104T173000
+DTSTAMP:20270101T201021Z
+UID:fatherland-2027-01-04-1530@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 7/10\n\nPawlikowski’s severe post-war father-daughte
+ r journey\, framed in academy ratio.\n\nDetails: https://www.austinfilm.or
+ g/screening/fatherland/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/fatherland/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] FATHERLAND
+DTSTART;TZID=America/Chicago:20270106T163000
+DTEND;TZID=America/Chicago:20270106T183000
+DTSTAMP:20270101T201021Z
+UID:fatherland-2027-01-06-1630@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 7/10\n\nPawlikowski’s severe post-war father-daughte
+ r journey\, framed in academy ratio.\n\nDetails: https://www.austinfilm.or
+ g/screening/fatherland/
+LOCATION:AFS
+URL:https://www.austinfilm.org/screening/fatherland/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] The New Yorker Weekly Short Story Club (Free Copies\, First
+  Hour for Reading) - This Week's Story
+DTSTART;TZID=America/Chicago:20270105T190000
+DTEND;TZID=America/Chicago:20270105T210000
+DTSTAMP:20270101T201021Z
+UID:the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-rea
+ ding)---this-weeks-story---2027-01-05-700-pm-2027-01-05-700PM@culturecalen
+ dar.local
+CATEGORIES:Book Club,Literature
+DESCRIPTION:Rating: 8/10\n\nCalling all literary fiction lovers of the gre
+ ater Austin Area! Join our weekly \n\nDetails: https://www.meetup.com/atxs
+ tories/
+LOCATION:NewYorkerMeetup
+URL:https://www.meetup.com/atxstories/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] The New Yorker Weekly Short Story Club (Free Copies\, First
+  Hour for Reading) - Week 2
+DTSTART;TZID=America/Chicago:20270112T190000
+DTEND;TZID=America/Chicago:20270112T210000
+DTSTAMP:20270101T201021Z
+UID:the-new-yorker-weekly-short-story-club-(free-copies-first-hour-for-rea
+ ding)---week-2---2027-01-12-700-pm-2027-01-12-700PM@culturecalendar.local
+CATEGORIES:Book Club,Literature
+DESCRIPTION:Rating: 8/10\n\nCalling all literary fiction lovers of the gre
+ ater Austin Area! Join our weekly \n\nDetails: https://www.meetup.com/atxs
+ tories/
+LOCATION:NewYorkerMeetup
+URL:https://www.meetup.com/atxstories/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] Jiaoying Summers
+DTSTART;TZID=America/Chicago:20270116T190000
+DTEND;TZID=America/Chicago:20270116T210000
+DTSTAMP:20270101T201021Z
+UID:jiaoying-summers-2027-01-16-1900@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 7/10\n\nJiaoying Summers controls anecdote and timing 
+ in a sharp\, escalating stand-up special.\n\nDetails: https://tickets.aust
+ intheatre.org/14419/14420
+LOCATION:Paramount
+URL:https://tickets.austintheatre.org/14419/14420
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] Jiaoying Summers
+DTSTART;TZID=America/Chicago:20270116T213000
+DTEND;TZID=America/Chicago:20270116T233000
+DTSTAMP:20270101T201021Z
+UID:jiaoying-summers-2027-01-16-2130@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 7/10\n\nJiaoying Summers controls anecdote and timing 
+ in a sharp\, escalating stand-up special.\n\nDetails: https://tickets.aust
+ intheatre.org/14419/14517
+LOCATION:Paramount
+URL:https://tickets.austintheatre.org/14419/14517
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] Temple Grandin
+DTSTART;TZID=America/Chicago:20270126T190000
+DTEND;TZID=America/Chicago:20270126T210000
+DTSTAMP:20270101T201021Z
+UID:temple-grandin-2027-01-26-1900@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nClaire Danes visualizes autistic genius in cat
+ tle chutes and geometry.\n\nDetails: https://tickets.austintheatre.org/140
+ 28/14029
+LOCATION:Paramount
+URL:https://tickets.austintheatre.org/14028/14029
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] Dynasty Handbag
+DTSTART;TZID=America/Chicago:20270129T190000
+DTEND;TZID=America/Chicago:20270129T210000
+DTSTAMP:20270101T201021Z
+UID:dynasty-handbag-2027-01-29-1900@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nDynasty Handbag: Jibz Cameron’s alter ego bl
+ ends performance\, parody\, and controlled chaos.\n\nDetails: https://tick
+ ets.austintheatre.org/14372/14373
+LOCATION:Paramount
+URL:https://tickets.austintheatre.org/14372/14373
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[9/10] Fellow Travelers
+DTSTART;TZID=America/Chicago:20270206T193000
+DTEND;TZID=America/Chicago:20270206T213000
+DTSTAMP:20270101T201021Z
+UID:fellow-travelers---2027-02-06-1930-2027-02-06-1930@culturecalendar.loc
+ al
+CATEGORIES:Opera,Music
+DESCRIPTION:Rating: 9/10\n\nA queer opera of desperate love and political 
+ terror in 1950s Washington.\n\nDetails: https://austinopera.org
+LOCATION:Opera
+URL:https://austinopera.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[9/10] Fellow Travelers
+DTSTART;TZID=America/Chicago:20270207T140000
+DTEND;TZID=America/Chicago:20270207T160000
+DTSTAMP:20270101T201021Z
+UID:fellow-travelers---2027-02-07-1400-2027-02-07-1400@culturecalendar.loc
+ al
+CATEGORIES:Opera,Music
+DESCRIPTION:Rating: 9/10\n\nA queer opera of desperate love and political 
+ terror in 1950s Washington.\n\nDetails: https://austinopera.org
+LOCATION:Opera
+URL:https://austinopera.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] Cary Elwes: The Princess Bride
+DTSTART;TZID=America/Chicago:20270220T150000
+DTEND;TZID=America/Chicago:20270220T170000
+DTSTAMP:20270101T201021Z
+UID:cary-elwes-the-princess-bride-2027-02-20-1500@culturecalendar.local
+CATEGORIES:Movie,Film
+DESCRIPTION:Rating: 8/10\n\nCary Elwes revisits the swashbuckling romance 
+ and meta-fairy tale of Westley.\n\nDetails: https://tickets.austintheatre.
+ org/14293/14294
+LOCATION:Paramount
+URL:https://tickets.austintheatre.org/14293/14294
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] VOCES8 | Towards Paradise
+DTSTART;TZID=America/Chicago:20270220T193000
+DTEND;TZID=America/Chicago:20270220T213000
+DTSTAMP:20270101T201021Z
+UID:voces8-|-towards-paradise---2027-02-20-1930-2027-02-20-1930@culturecal
+ endar.local
+CATEGORIES:Concert,Music
+DESCRIPTION:Rating: 7/10\n\nVOCES8’s sacred a-cappella journey from Rena
+ issance longing to modern peace.\n\nDetails: https://www.artsonalexander.o
+ rg
+LOCATION:ArtsOnAlexander
+URL:https://www.artsonalexander.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] Mahler's 9th
+DTSTART;TZID=America/Chicago:20270409T200000
+DTEND;TZID=America/Chicago:20270409T220000
+DTSTAMP:20270101T201021Z
+UID:mahlers-9th---2027-04-092027-04-10-20002000-2027-04-09-2000@culturecal
+ endar.local
+CATEGORIES:Concert,Music
+DESCRIPTION:Rating: 8/10\n\nMarketing copy for Mahler's 9th lacks any perf
+ ormance specifics.\n\nDetails: https://austinsymphony.org
+LOCATION:Symphony
+URL:https://austinsymphony.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] Mahler's 9th
+DTSTART;TZID=America/Chicago:20270410T200000
+DTEND;TZID=America/Chicago:20270410T220000
+DTSTAMP:20270101T201021Z
+UID:mahlers-9th---2027-04-092027-04-10-20002000-2027-04-10-2000@culturecal
+ endar.local
+CATEGORIES:Concert,Music
+DESCRIPTION:Rating: 8/10\n\nMarketing copy for Mahler's 9th lacks any perf
+ ormance specifics.\n\nDetails: https://austinsymphony.org
+LOCATION:Symphony
+URL:https://austinsymphony.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] Eurotour: Early Baroque Pearls
+DTSTART;TZID=America/Chicago:20270417T193000
+DTEND;TZID=America/Chicago:20270417T213000
+DTSTAMP:20270101T201021Z
+UID:eurotour-early-baroque-pearls---2027-04-17-1930-2027-04-17-1930@cultur
+ ecalendar.local
+CATEGORIES:Concert,Music
+DESCRIPTION:Rating: 7/10\n\nMonteverdi\, Strozzi\, Charpentier\,\n\nDetail
+ s: https://www.early-music.org
+LOCATION:EarlyMusic
+URL:https://www.early-music.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] La traviata
+DTSTART;TZID=America/Chicago:20270418T140000
+DTEND;TZID=America/Chicago:20270418T160000
+DTSTAMP:20270101T201021Z
+UID:la-traviata---2027-04-18-1400-2027-04-18-1400@culturecalendar.local
+CATEGORIES:Opera,Music
+DESCRIPTION:Rating: 8/10\n\nZeffirelli’s film deepens Verdi’s tragedy 
+ with Stratas’s bright sacrifice\n\nDetails: https://austinopera.org
+LOCATION:Opera
+URL:https://austinopera.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] Eurotour: Early Baroque Pearls
+DTSTART;TZID=America/Chicago:20270418T150000
+DTEND;TZID=America/Chicago:20270418T170000
+DTSTAMP:20270101T201021Z
+UID:eurotour-early-baroque-pearls---2027-04-18-1500-2027-04-18-1500@cultur
+ ecalendar.local
+CATEGORIES:Concert,Music
+DESCRIPTION:Rating: 7/10\n\nMonteverdi\, Strozzi\, Charpentier\,\n\nDetail
+ s: https://www.early-music.org
+LOCATION:EarlyMusic
+URL:https://www.early-music.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] La traviata
+DTSTART;TZID=America/Chicago:20270422T193000
+DTEND;TZID=America/Chicago:20270422T213000
+DTSTAMP:20270101T201021Z
+UID:la-traviata---2027-04-22-1930-2027-04-22-1930@culturecalendar.local
+CATEGORIES:Opera,Music
+DESCRIPTION:Rating: 8/10\n\nZeffirelli’s film deepens Verdi’s tragedy 
+ with Stratas’s bright sacrifice\n\nDetails: https://austinopera.org
+LOCATION:Opera
+URL:https://austinopera.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[8/10] La traviata
+DTSTART;TZID=America/Chicago:20270424T193000
+DTEND;TZID=America/Chicago:20270424T213000
+DTSTAMP:20270101T201021Z
+UID:la-traviata---2027-04-24-1930-2027-04-24-1930@culturecalendar.local
+CATEGORIES:Opera,Music
+DESCRIPTION:Rating: 8/10\n\nZeffirelli’s film deepens Verdi’s tragedy 
+ with Stratas’s bright sacrifice\n\nDetails: https://austinopera.org
+LOCATION:Opera
+URL:https://austinopera.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] Star Wars: The Force Awakens in Concert
+DTSTART;TZID=America/Chicago:20270521T193000
+DTEND;TZID=America/Chicago:20270521T213000
+DTSTAMP:20270101T201021Z
+UID:star-wars-the-force-awakens-in-concert---2027-05-212027-05-22-19301930
+ -2027-05-21-1930@culturecalendar.local
+CATEGORIES:Concert,Music
+DESCRIPTION:Rating: 7/10\n\n88-piece orchestra synchronizes John Williams'
+  score to Star Wars on screen.\n\nDetails: https://austinsymphony.org
+LOCATION:Symphony
+URL:https://austinsymphony.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[7/10] Star Wars: The Force Awakens in Concert
+DTSTART;TZID=America/Chicago:20270522T193000
+DTEND;TZID=America/Chicago:20270522T213000
+DTSTAMP:20270101T201021Z
+UID:star-wars-the-force-awakens-in-concert---2027-05-212027-05-22-19301930
+ -2027-05-22-1930@culturecalendar.local
+CATEGORIES:Concert,Music
+DESCRIPTION:Rating: 7/10\n\n88-piece orchestra synchronizes John Williams'
+  score to Star Wars on screen.\n\nDetails: https://austinsymphony.org
+LOCATION:Symphony
+URL:https://austinsymphony.org
+END:VEVENT
+END:VCALENDAR
